@@ -54,6 +54,8 @@ echo "=== Generation des flux pour OHDIO"
 "$PYTHON" ohdio_rss.py
 echo "=== Generation des flux pour QUB"
 "$PYTHON" qub_rss.py
+echo "=== Page d'accueil (liste des flux)"
+"$PYTHON" index_rss.py
 
 echo
 git add -- docs cache_audio.json emissions.txt

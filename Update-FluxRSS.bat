@@ -1,5 +1,5 @@
 @echo off
-rem Lance ohdio_rss.py puis pousse les flux mis a jour sur GitHub.
+rem Lance ohdio_rss.py et qub_rss.py puis pousse les flux mis a jour sur GitHub.
 chcp 65001 >nul
 setlocal
 cd /d "%~dp0"
@@ -12,10 +12,12 @@ echo === Generation des flux pour OHDIO
 python ohdio_rss.py || goto :erreur
 echo === Generation des flux pour QUB
 python qub_rss.py || goto :erreur
+echo === Page d'accueil (liste des flux)
+python index_rss.py || goto :erreur
 
 echo.
 echo === Envoi sur GitHub
-git add docs cache_audio.json
+git add docs cache_audio.json emissions.txt
 git diff --cached --quiet && (
     echo Aucun changement a envoyer.
     goto :fin

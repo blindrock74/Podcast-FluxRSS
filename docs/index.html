@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mes flux balados</title>
+<style>
+  :root { --fond: #fafafa; --carte: #fff; --texte: #222; --doux: #666; --bord: #ddd; --accent: #0b6bcb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fond: #16181b; --carte: #202328; --texte: #e8e8e8; --doux: #a0a4aa; --bord: #33373d; --accent: #5aa9f5; }
+  }
+  * { box-sizing: border-box; }
+  body { font-family: system-ui, sans-serif; max-width: 52rem; margin: 0 auto; padding: 1rem;
+         line-height: 1.45; color: var(--texte); background: var(--fond); }
+  header { margin-bottom: 1.5rem; }
+  h1 { margin: 0 0 .25rem; }
+  header p { margin: 0; color: var(--doux); }
+  ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem; }
+  .carte { display: flex; gap: 1rem; align-items: center; background: var(--carte);
+            border: 1px solid var(--bord); border-radius: 10px; padding: .75rem; }
+  .carte img { display: block; width: 96px; height: 96px; border-radius: 8px; object-fit: cover; flex: none; }
+  .info { flex: 1; min-width: 0; }
+  h2 { font-size: 1.05rem; margin: 0; }
+  h2 a { color: inherit; text-decoration: none; }
+  h2 a:hover { text-decoration: underline; }
+  .meta { color: var(--doux); font-size: .85rem; margin: .15rem 0 .5rem; }
+  .url { display: flex; gap: .4rem; }
+  .url input { flex: 1; min-width: 0; font: .8rem ui-monospace, monospace; padding: .35rem .5rem;
+               color: var(--texte); background: var(--fond); border: 1px solid var(--bord); border-radius: 6px; }
+  .url button { flex: none; font: inherit; font-size: .85rem; padding: .35rem .8rem; cursor: pointer;
+                color: #fff; background: var(--accent); border: 0; border-radius: 6px; }
+  .url button.ok { background: #2e8b57; }
+  @media (max-width: 30rem) { .carte img { width: 64px; height: 64px; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Mes flux balados</h1>
+  <p>20 flux · mis à jour le 29 novembre 2026 · copiez l'URL dans votre application de balados</p>
+</header>
+<ul>
+<li class="carte">
+  <a href="aujourd-hui-l-histoire.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/emission/1x1/aujourdhui-lhistoire-visuel-moteur-maxime-coutie.jpg" alt="" loading="lazy" width="96" height="96"></a>
+  <div class="info">
+    <h2><a href="aujourd-hui-l-histoire.html">Aujourd&#x27;hui l&#x27;histoire</a></h2>
+    <p class="meta">Radio-Canada · 1447 épisodes · dernier : 5 novembre 2026</p>
+    <div class="url">
+      <input type="text" readonly value="https://blindrock74.github.io/Podcast-FluxRSS/aujourd-hui-l-histoire.xml" aria-label="URL du flux Aujourd&#x27;hui l&#x27;histoire">
+      <button type="button" data-url="https://blindrock74.github.io/Podcast-FluxRSS/aujourd-hui-l-histoire.xml">Copier</button>
+    </div>
+  </div>
+</li>
+<li class="carte">
+  <a href="ca-sexplique-balado-info-alexis-de-lancer.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/ca-sexplique-balado-premiere.jpg" alt="" loading="lazy" width="96" height="96"></a>
+  <div class="info">
+    <h2><a href="ca-sexplique-balado-info-alexis-de-lancer.html">Ça s&#x27;explique</a></h2>
+    <p class="meta">Radio-Canada · 1505 épisodes · dernier : 5 novembre 2026</p>
+    <div class="url">
+      <input type="text" readonly value="https://blindrock74.github.io/Podcast-FluxRSS/ca-sexplique-balado-info-alexis-de-lancer.xml" aria-label="URL du flux Ça s&#x27;explique">
+      <button type="button" data-url="https://blindrock74.github.io/Podcast-FluxRSS/ca-sexplique-balado-info-alexis-de-lancer.xml">Copier</button>
+    </div>
+  </div>
+</li>
+<li class="carte">
+  <a href="chiens-ecrases-nouvelles-insolites-sous-la-loupe.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/chiens-ecrases-ohdio-visuel-moteur.jpg" alt="" loading="lazy" width="96" height="96"></a>
+  <div class="info">
+    <h2><a href="chiens-ecrases-nouvelles-insolites-sous-la-loupe.html">Chiens écrasés : nouvelles insolites sous la loupe</a></h2>
+    <p class="meta">Radio-Canada · 13 épisodes · dernier : 15 décembre 2025</p>
+    <div class="url">
+      <input type="text" readonly value="https://blindrock74.github.io/Podcast-FluxRSS/chiens-ecrases-nouvelles-insolites-sous-la-loupe.xml" aria-label="URL du flux Chiens écrasés : nouvelles insolites sous la loupe">
+      <button type="button" data-url="https://blindrock74.github.io/Podcast-FluxRSS/chiens-ecrases-nouvelles-insolites-sous-la-loupe.xml">Copier</button>
+    </div>
+  </div>
+</li>
+<li class="carte">
+  <a href="contact-avec-stephan-bureau.html"><img src="https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/5d2ac7a2-858e-4b84-9a7f-af96016df29f/image.jpg?t=1706562609&amp;size=Large" alt="" loading="lazy" width="96" height="96"></a>
+  <div class="info">
+    <h2><a href="contact-avec-stephan-bureau.html">Contact - avec Stéphan Bureau</a></h2>
+    <p class="meta">QUB radio · 154 épisodes · dernier : 5 novembre 2026</p>
+    <div class="url">
+      <input type="text" readonly value="https://blindrock74.github.io/Podcast-FluxRSS/contact-avec-stephan-bureau.xml" aria-label="URL du flux Contact - avec Stéphan Bureau">
+      <button type="button" data-url="https://blindrock74.github.io/Podcast-FluxRSS/contact-avec-stephan-bureau.xml">Copier</button>
+    </div>
+  </div>
+</li>
+<li class="carte">
+  <a href="decrypteurs.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/visuel-moteur-les-decrypteurs-balado-2026.jpg" alt="" loading="lazy" width="96" height="96"></a>
+  <div class="info">
+    <h2><a href="decrypteurs.html">Décrypteurs : le balado</a></h2>
+    <p class="meta">Radio-Canada · 117 épisodes · dernier : 6 novembre 2026</p>
+    <div class="url">
+      <input type="text" readonly value="https://blindrock74.github.io/Podcast-FluxRSS/decrypteurs.xml" aria-label="URL du flux Décrypteurs : le balado">
+      <button type="button" data-url="https://blindrock74.github.io/Podcast-FluxRSS/decrypteurs.xml">Copier</button>
+    </div>
+  </div>
+</li>
+<li class="carte">
+  <a href="devine-qui-vient-souper-richard-martineau-et-sophie-durocher.html"><img src="https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/f79a2502-7291-49c8-819d-a984015b53de/image.jpg?t=1706649501&amp;size=Large" alt="" loading="lazy" width="96" height="96"></a>
+  <div class="info">
+    <h2><a href="devine-qui-vient-souper-richard-martineau-et-sophie-durocher.html">Devine qui vient souper? - Richard Martineau et Sophie Durocher</a></h2>
+    <p class="meta">QUB radio · 52 épisodes · dernier : 25 novembre 2021</p>
+    <div class="url">
+      <input type="text" readonly value="https://blindrock74.github.io/Podcast-FluxRSS/devine-qui-vient-souper-richard-martineau-et-sophie-durocher.xml" aria-label="URL du flux Devine qui vient souper? - Richard Martineau et Sophie Durocher">
+      <button type="button" data-url="https://blindrock74.github.io/Podcast-FluxRSS/devine-qui-vient-souper-richard-martineau-et-sophie-durocher.xml">Copier</button>
+    </div>
+  </div>
+</li>
+<li class="carte">
+  <a href="ecotherapie-journal-dun-cataclysme.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/ohdio-balado-ecotherapie-journal-cataclysme.jpg" alt="" loading="lazy" width="96" height="96"></a>
+  <div class="info">
+    <h2><a href="ecotherapie-journal-dun-cataclysme.html">Écothérapie : journal d&#x27;un cataclysme</a></h2>
+    <p class="meta">Radio-Canada · 8 épisodes · dernier : 10 octobre 2025</p>
+    <div class="url">
+      <input type="text" readonly value="https://blindrock74.github.io/Podcast-FluxRSS/ecotherapie-journal-dun-cataclysme.xml" aria-label="URL du flux Écothérapie : journal d&#x27;un cataclysme">
+      <button type="button" data-url="https://blindrock74.github.io/Podcast-FluxRSS/ecotherapie-journal-dun-cataclysme.xml">Copier</button>
+    </div>
+  </div>
+</li>
+<li class="carte">
+  <a href="enquete-de-crime-une-histoire-presque-vraie.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/ohdio-balado-enquete-de-crime.jpg" alt="" loading="lazy" width="96" height="96"></a>
+  <div class="info">
+    <h2><a href="enquete-de-crime-une-histoire-presque-vraie.html">Enquête de crime : une histoire presque vraie</a></h2>
+    <p class="meta">Radio-Canada · 8 épisodes · dernier : 2 décembre 2024</p>
+    <div class="url">
+      <input type="text" readonly value="https://blindrock74.github.io/Podcast-FluxRSS/enquete-de-crime-une-histoire-presque-vraie.xml" aria-label="URL du flux Enquête de crime : une histoire presque vraie">
+      <button type="button" data-url="https://blindrock74.github.io/Podcast-FluxRSS/enquete-de-crime-une-histoire-presque-vraie.xml">Copier</button>
+    </div>
+  </div>
+</li>
+<li class="carte">
+  <a href="histoires-de-crimes.html"><img src="https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/a17d35b3-9e91-4534-95d7-b11e01087924/image.jpg?t=1708618432&amp;size=Large" alt="" loading="lazy" width="96" height="96"></a>
+  <div class="info">
+    <h2><a href="histoires-de-crimes.html">Histoires de crimes</a></h2>
+    <p class="meta">QUB radio · 34 épisodes · dernier : 23 octobre 2026</p>
+    <div class="url">
+      <input type="text" readonly value="https://blindrock74.github.io/Podcast-FluxRSS/histoires-de-crimes.xml" aria-label="URL du flux Histoires de crimes">
+      <button type="button" data-url="https://blindrock74.github.io/Podcast-FluxRSS/histoires-de-crimes.xml">Copier</button>
+    </div>
+  </div>
+</li>
+<li class="carte">
+  <a href="histoires-enquete-reportage-proces-affaire-judiciaire.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/histoires-denquete-le-tueur-invisible-distanbul-visuel-moteur.jpg" alt="" loading="lazy" width="96" height="96"></a>
+  <div class="info">
+    <h2><a href="histoires-enquete-reportage-proces-affaire-judiciaire.html">Histoires d&#x27;Enquête</a></h2>
+    <p class="meta">Radio-Canada · 55 épisodes · dernier : 15 octobre 2026</p>
+    <div class="url">
+      <input type="text" readonly value="https://blindrock74.github.io/Podcast-FluxRSS/histoires-enquete-reportage-proces-affaire-judiciaire.xml" aria-label="URL du flux Histoires d&#x27;Enquête">
+      <button type="button" data-url="https://blindrock74.github.io/Podcast-FluxRSS/histoires-enquete-reportage-proces-affaire-judiciaire.xml">Copier</button>
+    </div>
+  </div>
+</li>
+<li class="carte">
+  <a href="ia-tu-pense.html"><img src="https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/f987d04a-a0e8-4dc1-80df-b42101041165/image.jpg?t=1775231217&amp;size=Large" alt="" loading="lazy" width="96" height="96"></a>
+  <div class="info">
+    <h2><a href="ia-tu-pense.html">iA-tu pensé?</a></h2>
+    <p class="meta">QUB radio · 25 épisodes · dernier : 6 novembre 2026</p>
+    <div class="url">
+      <input type="text" readonly value="https://blindrock74.github.io/Podcast-FluxRSS/ia-tu-pense.xml" aria-label="URL du flux iA-tu pensé?">
+      <button type="button" data-url="https://blindrock74.github.io/Podcast-FluxRSS/ia-tu-pense.xml">Copier</button>
+    </div>
+  </div>
+</li>
+<li class="carte">
+  <a href="la-journee-est-encore-jeune.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/emission/1x1/la-journee-est-encore-jeune-visuel-moteur.jpg" alt="" loading="lazy" width="96" height="96"></a>
+  <div class="info">
+    <h2><a href="la-journee-est-encore-jeune.html">La journée (est encore jeune)</a></h2>
+    <p class="meta">Radio-Canada · 850 épisodes · dernier : 6 novembre 2026</p>
+    <div class="url">
+      <input type="text" readonly value="https://blindrock74.github.io/Podcast-FluxRSS/la-journee-est-encore-jeune.xml" aria-label="URL du flux La journée (est encore jeune)">
+      <button type="button" data-url="https://blindrock74.github.io/Podcast-FluxRSS/la-journee-est-encore-jeune.xml">Copier</button>
+    </div>
+  </div>
+</li>
+<li class="carte">
+  <a href="le-balado-le-parloir.html"><img src="https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/9a85d929-81bc-49c8-a4f6-b3ec01731d34/image.jpg?t=1770676276&amp;size=Large" alt="" loading="lazy" width="96" height="96"></a>
+  <div class="info">
+    <h2><a href="le-balado-le-parloir.html">Le balado Le Parloir</a></h2>
+    <p class="meta">QUB radio · 16 épisodes · dernier : 1 juin 2026</p>
+    <div class="url">
+      <input type="text" readonly value="https://blindrock74.github.io/Podcast-FluxRSS/le-balado-le-parloir.xml" aria-label="URL du flux Le balado Le Parloir">
+      <button type="button" data-url="https://blindrock74.github.io/Podcast-FluxRSS/le-balado-le-parloir.xml">Copier</button>
+    </div>
+  </div>
+</li>
+<li class="carte">
+  <a href="le-sac-de-chips.html"><img src="https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/2389c018-e11f-4141-be2a-b22f0174cf29/image.jpg?t=1787840141&amp;size=Large" alt="" loading="lazy" width="96" height="96"></a>
+  <div class="info">
+    <h2><a href="le-sac-de-chips.html">Le podcast du Sac de chips</a></h2>
+    <p class="meta">QUB radio · 34 épisodes · dernier : 4 septembre 2025</p>
+    <div class="url">
+      <input type="text" readonly value="https://blindrock74.github.io/Podcast-FluxRSS/le-sac-de-chips.xml" aria-label="URL du flux Le podcast du Sac de chips">
+      <button type="button" data-url="https://blindrock74.github.io/Podcast-FluxRSS/le-sac-de-chips.xml">Copier</button>
+    </div>
+  </div>
+</li>
+<li class="carte">
+  <a href="pires-moments-histoire-charles-beauchesne-humoriste.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/les-pires-moments-de-lhistoire-saison-8.jpg" alt="" loading="lazy" width="96" height="96"></a>
+  <div class="info">
+    <h2><a href="pires-moments-histoire-charles-beauchesne-humoriste.html">Les pires moments de l&#x27;histoire</a></h2>
+    <p class="meta">Radio-Canada · 52 épisodes · dernier : 30 janvier 2026</p>
+    <div class="url">
+      <input type="text" readonly value="https://blindrock74.github.io/Podcast-FluxRSS/pires-moments-histoire-charles-beauchesne-humoriste.xml" aria-label="URL du flux Les pires moments de l&#x27;histoire">
+      <button type="button" data-url="https://blindrock74.github.io/Podcast-FluxRSS/pires-moments-histoire-charles-beauchesne-humoriste.xml">Copier</button>
+    </div>
+  </div>
+</li>
+<li class="carte">
+  <a href="lhistoire-est-encore-jeune.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg" alt="" loading="lazy" width="96" height="96"></a>
+  <div class="info">
+    <h2><a href="lhistoire-est-encore-jeune.html">L’histoire (est encore jeune)</a></h2>
+    <p class="meta">Radio-Canada · 4 épisodes · dernier : 5 novembre 2026</p>
+    <div class="url">
+      <input type="text" readonly value="https://blindrock74.github.io/Podcast-FluxRSS/lhistoire-est-encore-jeune.xml" aria-label="URL du flux L’histoire (est encore jeune)">
+      <button type="button" data-url="https://blindrock74.github.io/Podcast-FluxRSS/lhistoire-est-encore-jeune.xml">Copier</button>
+    </div>
+  </div>
+</li>
+<li class="carte">
+  <a href="louis-blouin-aux-etats-unis-de-trump.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/louis-blouin-aux-etats-unis-de-trump-ohdio-visuel-moteur.jpg" alt="" loading="lazy" width="96" height="96"></a>
+  <div class="info">
+    <h2><a href="louis-blouin-aux-etats-unis-de-trump.html">Louis Blouin aux États-Unis de Trump</a></h2>
+    <p class="meta">Radio-Canada · 9 épisodes · dernier : 29 octobre 2026</p>
+    <div class="url">
+      <input type="text" readonly value="https://blindrock74.github.io/Podcast-FluxRSS/louis-blouin-aux-etats-unis-de-trump.xml" aria-label="URL du flux Louis Blouin aux États-Unis de Trump">
+      <button type="button" data-url="https://blindrock74.github.io/Podcast-FluxRSS/louis-blouin-aux-etats-unis-de-trump.xml">Copier</button>
+    </div>
+  </div>
+</li>
+<li class="carte">
+  <a href="moteur-de-recherche.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/emission/1x1/moteur-de-recherche-ohdio-visuel-moteur-2025-matthieu-dugal.jpg" alt="" loading="lazy" width="96" height="96"></a>
+  <div class="info">
+    <h2><a href="moteur-de-recherche.html">Moteur de recherche</a></h2>
+    <p class="meta">Radio-Canada · 1519 épisodes · dernier : 6 novembre 2026</p>
+    <div class="url">
+      <input type="text" readonly value="https://blindrock74.github.io/Podcast-FluxRSS/moteur-de-recherche.xml" aria-label="URL du flux Moteur de recherche">
+      <button type="button" data-url="https://blindrock74.github.io/Podcast-FluxRSS/moteur-de-recherche.xml">Copier</button>
+    </div>
+  </div>
+</li>
+<li class="carte">
+  <a href="sans-vice-cache.html"><img src="https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/6fc5bdce-c599-4c28-bcb2-b35200f02f9e/image.jpg?t=1757342075&amp;size=Large" alt="" loading="lazy" width="96" height="96"></a>
+  <div class="info">
+    <h2><a href="sans-vice-cache.html">Sans vice caché</a></h2>
+    <p class="meta">QUB radio · 49 épisodes · dernier : 6 novembre 2026</p>
+    <div class="url">
+      <input type="text" readonly value="https://blindrock74.github.io/Podcast-FluxRSS/sans-vice-cache.xml" aria-label="URL du flux Sans vice caché">
+      <button type="button" data-url="https://blindrock74.github.io/Podcast-FluxRSS/sans-vice-cache.xml">Copier</button>
+    </div>
+  </div>
+</li>
+<li class="carte">
+  <a href="le-monde-a-l-envers.html"><img src="https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/a563e634-c95e-45ed-b79a-aefb00da0cda/image.jpg?t=1792113168&amp;size=Large" alt="" loading="lazy" width="96" height="96"></a>
+  <div class="info">
+    <h2><a href="le-monde-a-l-envers.html">Troublant - Christian Page</a></h2>
+    <p class="meta">QUB radio · 29 épisodes · dernier : 1 mai 2023</p>
+    <div class="url">
+      <input type="text" readonly value="https://blindrock74.github.io/Podcast-FluxRSS/le-monde-a-l-envers.xml" aria-label="URL du flux Troublant - Christian Page">
+      <button type="button" data-url="https://blindrock74.github.io/Podcast-FluxRSS/le-monde-a-l-envers.xml">Copier</button>
+    </div>
+  </div>
+</li>
+</ul>
+<script>
+document.addEventListener("click", async (e) => {
+  const b = e.target.closest("button[data-url]");
+  if (!b) return;
+  const input = b.previousElementSibling;
+  try {
+    await navigator.clipboard.writeText(b.dataset.url);
+  } catch {
+    input.select();
+    document.execCommand("copy");
+  }
+  b.textContent = "Copié ✓";
+  b.classList.add("ok");
+  setTimeout(() => { b.textContent = "Copier"; b.classList.remove("ok"); }, 1500);
+});
+document.addEventListener("focusin", (e) => { if (e.target.matches(".url input")) e.target.select(); });
+</script>
+</body>
+</html>
