@@ -22,7 +22,7 @@ Sceptique? Parfait. Croyant? Encore mieux. Une chose est sûre : après l’éco
 Troublant. Parce que certaines vérités ne veulent pas être trouvées.</description>
     <language>fr-ca</language>
     <copyright>QUB radio</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 11:00:25 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 11:00:17 -0500</lastBuildDate>
     <image>
       <url>https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/a563e634-c95e-45ed-b79a-aefb00da0cda/image.jpg?t=1792113168&amp;size=Large</url>
       <title>Troublant - Christian Page</title>
@@ -36,6 +36,23 @@ Troublant. Parce que certaines vérités ne veulent pas être trouvées.</descri
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Messmer: un subterfuge ou du concret? Voici ce qu&#x27;en pense Christian Page!</title>
+      <link>https://www.qub.ca/balado/troublant-christian-page/messmer-un-subterfuge-ou-du-concret-voici-ce-qu-en-pense-christian-page-1516866032</link>
+      <guid isPermaLink="false">qub-2f10a753-627b-446b-83fd-b51201034791</guid>
+      <pubDate>Mon, 30 Nov 2026 15:45:31 +0000</pubDate>
+      <description>Retour sur l’entrevue de Messmer.
+
+Phénomènes de l’étrange avec Christian Page, spécialiste du paranormal.
+
+ 
+
+Regardez aussi cette discussion en vidéo via https://www.qub.ca/videos ou en vous abonnant à QUB télé : https://www.tvaplus.ca/qub ou sur la chaîne YouTube QUB https://www.youtube.com/@qub_radio</description>
+      <enclosure url="https://traffic.omny.fm/d/clips/bf51a523-1f9d-4e51-9cdf-a8d501394d60/a563e634-c95e-45ed-b79a-aefb00da0cda/2f10a753-627b-446b-83fd-b51201034791/audio.mp3" length="5929022" type="audio/mpeg"/>
+      <itunes:duration>353</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Est-ce le DIABLE? Une étrange créature aperçue au New Jersey…</title>
       <link>https://www.qub.ca/balado/troublant-christian-page/est-ce-le-diable-une-etrange-creature-apercue-au-new-jersey-28057152</link>
