@@ -6,7 +6,7 @@
     <description>&lt;p&gt;Comprendre notre passé, c&#x27;est comprendre ce que nous avons été pour mieux comprendre qui nous sommes aujourd&#x27;hui. Maxime Coutié aborde un fait, un événement ou une idée qui a marqué l&#x27;histoire, la nôtre ou celle des autres, en compagnie d&#x27;un ou de plusieurs invités. Les sujets peuvent être sérieux ou légers.&lt;/p&gt;&lt;p&gt;Regards de jeunes, regards empreints d&#x27;expérience, regards de femmes, regards d&#x27;hommes, regards d&#x27;ici et d&#x27;ailleurs... l&#x27;émission aborde le passé dans toutes ses dimensions&amp;nbsp;: histoire politique, histoire sociale, histoire populaire. Naturellement, les événements liés à l&#x27;histoire contemporaine sont illustrés par des extraits d&#x27;archives sonores tirés de la collection de Radio-Canada.&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Thu, 26 Nov 2026 16:01:10 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:01:12 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/emission/1x1/aujourdhui-lhistoire-visuel-moteur-maxime-coutie.jpg</url>
       <title>Aujourd&#x27;hui l&#x27;histoire</title>
@@ -22,11 +22,21 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
-      <title>Jeudi 26 novembre 2026</title>
+      <title>Le Bloc populaire, un parti né de l’opposition à la conscription de 1942</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1242886/lundi-30-novembre-2026</link>
+      <guid isPermaLink="false">ohdio-1242886</guid>
+      <pubDate>Mon, 30 Nov 2026 20:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Le Bloc populaire est né de l’opposition à la conscription de 1942, et s’inspirait des idées d’Henri Bourassa. L’historien Pierre&amp;nbsp;B.&amp;nbsp;Berthelot explique pourquoi les succès de ce parti ont été limités.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/afe4a1e5-964e-4cb2-b5ab-639a6352fb05/2026-11-30_15_06_00_aujourdhuilhistoire_0000_128.mp4" length="30173675" type="audio/mp4"/>
+      <itunes:duration>1380</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>La route 66, 100 ans de mythe et de liberté</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1242813/jeudi-26-novembre-2026</link>
       <guid isPermaLink="false">ohdio-1242813</guid>
       <pubDate>Thu, 26 Nov 2026 20:06:00 +0000</pubDate>
-      <description></description>
+      <description>&lt;p&gt;Longue de 4000&amp;nbsp;km, la route 66&amp;nbsp;traverse 8&amp;nbsp;États américains et 3&amp;nbsp;fuseaux horaire. La «&amp;nbsp;route mère&amp;nbsp;», ce long ruban d’asphalte entre Chicago et Los Angeles, incarne l’aventure, la liberté, la nostalgie et l’espoir d’une vie meilleure. L’historien Harold Bérubé nous dit pourquoi elle est restée mythique.&lt;/p&gt;</description>
       <enclosure url="https://rcavmedias-download.akamaized.net/mp4/ad1b573a-270a-4eea-8151-65aef314b847/2026-11-26_15_06_00_aujourdhuilhistoire_0000_128.mp4" length="30176570" type="audio/mp4"/>
       <itunes:duration>1380</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
