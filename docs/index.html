@@ -15,6 +15,10 @@
   header { margin-bottom: 1.5rem; }
   h1 { margin: 0 0 .25rem; }
   header p { margin: 0; color: var(--doux); }
+  .tri { display: flex; gap: .4rem; align-items: center; margin-top: .75rem; color: var(--doux); font-size: .85rem; }
+  .tri button { font: inherit; padding: .25rem .7rem; cursor: pointer; color: var(--texte);
+                background: var(--carte); border: 1px solid var(--bord); border-radius: 999px; }
+  .tri button[aria-pressed="true"] { color: #fff; background: var(--accent); border-color: var(--accent); }
   ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem; }
   .carte { display: flex; gap: 1rem; align-items: center; background: var(--carte);
             border: 1px solid var(--bord); border-radius: 10px; padding: .75rem; }
@@ -37,9 +41,14 @@
 <header>
   <h1>Mes flux balados</h1>
   <p>23 flux · mis à jour le 2 décembre 2026 · copiez l'URL dans votre application de balados</p>
+  <div class="tri" role="group" aria-label="Trier les flux">
+    Trier :
+    <button type="button" data-tri="alpha" aria-pressed="true">A → Z</button>
+    <button type="button" data-tri="recent" aria-pressed="false">Plus récent</button>
+  </div>
 </header>
 <ul>
-<li class="carte">
+<li class="carte" data-alpha="aujourdhui lhistoire" data-date="2026-12-01T20:06:00+00:00">
   <a href="aujourd-hui-l-histoire.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/emission/1x1/aujourdhui-lhistoire-visuel-moteur-maxime-coutie.jpg" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="aujourd-hui-l-histoire.html">Aujourd&#x27;hui l&#x27;histoire</a></h2>
@@ -50,7 +59,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="ca sexplique" data-date="2026-12-02T10:00:00+00:00">
   <a href="ca-sexplique-balado-info-alexis-de-lancer.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/ca-sexplique-balado-premiere.jpg" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="ca-sexplique-balado-info-alexis-de-lancer.html">Ça s&#x27;explique</a></h2>
@@ -61,7 +70,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="chiens ecrases  nouvelles insolites sous la loupe" data-date="2025-12-15T11:00:00+00:00">
   <a href="chiens-ecrases-nouvelles-insolites-sous-la-loupe.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/chiens-ecrases-ohdio-visuel-moteur.jpg" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="chiens-ecrases-nouvelles-insolites-sous-la-loupe.html">Chiens écrasés : nouvelles insolites sous la loupe</a></h2>
@@ -72,7 +81,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="contact  avec stephan bureau" data-date="2026-11-26T11:00:00+00:00">
   <a href="contact-avec-stephan-bureau.html"><img src="https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/5d2ac7a2-858e-4b84-9a7f-af96016df29f/image.jpg?t=1706562609&amp;size=Large" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="contact-avec-stephan-bureau.html">Contact - avec Stéphan Bureau</a></h2>
@@ -83,7 +92,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="decrypteurs  le balado" data-date="2026-11-27T17:05:00+00:00">
   <a href="decrypteurs.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/visuel-moteur-les-decrypteurs-balado-2026.jpg" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="decrypteurs.html">Décrypteurs : le balado</a></h2>
@@ -94,7 +103,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="devine qui vient souper  richard martineau et sophie durocher" data-date="2021-11-25T18:46:49+00:00">
   <a href="devine-qui-vient-souper-richard-martineau-et-sophie-durocher.html"><img src="https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/f79a2502-7291-49c8-819d-a984015b53de/image.jpg?t=1706649501&amp;size=Large" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="devine-qui-vient-souper-richard-martineau-et-sophie-durocher.html">Devine qui vient souper? - Richard Martineau et Sophie Durocher</a></h2>
@@ -105,7 +114,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="ecotherapie  journal dun cataclysme" data-date="2025-10-10T10:00:00+00:00">
   <a href="ecotherapie-journal-dun-cataclysme.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/ohdio-balado-ecotherapie-journal-cataclysme.jpg" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="ecotherapie-journal-dun-cataclysme.html">Écothérapie : journal d&#x27;un cataclysme</a></h2>
@@ -116,7 +125,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="enquete de crime  une histoire presque vraie" data-date="2024-12-02T11:06:00+00:00">
   <a href="enquete-de-crime-une-histoire-presque-vraie.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/ohdio-balado-enquete-de-crime.jpg" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="enquete-de-crime-une-histoire-presque-vraie.html">Enquête de crime : une histoire presque vraie</a></h2>
@@ -127,7 +136,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="histoires de crimes" data-date="2026-11-27T05:00:00+00:00">
   <a href="histoires-de-crimes.html"><img src="https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/a17d35b3-9e91-4534-95d7-b11e01087924/image.jpg?t=1708618432&amp;size=Large" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="histoires-de-crimes.html">Histoires de crimes</a></h2>
@@ -138,7 +147,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="histoires denquete" data-date="2026-10-15T10:00:00+00:00">
   <a href="histoires-enquete-reportage-proces-affaire-judiciaire.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/histoires-denquete-le-tueur-invisible-distanbul-visuel-moteur.jpg" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="histoires-enquete-reportage-proces-affaire-judiciaire.html">Histoires d&#x27;Enquête</a></h2>
@@ -149,7 +158,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="hors des ondes avec patrice roy" data-date="2026-11-22T16:00:00+00:00">
   <a href="hors-des-ondes-avec-patrice-roy.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/hors-des-ondes-balado-visuel-moteur-ohdio.jpg" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="hors-des-ondes-avec-patrice-roy.html">Hors des ondes avec Patrice Roy</a></h2>
@@ -160,7 +169,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="iatu pense" data-date="2026-11-27T21:00:00+00:00">
   <a href="ia-tu-pense.html"><img src="https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/f987d04a-a0e8-4dc1-80df-b42101041165/image.jpg?t=1775231217&amp;size=Large" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="ia-tu-pense.html">iA-tu pensé?</a></h2>
@@ -171,7 +180,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="la fausse bonne idee" data-date="2026-10-08T10:00:00+00:00">
   <a href="la-fausse-bonne-idee.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/la-fausse-bonne-idee-visuel-moteur.jpg" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="la-fausse-bonne-idee.html">La fausse bonne idée</a></h2>
@@ -182,7 +191,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="la journee est encore jeune" data-date="2026-12-01T19:30:00+00:00">
   <a href="la-journee-est-encore-jeune.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/emission/1x1/la-journee-est-encore-jeune-visuel-moteur.jpg" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="la-journee-est-encore-jeune.html">La journée (est encore jeune)</a></h2>
@@ -193,7 +202,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="le balado le parloir" data-date="2026-06-01T10:00:00+00:00">
   <a href="le-balado-le-parloir.html"><img src="https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/9a85d929-81bc-49c8-a4f6-b3ec01731d34/image.jpg?t=1770676276&amp;size=Large" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="le-balado-le-parloir.html">Le balado Le Parloir</a></h2>
@@ -204,7 +213,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="le podcast du sac de chips" data-date="2025-09-04T19:41:19+00:00">
   <a href="le-sac-de-chips.html"><img src="https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/2389c018-e11f-4141-be2a-b22f0174cf29/image.jpg?t=1787840141&amp;size=Large" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="le-sac-de-chips.html">Le podcast du Sac de chips</a></h2>
@@ -215,7 +224,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="les pires moments de lhistoire" data-date="2026-01-30T11:04:00+00:00">
   <a href="pires-moments-histoire-charles-beauchesne-humoriste.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/les-pires-moments-de-lhistoire-saison-8.jpg" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="pires-moments-histoire-charles-beauchesne-humoriste.html">Les pires moments de l&#x27;histoire</a></h2>
@@ -226,7 +235,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="lhistoire est encore jeune" data-date="2026-12-01T23:30:00+00:00">
   <a href="lhistoire-est-encore-jeune.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="lhistoire-est-encore-jeune.html">L’histoire (est encore jeune)</a></h2>
@@ -237,7 +246,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="louis blouin aux etatsunis de trump" data-date="2026-10-29T10:00:00+00:00">
   <a href="louis-blouin-aux-etats-unis-de-trump.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/louis-blouin-aux-etats-unis-de-trump-ohdio-visuel-moteur.jpg" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="louis-blouin-aux-etats-unis-de-trump.html">Louis Blouin aux États-Unis de Trump</a></h2>
@@ -248,7 +257,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="moteur de recherche" data-date="2026-12-02T00:06:00+00:00">
   <a href="moteur-de-recherche.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/emission/1x1/moteur-de-recherche-ohdio-visuel-moteur-2025-matthieu-dugal.jpg" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="moteur-de-recherche.html">Moteur de recherche</a></h2>
@@ -259,7 +268,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="moteur de recherche temoin" data-date="2026-11-27T00:06:00+00:00">
   <a href="temoin-moteur.html"><img src="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/emission/1x1/moteur-de-recherche-ohdio-visuel-moteur-2025-matthieu-dugal.jpg" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="temoin-moteur.html">Moteur de recherche (temoin)</a></h2>
@@ -270,7 +279,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="sans vice cache" data-date="2026-11-27T21:00:00+00:00">
   <a href="sans-vice-cache.html"><img src="https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/6fc5bdce-c599-4c28-bcb2-b35200f02f9e/image.jpg?t=1757342075&amp;size=Large" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="sans-vice-cache.html">Sans vice caché</a></h2>
@@ -281,7 +290,7 @@
     </div>
   </div>
 </li>
-<li class="carte">
+<li class="carte" data-alpha="troublant  christian page" data-date="2026-12-02T15:36:49+00:00">
   <a href="le-monde-a-l-envers.html"><img src="https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/a563e634-c95e-45ed-b79a-aefb00da0cda/image.jpg?t=1792113168&amp;size=Large" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="le-monde-a-l-envers.html">Troublant - Christian Page</a></h2>
@@ -294,6 +303,20 @@
 </li>
 </ul>
 <script>
+// Tri des cartes : alphabétique ou dernier épisode le plus récent d'abord (choix retenu par le navigateur).
+const liste = document.querySelector("ul");
+function trier(mode) {
+  const cartes = [...liste.children];
+  cartes.sort(mode === "recent"
+    ? (a, b) => b.dataset.date.localeCompare(a.dataset.date) || a.dataset.alpha.localeCompare(b.dataset.alpha)
+    : (a, b) => a.dataset.alpha.localeCompare(b.dataset.alpha));
+  liste.append(...cartes);
+  document.querySelectorAll("[data-tri]").forEach(b => b.setAttribute("aria-pressed", b.dataset.tri === mode));
+  try { localStorage.setItem("tri", mode); } catch {}
+}
+document.querySelectorAll("[data-tri]").forEach(b => b.addEventListener("click", () => trier(b.dataset.tri)));
+try { if (localStorage.getItem("tri") === "recent") trier("recent"); } catch {}
+
 document.addEventListener("click", async (e) => {
   const b = e.target.closest("button[data-url]");
   if (!b) return;

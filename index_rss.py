@@ -4,7 +4,7 @@ Usage : python index_rss.py
 """
 import unicodedata
 import xml.etree.ElementTree as ET
-from datetime import datetime
+from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from html import escape
 from pathlib import Path
@@ -49,7 +49,8 @@ def main():
     cartes = []
     for f in flux:
         url = PAGES + f["slug"] + ".xml"
-        cartes.append(f"""<li class="carte">
+        date = f["dernier"].astimezone(timezone.utc).isoformat() if f["dernier"] else ""
+        cartes.append(f"""<li class="carte" data-alpha="{escape(sans_accents(f['titre']))}" data-date="{date}">
   <a href="{f['slug']}.html"><img src="{escape(f['image'])}" alt="" loading="lazy" width="96" height="96"></a>
   <div class="info">
     <h2><a href="{f['slug']}.html">{escape(f['titre'])}</a></h2>
@@ -78,6 +79,10 @@ def main():
   header {{ margin-bottom: 1.5rem; }}
   h1 {{ margin: 0 0 .25rem; }}
   header p {{ margin: 0; color: var(--doux); }}
+  .tri {{ display: flex; gap: .4rem; align-items: center; margin-top: .75rem; color: var(--doux); font-size: .85rem; }}
+  .tri button {{ font: inherit; padding: .25rem .7rem; cursor: pointer; color: var(--texte);
+                background: var(--carte); border: 1px solid var(--bord); border-radius: 999px; }}
+  .tri button[aria-pressed="true"] {{ color: #fff; background: var(--accent); border-color: var(--accent); }}
   ul {{ list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem; }}
   .carte {{ display: flex; gap: 1rem; align-items: center; background: var(--carte);
             border: 1px solid var(--bord); border-radius: 10px; padding: .75rem; }}
@@ -100,11 +105,30 @@ def main():
 <header>
   <h1>Mes flux balados</h1>
   <p>{len(flux)} flux · mis à jour le {date_fr(datetime.now())} · copiez l'URL dans votre application de balados</p>
+  <div class="tri" role="group" aria-label="Trier les flux">
+    Trier :
+    <button type="button" data-tri="alpha" aria-pressed="true">A → Z</button>
+    <button type="button" data-tri="recent" aria-pressed="false">Plus récent</button>
+  </div>
 </header>
 <ul>
 {chr(10).join(cartes)}
 </ul>
 <script>
+// Tri des cartes : alphabétique ou dernier épisode le plus récent d'abord (choix retenu par le navigateur).
+const liste = document.querySelector("ul");
+function trier(mode) {{
+  const cartes = [...liste.children];
+  cartes.sort(mode === "recent"
+    ? (a, b) => b.dataset.date.localeCompare(a.dataset.date) || a.dataset.alpha.localeCompare(b.dataset.alpha)
+    : (a, b) => a.dataset.alpha.localeCompare(b.dataset.alpha));
+  liste.append(...cartes);
+  document.querySelectorAll("[data-tri]").forEach(b => b.setAttribute("aria-pressed", b.dataset.tri === mode));
+  try {{ localStorage.setItem("tri", mode); }} catch {{}}
+}}
+document.querySelectorAll("[data-tri]").forEach(b => b.addEventListener("click", () => trier(b.dataset.tri)));
+try {{ if (localStorage.getItem("tri") === "recent") trier("recent"); }} catch {{}}
+
 document.addEventListener("click", async (e) => {{
   const b = e.target.closest("button[data-url]");
   if (!b) return;
