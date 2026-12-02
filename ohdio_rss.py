@@ -14,8 +14,6 @@ from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from titres import titre_episode, titres_a_corriger
-
 
 BASE = "https://ici.radio-canada.ca"
 USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -187,7 +185,7 @@ def write_rss(path, slug, program, episodes, image):
     for ep in episodes:
         season = f"\n      <itunes:season>{ep['season']}</itunes:season>" if ep.get("season") else ""
         items.append(f"""    <item>
-      <title>{escape(titre_episode(re.sub(r'<[^>]+>', '', ep['title'])))}</title>
+      <title>{escape(re.sub(r'<[^>]+>', '', ep['title']))}</title>
       <link>{escape(ep['link'])}</link>
       <guid isPermaLink="false">ohdio-{ep['globalId']['id']}</guid>
       <pubDate>{format_datetime(ep['date'])}</pubDate>
@@ -234,7 +232,7 @@ def write_html(slug, program, episodes, image):
     for ep in episodes:
         d = ep["date"]
         blocks.append(f"""<article>
-  <h2><a href="{escape(ep['link'])}">{escape(titre_episode(ep['title']))}</a></h2>
+  <h2><a href="{escape(ep['link'])}">{escape(ep['title'])}</a></h2>
   <p class="meta">{d.day} {MOIS[d.month - 1]} {d.year} · {hms(ep['seconds'])}</p>
   <div class="desc">{ep['summary'] or ''}</div>
   <audio controls preload="none" src="{escape(ep['audio'])}"></audio>
@@ -291,8 +289,7 @@ def traiter(url):
         newest = max(avec_audio, key=lambda ep: ep["broadcastedFirstTimeAt"])
         contenu = feed.read_text("utf-8")
         if (f"<guid isPermaLink=\"false\">ohdio-{newest['globalId']['id']}</guid>" in contenu
-                and 'length="0"' not in contenu
-                and not titres_a_corriger(feed)):
+                and 'length="0"' not in contenu):
             print(f"Déjà à jour (dernier épisode : {newest['title']})")
             return
     program, episodes = fetch_all(path, first)
