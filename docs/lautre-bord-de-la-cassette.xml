@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>L’autre bord de la cassette</title>
+    <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette</link>
+    <description>&lt;p&gt;Si les grands événements de l’Histoire nous sont familiers, les récits officiels occultent parfois des trajectoires insolites, des figures oubliées ou des détails insoupçonnés. Accompagnée d&#x27;historiens et d&#x27;historiennes, Myriam Wojcik éclaire les angles morts du passé à travers des récits authentiques, surprenants et captivants.&lt;/p&gt;</description>
+    <language>fr-ca</language>
+    <copyright>Radio-Canada</copyright>
+    <lastBuildDate>Wed, 02 Dec 2026 12:14:01 -0500</lastBuildDate>
+    <image>
+      <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lautre-bord-de-la-cassette-ohdio-visuel-moteur.jpg</url>
+      <title>L’autre bord de la cassette</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette</link>
+    </image>
+    <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lautre-bord-de-la-cassette-ohdio-visuel-moteur.jpg"/>
+    <itunes:author>Radio-Canada</itunes:author>
+    <itunes:owner>
+      <itunes:name>Radio-Canada</itunes:name>
+      <itunes:email>radiohistoire@radio-canada.ca</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Comedy"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>L’Opération Tocsin-B</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1292157/loperation-tocsin-b</link>
+      <guid isPermaLink="false">ohdio-1292157</guid>
+      <pubDate>Mon, 30 Nov 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;Le 13 novembre 1961, des centaines de sirènes d’alarme retentissent partout au Canada, annonçant une attaque nucléaire imminente. Heureusement, il ne s’agit que d’une simulation. En pleine guerre froide, le gouvernement canadien organise le plus important exercice de défense civile de son histoire. Pourtant, cette opération d’envergure ne se déroulera pas exactement comme prévu.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/3686e8f8-ad7b-42e0-96fd-1b89422c9174/2026-11-26_12_24_51_lautreborddelacassetteohdio_0000_128.mp4" length="13041978" type="audio/mp4"/>
+      <itunes:duration>300</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Deux guerres, un même combat</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1292154/deux-guerres-un-meme-combat</link>
+      <guid isPermaLink="false">ohdio-1292154</guid>
+      <pubDate>Mon, 30 Nov 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;Durant les deux guerres mondiales, des milliers de membres des Premières Nations s’enrôlent volontairement dans l’armée canadienne. Parmi eux, Francis Pegahmagabow et Tommy Prince se distinguent par leurs exploits militaires. Après avoir combattu pour leur pays, ils devront se battre pour la reconnaissance de leurs droits.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/40d835a0-e616-42b7-8d31-45c96d0f61ff/2026-11-26_12_24_49_lautreborddelacassetteohdio_0000_128.mp4" length="13990070" type="audio/mp4"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Le prince en beurre</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1292151/le-prince-en-beurre</link>
+      <guid isPermaLink="false">ohdio-1292151</guid>
+      <pubDate>Mon, 30 Nov 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;En 1924, lors de l’Exposition impériale de Londres, le Canada présente une attraction pour le moins inusitée : une sculpture grandeur nature du prince de Galles réalisée avec 3000 livres de beurre canadien! Derrière cette étonnante création se cachent les ambitions économiques et politiques d’un pays en quête d’autonomie.&amp;nbsp;&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/25755f94-972a-4cb9-bb7e-54752cc539c2/2026-11-26_12_24_48_lautreborddelacassetteohdio_0000_128.mp4" length="13988972" type="audio/mp4"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>300 bunkers antiatomiques du Québec</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1292149/300-bunkers-antiatomiques-du-quebec</link>
+      <guid isPermaLink="false">ohdio-1292149</guid>
+      <pubDate>Mon, 30 Nov 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;Au début des années 1960, en pleine guerre froide, la menace d&amp;#x27;une attaque nucléaire plane sur le Québec. Pour se préparer au pire, on construit des centaines d&amp;#x27;abris antiatomiques un peu partout sur le territoire et on met plusieurs mesures en place pour survivre à une éventuelle catastrophe.&amp;nbsp;&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/3757b8b5-ac85-4f29-bee1-4cc4dd5e4b5b/2026-11-26_12_24_38_lautreborddelacassetteohdio_0000_128.mp4" length="13986880" type="audio/mp4"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Le diable dans les cheveux de la reine</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1290736/diable-cheveux-reine-catherine-tourangeau</link>
+      <guid isPermaLink="false">ohdio-1290736</guid>
+      <pubDate>Mon, 23 Nov 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;En 1954, un nouveau billet de banque canadien à l’effigie de la reine Élisabeth II provoque une étonnante controverse. Certaines personnes y aperçoivent le visage du diable dissimulé dans les cheveux de la souveraine. La rumeur prend une telle ampleur que la Banque du Canada doit intervenir. Une histoire aussi insolite qu’amusante, où une simple mèche de cheveux devient une véritable affaire d’État.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/c4e97d20-0dd3-4cc0-8fbe-2e95a71cced0/2026-11-19_11_25_29_lautreborddelacassetteohdio_0000_128.mp4" length="13989356" type="audio/mp4"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>James Bond à Québec</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1290731/james-bond-quebec-samuel-veniere</link>
+      <guid isPermaLink="false">ohdio-1290731</guid>
+      <pubDate>Mon, 23 Nov 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;En 1943, alors que Winston Churchill et Franklin D. Roosevelt se réunissent à Québec pour préparer la suite de la Seconde Guerre mondiale, un certain Ian Fleming, futur créateur de James Bond, est lui aussi de passage dans la capitale. Sur fond d’espionnage, de rencontres secrètes et de personnages intrigants, découvrez comment l’île d’Orléans et le couvent des Ursulines auraient inspiré certains éléments de l’univers du célèbre agent 007.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/e74f3306-1f74-4ff8-9b9f-9070ef25f800/2026-11-19_11_09_20_lautreborddelacassetteohdio_0000_128.mp4" length="13057256" type="audio/mp4"/>
+      <itunes:duration>301</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>La grève du chocolat de 1947</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1290728/greve-chocolat-1947-catherine-tourangeau</link>
+      <guid isPermaLink="false">ohdio-1290728</guid>
+      <pubDate>Mon, 23 Nov 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;En 1947, une hausse du prix des tablettes de chocolat provoque un mouvement de protestation inattendu chez les jeunes du Canada. Ce qui commence comme un simple boycottage prend rapidement de l’ampleur à travers le pays, jusqu’à se retrouver au cœur d’une controverse politique en pleine guerre froide. Une histoire étonnante où le chocolat devient une affaire de communisme!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/1fe8abae-c99d-4c51-a61b-b57e90f2971d/2026-11-19_10_41_30_lautreborddelacassetteohdio_0000_128.mp4" length="13987308" type="audio/mp4"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Le trésor national de la Pologne</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1290723/tresor-national-pologne-samuel-veniere</link>
+      <guid isPermaLink="false">ohdio-1290723</guid>
+      <pubDate>Mon, 23 Nov 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;En pleine Seconde Guerre mondiale, le trésor national de la Pologne trouve refuge au Québec pour échapper aux nazis. Mais une fois la guerre terminée, son retour au pays se complique et provoque un véritable bras de fer diplomatique. Une histoire étonnante où des trésors inestimables, le gouvernement de Maurice Duplessis et les tensions de la guerre froide se retrouvent au cœur d&amp;#x27;une même intrigue.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/896bf964-78b6-48be-b82d-9a0a561683fa/2026-11-19_10_31_18_lautreborddelacassetteohdio_0000_128.mp4" length="13989646" type="audio/mp4"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Des U-boats au port de Québec en 1939</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1288144/des-u-boats-au-port-de-quebec-en-1939-avec-samuel-veniere</link>
+      <guid isPermaLink="false">ohdio-1288144</guid>
+      <pubDate>Mon, 16 Nov 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;En octobre 1939, deux sous-marins allemands sont signalés dans le fleuve Saint-Laurent, semant la panique au port de Québec. Le Canada étant en guerre contre l’Allemagne depuis peu, les autorités ne sont pas préparées pour une telle attaque. Pris au dépourvu, les militaires improvisent une opération navale avec les moyens du bord, et ils passeront bien près de commettre l’irréparable.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/e8fa382e-8733-42dc-a972-ce2663db1763/2026-11-09_14_44_20_lautreborddelacassetteohdio_0000_128.mp4" length="13990296" type="audio/mp4"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>La tour Eiffel à Expo 67</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1288142/la-tour-eiffel-a-expo-67-avec-maurice-basque</link>
+      <guid isPermaLink="false">ohdio-1288142</guid>
+      <pubDate>Mon, 16 Nov 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;En vue d’Expo 67, le maire de Montréal, Jean Drapeau, envisage un projet complètement fou : faire venir la véritable tour Eiffel de Paris jusqu’à Montréal. L’idée qui lui a d’abord été soufflée à la blague sera pourtant prise très au sérieux, ce qui donnera lieu à des démarches pour le moins étonnantes.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/a3c0275c-10b3-4554-a512-8aba04399e49/2026-11-09_14_44_10_lautreborddelacassetteohdio_0000_128.mp4" length="13089242" type="audio/mp4"/>
+      <itunes:duration>303</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>La Fruit Machine</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1288137/la-fruit-machine-avec-catherine-tourangeau</link>
+      <guid isPermaLink="false">ohdio-1288137</guid>
+      <pubDate>Mon, 16 Nov 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;En pleine guerre froide, le gouvernement canadien traque les membres des services secrets ennemis. Il finance alors une étrange invention : une machine censée détecter l’homosexualité chez les fonctionnaires, considérée alors comme une menace. Cette histoire, aussi absurde que troublante, révèle une sombre période de discrimination et de persécution envers les personnes de la communauté LGBTQIA+ au Canada.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/c259b570-eb65-4561-a5aa-47873186739b/2026-11-09_14_43_53_lautreborddelacassetteohdio_0000_128.mp4" length="13988874" type="audio/mp4"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Léon Trotsky en Nouvelle-Écosse</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1288135/leon-trotsky-en-nouvelle-ecosse-avec-maurice-basque</link>
+      <guid isPermaLink="false">ohdio-1288135</guid>
+      <pubDate>Mon, 16 Nov 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;En 1917 et seulement quelques mois avant qu’il ne joue un rôle majeur dans la révolution russe aux côtés de Lénine, le révolutionnaire russe Léon Trotsky est arrêté à Halifax et interné dans un camp de prisonniers en Nouvelle-Écosse. Comment son parcours l’a-t-il mené jusqu’au Canada?&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/9f712c38-7c62-4d36-b6a0-e22dba192f20/2026-11-09_14_43_30_lautreborddelacassetteohdio_0000_128.mp4" length="13513239" type="audio/mp4"/>
+      <itunes:duration>330</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les aristocrates de France en Saskatchewan</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1287369/les-aristocrates-de-france-en-saskatchewan-avec-maurice-basque</link>
+      <guid isPermaLink="false">ohdio-1287369</guid>
+      <pubDate>Mon, 09 Nov 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;À la fin du 19e siècle, un groupe d’aristocrates de France s’installe dans les Prairies canadiennes avec l’ambition d’y recréer son mode de vie luxueux. En dépit des bals masqués, des domestiques et des projets agricoles farfelus, leur aventure en Saskatchewan ne se déroulera pas tout à fait comme prévu.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/6d217028-fb27-4114-9811-66a312de15ab/2026-11-05_14_55_42_lautreborddelacassetteohdio_0000_128.mp4" length="13511690" type="audio/mp4"/>
+      <itunes:duration>330</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>La question de Léo Piquette</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1287366/la-question-de-leo-piquette-avec-valerie-lapointe-gagnon</link>
+      <guid isPermaLink="false">ohdio-1287366</guid>
+      <pubDate>Mon, 09 Nov 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;En 1987, le député franco-albertain Léo Piquette déclenche une véritable controverse en tentant de poser une question en français à l’Assemblée législative de l’Alberta. Cette prise de parole provoquera une tempête linguistique et mobilisera toute une génération de jeunes francophones déterminée à défendre ses droits.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/7ba0689b-7df0-4b93-8b63-7abe62ececc7/2026-11-05_14_55_36_lautreborddelacassetteohdio_0000_128.mp4" length="13988933" type="audio/mp4"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>La militante Lise Balcer</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1287364/la-militante-lise-balcer-avec-catherine-tourangeau</link>
+      <guid isPermaLink="false">ohdio-1287364</guid>
+      <pubDate>Mon, 09 Nov 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;En 1971, les Québécoises n’ont toujours pas le droit de siéger comme jurées dans un procès criminel. Pour dénoncer cette discrimination, la militante Lise Balcer et sept féministes provoquent un coup d’éclat en plein tribunal. Ce geste audacieux leur vaudra la prison, mais contribuera aussi à faire changer la loi.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/bf492596-0d97-4a27-b3e3-6e150d747e04/2026-11-05_14_55_32_lautreborddelacassetteohdio_0000_128.mp4" length="13990500" type="audio/mp4"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>La première radio francophone à Moncton</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1287362/la-premiere-radio-francophone-a-moncton-avec-maurice-basque</link>
+      <guid isPermaLink="false">ohdio-1287362</guid>
+      <pubDate>Mon, 09 Nov 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;Comment un prêtre acadien originaire de Moncton et ses précieux contacts ont-ils contribué à l’ouverture, en 1954, de la première station francophone de Radio-Canada à l’extérieur du Québec? Le père Clément Cormier est un pionnier dans la représentation médiatique des francophones hors Québec au pays.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/57c79ad8-befe-41aa-81a3-7a962145c639/2026-11-05_14_55_24_lautreborddelacassetteohdio_0000_128.mp4" length="13989389" type="audio/mp4"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>La papemobile au Québec</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1285048/la-papemobile-au-quebec-avec-catherine-tourangeau</link>
+      <guid isPermaLink="false">ohdio-1285048</guid>
+      <pubDate>Mon, 02 Nov 2026 19:00:00 +0000</pubDate>
+      <description>&lt;p&gt;En 1984, à l’occasion de la visite du pape Jean-Paul II au Canada, une entreprise québécoise spécialisée dans les camions de pompiers fabrique deux papemobiles sur mesure. Une histoire étonnante qui mènera l’un de ces véhicules de la petite municipalité de Pierreville jusqu’aux rues de Cuba, 14 ans plus tard.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/690cabc3-5424-4fd5-bc9c-1cae35b06a2b/2026-10-29_10_06_31_lautreborddelacassetteohdio_0000_128.mp4" length="13989478" type="audio/mp4"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Octobre 70 en Alberta</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1285037/octobre-70-en-alberta-avec-valerie-lapointe-gagnon</link>
+      <guid isPermaLink="false">ohdio-1285037</guid>
+      <pubDate>Mon, 02 Nov 2026 19:00:00 +0000</pubDate>
+      <description>&lt;p&gt;En pleine crise d’Octobre, en 1970, les événements qui secouent le Québec trouvent un écho inattendu jusque dans les Prairies, en Alberta.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/58f89ba2-2c88-42d6-8a32-731f1362ed21/2026-10-29_10_04_38_lautreborddelacassetteohdio_0000_128.mp4" length="13989147" type="audio/mp4"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Le vol Moscou-Miscou</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1285035/le-vol-moscou-miscou-avec-maurice-basque</link>
+      <guid isPermaLink="false">ohdio-1285035</guid>
+      <pubDate>Mon, 02 Nov 2026 19:00:00 +0000</pubDate>
+      <description>&lt;p&gt;En 1939, deux aviateurs soviétiques partis de Moscou pour rejoindre New York se retrouvent, contre toute attente, dans une tourbière de la petite île de Miscou, au Nouveau-Brunswick.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/43b309c3-f84d-4a99-87dd-26111f83b1cd/2026-10-29_10_00_31_lautreborddelacassetteohdio_0000_128.mp4" length="14514043" type="audio/mp4"/>
+      <itunes:duration>393</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

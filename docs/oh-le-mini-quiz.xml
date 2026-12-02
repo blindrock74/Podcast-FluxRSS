@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Oh! Le mini quiz</title>
+    <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz</link>
+    <description>&lt;p&gt;Vous aimez les jeux-questionnaires et les chansons rigolotes? Voici une activité qui saura plaire à toute la famille! Que vous soyez en voiture, à la maison, en voyage ou à l&#x27;école, laissez-vous chatouiller les neurones par les questions du maître du jeu Pascal Morrissette et voyez comme c&#x27;est amusant d&#x27;apprendre!&lt;br/&gt;&lt;br/&gt;Pour les 5&amp;nbsp;-&amp;nbsp;9&amp;nbsp;ans&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Prix d&#x27;excellence de l’AMJ 2024&lt;/strong&gt;&amp;nbsp;&lt;strong&gt;: &lt;/strong&gt;finaliste dans la catégorie meilleur balado&lt;/p&gt;</description>
+    <language>fr-ca</language>
+    <copyright>Radio-Canada</copyright>
+    <lastBuildDate>Wed, 02 Dec 2026 12:16:24 -0500</lastBuildDate>
+    <image>
+      <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/oh-le-mini-quiz-visuel-moteur.jpg</url>
+      <title>Oh! Le mini quiz</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz</link>
+    </image>
+    <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/oh-le-mini-quiz-visuel-moteur.jpg"/>
+    <itunes:author>Radio-Canada</itunes:author>
+    <itunes:owner>
+      <itunes:name>Radio-Canada</itunes:name>
+      <itunes:email>quiz@radio-canada.ca</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Comedy"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Spécial temps des Fêtes</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1290051/special-temps-des-fetes</link>
+      <guid isPermaLink="false">ohdio-1290051</guid>
+      <pubDate>Fri, 20 Nov 2026 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Est-ce que votre liste de cadeaux est prête depuis le mois d’août? Vous installez les décorations de Noël avant même que l’Halloween soit passée? Les biscuits pour le père Noël sont déjà dans le fourneau? Si oui, vous remporterez certainement haut la main ce spécial &lt;em&gt;Ho! Ho! Ho! Le mini quiz!&lt;/em&gt;. Saluez les rennes et embarquez dans le traîneau, on part pour une tournée de questions!&lt;/p&gt;&lt;p&gt;Avec Pascal Morrissette (animation), et Claudie Fortier St-Pierre (réalisation)&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/643534f4-75e4-402e-a8f8-0581a36a7f99/2026-11-17_10_36_56_ohleminiquizweb_0000_128.mp4" length="27881308" type="audio/mp4"/>
+      <itunes:duration>1235</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les tortues Ninja</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1282769/les-tortues-ninja</link>
+      <guid isPermaLink="false">ohdio-1282769</guid>
+      <pubDate>Fri, 20 Nov 2026 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Avez-vous déjà visité les égouts en espérant tomber sur une bande de tortues géantes expertes en arts martiaux? Oui? Eh bien, venez fouiller le monde des tortues Ninja avec nous! Pizza, bandeaux colorés et nunchakus seront au rendez-vous. Enfilez votre carapace et suivez-nous!&lt;/p&gt;&lt;p&gt;Avec Pascal Morrissette (animation), et Claudie Fortier St-Pierre (réalisation)&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/2a44232c-9942-4f5c-a352-1c6b4ba25d8a/2026-10-15_11_14_12_ohleminiquizweb_0000_128.mp4" length="26898677" type="audio/mp4"/>
+      <itunes:duration>1173</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>L’école en folie</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1282767/lecole-en-folie</link>
+      <guid isPermaLink="false">ohdio-1282767</guid>
+      <pubDate>Fri, 20 Nov 2026 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Qui a eu cette idée folle un jour d’inventer l’école? C’est Charles… Charles… Charlemagne, ah oui! Pensez-vous tout savoir sur ce lieu où les cours de français, de mathématiques et de kinball sont donnés depuis des centaines d’années? Faites l’examen qu’on a préparé pour le savoir! PS&amp;nbsp;Il n’est pas trop dur, promis!&lt;/p&gt;&lt;p&gt;Avec Pascal Morrissette (animation), et Claudie Fortier St-Pierre (réalisation)&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/a9d1b1a7-4dab-4ea3-bbc9-6720c759e65f/2026-10-15_11_10_51_ohleminiquizweb_0000_128.mp4" length="25674055" type="audio/mp4"/>
+      <itunes:duration>1096</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les instruments de musique</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1282765/les-instruments-de-musique</link>
+      <guid isPermaLink="false">ohdio-1282765</guid>
+      <pubDate>Fri, 20 Nov 2026 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Jouez-vous de la flûte dans le bain? Du tam-tam dans l’auto? Du piano dans le sous-sol? Si vous avez répondu oui à une de ces questions, tentez votre chance à ce mini quiz musical! Vos connaissances en instruments de musique sont-elles dignes de celles des maestros? Attrapez votre ukulélé, c’est parti!&lt;/p&gt;&lt;p&gt;Avec Pascal Morrissette (animation), et Claudie Fortier St-Pierre (réalisation)&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/6ae0d353-7687-435a-b508-ef2e5755f8fe/2026-10-15_11_08_37_ohleminiquizweb_0000_128.mp4" length="28713076" type="audio/mp4"/>
+      <itunes:duration>1288</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les chevaux</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1282763/les-chevaux</link>
+      <guid isPermaLink="false">ohdio-1282763</guid>
+      <pubDate>Fri, 20 Nov 2026 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;«&amp;nbsp;Hiiiiiiiiiiihhhhhhhhhhhiiiiiiiii!&amp;nbsp;» L’avez-vous entendu? C’est un cheval qui hennit au loin pour vous inviter à en apprendre plus sur le merveilleux univers équestre. Montez en selle et tenez-vous bien aux rênes parce que ça va galoper à toute vitesse!&lt;/p&gt;&lt;p&gt;Avec Pascal Morrissette (animation), et Claudie Fortier St-Pierre (réalisation)&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/89b92acf-4dfd-4961-993d-13df99347240/2026-10-15_11_06_25_ohleminiquizweb_0000_128.mp4" length="26842188" type="audio/mp4"/>
+      <itunes:duration>1170</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Spécial Halloween</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1282759/special-halloween</link>
+      <guid isPermaLink="false">ohdio-1282759</guid>
+      <pubDate>Thu, 22 Oct 2026 10:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Raffolez-vous des bonbons, des citrouilles illuminées et des décorations épeurantes? Vous devez aimer Pâques dans ce cas! Euh… On veut dire l’Halloween! Vous pensez tout connaître sur cette fête célébrée le 31&amp;nbsp;octobre? Enfilez votre plus beau costume de fantôme et tentez de répondre à nos questions sur le sujet!&lt;/p&gt;&lt;p&gt;Avec Pascal Morrissette (animation), et Claudie Fortier St-Pierre (réalisation)&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/844d51b2-35e0-4c0d-a1f2-e38347c44700/2026-10-21_13_03_54_ohleminiquizweb_0000_128.mp4" length="28201581" type="audio/mp4"/>
+      <itunes:duration>1255</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>À découvrir : Le guide de survie des Débrouillards</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1268245/a-decouvrir-le-guide-de-survie-des-debrouillards</link>
+      <guid isPermaLink="false">ohdio-1268245</guid>
+      <pubDate>Tue, 25 Aug 2026 14:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Soif de connaissances? Poursuis ton écoute avec &lt;em&gt;Le guide de survie des Débrouillards!&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/38570f79-b8ac-496d-bb80-c8b66015d4bf/2026-08-26_08_43_54_ohleminiquizweb_0000_128.mp4" length="8394786" type="audio/mp4"/>
+      <itunes:duration>7</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les pirates</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1240263/les-pirates</link>
+      <guid isPermaLink="false">ohdio-1240263</guid>
+      <pubDate>Tue, 21 Jul 2026 10:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Moussaillons, c’est le temps de tester vos connaissances sur les pirates. Des trésors sont-ils vraiment enterrés sur la plage? Les pirates sont-ils la police des mers? Quel est le rôle du drapeau de ces flibustiers? Larguez les amarres, on part en mer pour cacher un trésor sur une île déserte.&lt;/p&gt;&lt;p&gt;Avec Pascal Morrissette (animation), et Claudie Fortier St-Pierre (réalisation)&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/b0294b28-6bf5-4c71-968a-b644ac1164de/2026-07-13_15_31_22_ohleminiquizweb_0000_128.mp4" length="27368011" type="audio/mp4"/>
+      <itunes:duration>1203</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les avions</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1240259/les-avions</link>
+      <guid isPermaLink="false">ohdio-1240259</guid>
+      <pubDate>Tue, 21 Jul 2026 10:00:00 +0000</pubDate>
+      <description>&lt;p&gt;À quoi sert le plus gros avion jamais construit? Les toilettes des avions sont-elles vidées dans le ciel? Saviez-vous que l&amp;#x27;enregistreur de vol, qu&amp;#x27;on appelle communément «&amp;nbsp;boîte noire&amp;nbsp;»? Prenez place dans l’appareil et bouclez votre ceinture, on décolle!&lt;/p&gt;&lt;p&gt;Avec Pascal Morrissette (animation), et Claudie Fortier St-Pierre (réalisation)&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/ead2f57f-1149-4dab-abf2-5a0844c8b1c9/2026-07-13_15_23_49_ohleminiquizweb_0000_128.mp4" length="27711359" type="audio/mp4"/>
+      <itunes:duration>1224</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les capybaras</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1240257/les-capybaras</link>
+      <guid isPermaLink="false">ohdio-1240257</guid>
+      <pubDate>Tue, 21 Jul 2026 10:00:00 +0000</pubDate>
+      <description>&lt;p&gt;C’est difficile de ne pas aimer le capybara, ce gros rongeur docile et charismatique de l’Amérique du Sud. Pourquoi cet animal est-il devenu si populaire sur Internet? Pourquoi le capybara mange-t-il son caca? Vos connaissances animales vous seront pratiques ici.&lt;/p&gt;&lt;p&gt;Avec Pascal Morrissette (animation), et Claudie Fortier St-Pierre (réalisation)&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/ff075dba-ef08-48be-b872-5f3aeee7882e/2026-07-13_15_13_25_ohleminiquizweb_0000_128.mp4" length="26098900" type="audio/mp4"/>
+      <itunes:duration>1123</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les guerrières de la K-pop</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1240255/les-guerrieres-de-la-k-pop</link>
+      <guid isPermaLink="false">ohdio-1240255</guid>
+      <pubDate>Tue, 21 Jul 2026 10:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Le phénomène musical de la K-pop a conquis la planète en seulement quelques années. &lt;em&gt;Les guerrières de la K-pop, &lt;/em&gt;vu plus de 500 millions de fois, est devenu le film le plus visionné sur Netflix. Connaissez-vous bien les moments marquants de ce grand succès? Rien ne t’oblige à rester sur ton siège, «&amp;nbsp;mon petit soda pop&amp;nbsp;»&amp;nbsp; : lève-toi et réponds en dansant!&lt;/p&gt;&lt;p&gt;Avec Pascal Morrissette (animation), et Claudie Fortier St-Pierre (réalisation)&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/25c0c15e-4e42-4c92-a032-63e897a70af6/2026-07-13_15_07_14_ohleminiquizweb_0000_128.mp4" length="27023412" type="audio/mp4"/>
+      <itunes:duration>1181</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Le caca</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1240253/le-caca</link>
+      <guid isPermaLink="false">ohdio-1240253</guid>
+      <pubDate>Tue, 21 Jul 2026 10:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Il s’agit peut-être d’un sujet farfelu, mais ô combien universel&amp;nbsp;: le caca. Découvrez toutes les subtilités des excréments humains et animaux, notamment les voitures préférées des oiseaux pour leurs déjections. Bouchez-vous le nez, mais ouvrez grand vos oreilles!&lt;/p&gt;&lt;p&gt;Avec Pascal Morrissette (animation), et Claudie Fortier St-Pierre (réalisation)&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/15ae5ccc-39c2-495d-809c-59724f13f74e/2026-07-21_16_55_00_ohleminiquizweb_0000_128.mp4" length="25362322" type="audio/mp4"/>
+      <itunes:duration>1076</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Minecraft</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1142919/minecraft-jeu-video-sandbox-blocs-mine</link>
+      <guid isPermaLink="false">ohdio-1142919</guid>
+      <pubDate>Fri, 13 Feb 2026 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Le jeu vidéo &lt;em&gt;Minecraft&lt;/em&gt; – fait de mondes en blocs où l’on peut construire plein de choses – attire autour de 180&amp;nbsp;millions de joueurs et de joueuses chaque mois dans le monde. Pourquoi désigne-t-on &lt;em&gt;Minecraft&lt;/em&gt; comme un jeu bac à sable (&lt;em&gt;sandbox&lt;/em&gt;)? Quel objet est le plus rare dans cet univers? Et saviez-vous que vous pouvez même y cuisiner du pain? À go, on mine!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/f0138941-f54e-48a2-9427-baeb72b945f7/2026-01-27_11_41_00_ohleminiquizweb_0000_128.mp4" length="25311853" type="audio/mp4"/>
+      <itunes:duration>1073</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les Jeux olympiques d’hiver</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1142910/jeux-olympiques-hiver-milan-cortina-canada-sport-ski-medaille</link>
+      <guid isPermaLink="false">ohdio-1142910</guid>
+      <pubDate>Fri, 13 Feb 2026 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Ah, les Jeux olympiques d’hiver et le parfum de la gloire! Dépassez-vous avec des questions-épreuves sur les JO de Cortina (ceux de 1956, pas de 2026!), sur un sport qui fait la renommée des athlètes du Canada et sur un sport hivernal où les athlètes se font tirer par…&amp;nbsp;des animaux! Remporterez-vous la médaille d’or du mini quiz?&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/b9670e58-0389-4bb9-8c5d-deb9a6dc0e2b/2026-01-27_11_34_00_ohleminiquizweb_0000_128.mp4" length="28952555" type="audio/mp4"/>
+      <itunes:duration>1303</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les araignées</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1142888/araignees-morsure-arachnophobie-toile-bibitte</link>
+      <guid isPermaLink="false">ohdio-1142888</guid>
+      <pubDate>Fri, 13 Feb 2026 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Si elles participaient à un concours de popularité du règne animal, les araignées arriveraient sans aucun doute bonnes dernières…&amp;nbsp;Ces petites (ou très grosses) créatures aux pattes velues inspirent souvent la peur et le dégoût. Mais en apprenant à les connaître, vous tisserez des liens avec elles!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/20f00f25-e6dc-4c72-bd6d-07d85548d42f/2026-01-27_11_31_00_ohleminiquizweb_0000_128.mp4" length="26074085" type="audio/mp4"/>
+      <itunes:duration>1121</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les dauphins</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1142879/dauphins-mammiferes-marins-intelligence-cetaces</link>
+      <guid isPermaLink="false">ohdio-1142879</guid>
+      <pubDate>Fri, 13 Feb 2026 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Des as de la nage, un rire contagieux, un sourire ravageur&amp;nbsp;: non, il ne s’agit pas de l’équipe de sauvetage de votre piscine municipale, mais bien des dauphins! Enfilez vos tubas et plongez dans l’univers de ces mammifères marins, qui possèdent de nombreux talents cachés.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/0bddd9ed-3604-411f-9040-98edeb7c1169/2026-01-27_11_14_00_ohleminiquizweb_0000_128.mp4" length="27019633" type="audio/mp4"/>
+      <itunes:duration>1181</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les planètes</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1142870/planetes-terre-mars-systeme-solaire-voie-lactee-espace-galaxie</link>
+      <guid isPermaLink="false">ohdio-1142870</guid>
+      <pubDate>Fri, 13 Feb 2026 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Allô la Terre? Ici Houston. Envie d’une petite aventure astronomique? Ne tombez pas dans la lune, bouclez votre ceinture de navette spatiale et apprenez-en plus sur les planètes de notre système solaire!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/362c4747-e536-4641-9bf0-5838d44b3334/2026-01-27_11_10_00_ohleminiquizweb_0000_128.mp4" length="26881174" type="audio/mp4"/>
+      <itunes:duration>1172</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Le cerveau</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1131261/memoire-neurone-poids-grosseur</link>
+      <guid isPermaLink="false">ohdio-1131261</guid>
+      <pubDate>Mon, 15 Dec 2025 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Combien pèse un cerveau humain? Quelle espèce possède le plus gros cerveau au monde? Est-ce que tout le monde rêve? C’est l’heure de faire travailler votre cerveau pour répondre à nos questions sur… le cerveau!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/407ffdd9-2aa1-4a83-9551-1e5ba30aa62a/2025-12-01_15_40_00_ohleminiquizweb_0000_128.mp4" length="26977628" type="audio/mp4"/>
+      <itunes:duration>1178</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les bonbons</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1131250/sucrerie-friandise-jujube-sucon</link>
+      <guid isPermaLink="false">ohdio-1131250</guid>
+      <pubDate>Mon, 15 Dec 2025 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Attention&amp;nbsp;: ce mini quiz pourrait fortement vous donner envie de manger des bonbons! Apprenez combien de coups de langue sont nécessaires pour manger un suçon, quel est le record Guinness de la plus grosse bulle de gomme et quels sont les premiers bonbons qui ont voyagé dans l’espace!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/ff7837ab-53ea-41ba-b2fb-1690d92101f2/2025-12-01_15_39_00_ohleminiquizweb_0000_128.mp4" length="26546899" type="audio/mp4"/>
+      <itunes:duration>1151</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Le hockey</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1131257/lnh-record-jeux-olympiques-femme</link>
+      <guid isPermaLink="false">ohdio-1131257</guid>
+      <pubDate>Mon, 15 Dec 2025 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Attachez vos patins, enfilez votre casque et empoignez votre bâton, c’est l’heure de la mise au jeu! Découvrez quelle chose insolite était utilisée avant l’invention de la rondelle et quel est le surnom de Wayne Gretzky, considéré comme l’un des meilleurs joueurs de l’histoire de la Ligue nationale de hockey!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/e1c6ceae-5760-4e3c-9457-5621391e372d/2026-07-13_10_32_00_ohleminiquizweb_0000_128.mp4" length="27500552" type="audio/mp4"/>
+      <itunes:duration>1211</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les serpents</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1131241/reptile-couleuvre-vipere</link>
+      <guid isPermaLink="false">ohdio-1131241</guid>
+      <pubDate>Mon, 15 Dec 2025 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Il existe plus de 3000 espèces de serpents. Certains serpents sont longs, courts, rayés, tachetés, et même venimeux! Apprenez-en plus sur eux et… Ssssoyez vite sur le piton!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/53748561-cec9-412a-9c51-463b9bab9669/2025-12-01_15_38_00_ohleminiquizweb_0000_128.mp4" length="25010818" type="audio/mp4"/>
+      <itunes:duration>1054</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Harry Potter</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/1131237/sorcier-magie-sort-film</link>
+      <guid isPermaLink="false">ohdio-1131237</guid>
+      <pubDate>Mon, 15 Dec 2025 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Vous espérez recevoir votre lettre d’admission de Poudlard? En attendant, sortez votre plume et votre parchemin, c’est l’heure de tester vos connaissances sur les films de la saga Harry Potter. Et qui sait, si vous obtenez une bonne note, peut-être qu&amp;#x27;un hibou vous apportera une bonne nouvelle!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/0ccdc240-df50-4b1d-9d4c-383d610f7663/2025-11-28_16_00_00_ohleminiquizweb_0000_128.mp4" length="26384083" type="audio/mp4"/>
+      <itunes:duration>1141</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les requins</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/917708/poisson-predateurs-marteau-peur-machoire-aileron</link>
+      <guid isPermaLink="false">ohdio-917708</guid>
+      <pubDate>Thu, 13 Jun 2024 10:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Plongeons dans l&#x27;océan! Pas de panique, aucun requin ne vous dévorera! Si vous avez une peur bleue de leur impressionnante mâchoire, rassurez-vous : cet animal tue moins d&#x27;êtres humains que les moustiques! Ce jeu-questionnaire vous donnera l&#x27;occasion de mieux connaître ce poisson incompris et de nager en toute tranquillité.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/b9358e09-2bda-4884-9b30-ff18f8fe3c41/2024-06-13_06_10_00_ohleminiquizweb_0000_128.mp4" length="27361168" type="audio/mp4"/>
+      <itunes:duration>1202</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les Jeux olympiques</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/917692/sport-competition-mondiale-athlete-paris-champion-championne-flamme</link>
+      <guid isPermaLink="false">ohdio-917692</guid>
+      <pubDate>Thu, 13 Jun 2024 10:04:00 +0000</pubDate>
+      <description>&lt;p&gt;Le rendez-vous athlétique international est arrivé! Cette compétition mondiale réunit des milliers d&#x27;athlètes dans une succession de disciplines sportives diverses. Saurez-vous sortir champion et championne de cette épreuve? Remporterez-vous la médaille d&#x27;or? Sortirez-vous en tête du classement? Trois, deux, un, c&#x27;est parti!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/dbb14551-9b41-423d-9249-9a227b82dc79/2024-06-14_10_22_23_ohleminiquizweb_0000_128.mp4" length="29168597" type="audio/mp4"/>
+      <itunes:duration>1316</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>La météo</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/917688/bulletin-temps-soleil-neige-previsions-meteorologue</link>
+      <guid isPermaLink="false">ohdio-917688</guid>
+      <pubDate>Thu, 13 Jun 2024 10:03:00 +0000</pubDate>
+      <description>&lt;p&gt;Et si on parlait un peu de la pluie et du beau temps? Il n&#x27;y a pas que les météorologues qui ont des connaissances sur le Soleil, le vent, la neige et les orages. Vous aussi! Après ce jeu-questionnaire, vous serez capables de faire votre propre bulletin de prévisions météorologiques.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/e9879dba-3cc5-4521-8597-659a756fa9b9/2024-06-13_06_03_00_ohleminiquizweb_0000_128.mp4" length="30060064" type="audio/mp4"/>
+      <itunes:duration>1373</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Le camping</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/917681/plein-air-camper-nuit-preparation-ours-feu-camp-tente-quiz</link>
+      <guid isPermaLink="false">ohdio-917681</guid>
+      <pubDate>Thu, 13 Jun 2024 10:02:00 +0000</pubDate>
+      <description>&lt;p&gt;Quel plaisir de pouvoir profiter d&amp;#x27;aventures en plein air! Si vous vous préparez à aller camper sous les étoiles, voici un bon exercice pour savoir si vous êtes incollables en matière de planification ou si vous avez besoin d&amp;#x27;un rappel sur les indispensables... Indice&amp;nbsp;: le répulsif anti-ours et la guimauve en font partie!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/217e9c9e-5261-437a-9b53-c3ad0a74b854/2024-06-13_06_02_00_ohleminiquizweb_0000_128.mp4" length="24912889" type="audio/mp4"/>
+      <itunes:duration>1048</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les superhéros</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/917678/pouvoirs-heroines-superman-wonderwoman-flash-quiz</link>
+      <guid isPermaLink="false">ohdio-917678</guid>
+      <pubDate>Thu, 13 Jun 2024 10:01:00 +0000</pubDate>
+      <description>&lt;p&gt;Qui n&#x27;a pas déjà rêvé d&#x27;avoir la force de Wonderwoman, la vitesse de Flash, l&#x27;adresse de Catwoman ou encore de lancer des rayons à partir de ses yeux comme Superman? Voyons quels mondes de superhéros et superhéroïnes vous maîtrisez le mieux! Faites appel à vos superpouvoirs de mémoire pour remporter le maximum de points!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/cf86f7de-e8d2-4a66-bded-040d8462b0d7/2024-06-13_06_01_00_ohleminiquizweb_0000_128.mp4" length="27149803" type="audio/mp4"/>
+      <itunes:duration>1189</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>El Kapoutchi</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/864092/jeu-mechant-courteau-vilain</link>
+      <guid isPermaLink="false">ohdio-864092</guid>
+      <pubDate>Fri, 23 Feb 2024 11:05:00 +0000</pubDate>
+      <description>&lt;p&gt;Ah, ce cher El Kapoutchi, un vilain qu&#x27;on adore détester! Peu importe les circonstances, qu&#x27;il prenne les traits de la professeure Mme Capucine ou d&#x27;El Pissenlit, on le reconnaît tout de suite à sa méchanceté. Voici donc le moment de répondre à des questions amusantes sur ce personnage qui n&#x27;arrive pas à endurer les enfants, et de passer une journée dans la peau d&#x27;un vilain!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/8af5ea96-615e-4b56-b348-1a248da0b507/2024-02-23_06_05_00_ohleminiquizweb_0000_128.mp4" length="27911987" type="audio/mp4"/>
+      <itunes:duration>1237</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les créatures fantastiques</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/864091/licorne-vampire-jeu-questionnaire-monstres</link>
+      <guid isPermaLink="false">ohdio-864091</guid>
+      <pubDate>Fri, 23 Feb 2024 11:04:00 +0000</pubDate>
+      <description>&lt;p&gt;Êtes-vous plus dragons, licornes, ou sirènes? Même si les créatures dont on parle n&#x27;existent pas, toutes les informations de ce mini quiz sont vraies! Prêt et prête à découvrir des phénomènes extraordinaires?&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/02ec804a-b9b2-4e1a-a797-7e66146989b5/2024-02-23_06_04_00_ohleminiquizweb_0000_128.mp4" length="26097405" type="audio/mp4"/>
+      <itunes:duration>1123</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>La pizza</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/864090/nourriture-jeu-questionnaire-italie-ananas</link>
+      <guid isPermaLink="false">ohdio-864090</guid>
+      <pubDate>Fri, 23 Feb 2024 11:03:00 +0000</pubDate>
+      <description>&lt;p&gt;Voici le sujet parfait pour se lécher les babines. La pizza est une invention qui date du 18e siècle, mais d&#x27;où vient-elle? Entre deux questions extra fromage, on découvre comment s&#x27;appelle la personne qui confectionne des pizzas et – impossible de passer à côté – on tente de savoir d&#x27;où vient l&#x27;étrange pizza hawaïenne.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/41f057f1-7ea0-42f5-bed0-e89ab5299275/2024-02-23_06_03_00_ohleminiquizweb_0000_128.mp4" length="24473135" type="audio/mp4"/>
+      <itunes:duration>1020</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Super Mario Bros.</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/864089/jeux-video-questionnaire-nintendo-yoshi-luigi</link>
+      <guid isPermaLink="false">ohdio-864089</guid>
+      <pubDate>Fri, 23 Feb 2024 11:02:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;em&gt;Mamma mia&lt;/em&gt;! Qui ne connaît pas ce célèbre jeu vidéo de Nintendo, celui dans lequel on trouve des tuyaux, des étoiles et des tortues? Il y a aussi, bien sûr, Mario et Luigi, les plombiers à casquette, Yoshi, le dinosaure, la princesse Peach et le méchant Wario. Passons au prochain niveau!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/6756bee9-4b52-45af-a858-22971f7b8352/2024-02-23_06_02_00_ohleminiquizweb_0000_128.mp4" length="25531626" type="audio/mp4"/>
+      <itunes:duration>1087</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les animaux de compagnie</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/864088/chien-chat-reptiles-oiseaux-questionnaire-jeu</link>
+      <guid isPermaLink="false">ohdio-864088</guid>
+      <pubDate>Fri, 23 Feb 2024 11:01:00 +0000</pubDate>
+      <description>&lt;p&gt;On les aime, les animaux qui partagent notre vie, qu&#x27;ils soient poilus, à plumes ou même recouverts d&#x27;écailles. Dans cet épisode, entre deux étirements félins, on en apprend tout plein sur les cochons d&#x27;Inde, les chats, les hamsters et même les hérissons. Par exemple, saviez-vous qu&#x27;un ami de Shrek a eu sa propre série télé? Et qu&#x27;un poisson rouge peut vraiment atteindre une taille impressionnante?&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/f91b7148-ac2a-49ea-9d6e-a7e20a8a33ae/2024-02-23_06_01_00_ohleminiquizweb_0000_128.mp4" length="24969718" type="audio/mp4"/>
+      <itunes:duration>1052</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les carottes</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/737004/aliment-legume-racine-questionnaire-jeu</link>
+      <guid isPermaLink="false">ohdio-737004</guid>
+      <pubDate>Tue, 04 Jul 2023 15:50:00 +0000</pubDate>
+      <description>&lt;p&gt;Je suis un légume racine souvent orange, croquant et délicieux. Qui suis-je? La seule et unique carotte, bien sûr! Testez, sans plus attendre, vos connaissances sur cet aliment au goût légèrement sucré dont les lapins raffolent et qui est excellent pour notre santé!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/2d709974-3e03-46ff-9d90-f4bfac824c60/2023-07-04_11_04_07_ohleminiquizweb_0000_128.mp4" length="21682833" type="audio/mp4"/>
+      <itunes:duration>845</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les Lego</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/732947/jeu-de-briques-construction</link>
+      <guid isPermaLink="false">ohdio-732947</guid>
+      <pubDate>Tue, 04 Jul 2023 09:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Saviez-vous qu&amp;#x27;il existe une Journée internationale du Lego? Ce jeu de construction, qui consiste à emboîter des pièces de plastique, a été créé il y a plus de 90&amp;nbsp;ans. Découvrez des faits amusants sur ce jeu de briques, mais attendez que l&amp;#x27;animateur vous donne le go!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/a82f78e9-7589-4975-8d24-024fe7c294ab/2023-07-04_05_03_00_ohleminiquizweb_0000_128.mp4" length="22314937" type="audio/mp4"/>
+      <itunes:duration>884</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>La Lune</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/732946/satellite-espace-spatial-armstrong</link>
+      <guid isPermaLink="false">ohdio-732946</guid>
+      <pubDate>Tue, 04 Jul 2023 09:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Enfilez votre combinaison spatiale, c&#x27;est un décollage vers ce satellite naturel qui éclaire nos nuits! Connaissez-vous bien le classique Au clair de la lune ou encore la célèbre phrase prononcée par l&#x27;astronaute Neil Armstrong lorsqu&#x27;il a posé le pied sur la Lune? Tentez de répondre correctement au plus grand nombre de questions possible sans... tomber dans la lune!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/09d0473c-ccd1-4407-9a46-b716271eca6d/2023-07-04_05_02_00_ohleminiquizweb_0000_128.mp4" length="21208239" type="audio/mp4"/>
+      <itunes:duration>815</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>La couleur orange</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/732938/youppi-hockey-tigre-pelage</link>
+      <guid isPermaLink="false">ohdio-732938</guid>
+      <pubDate>Tue, 04 Jul 2023 09:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Pourquoi le pelage du tigre est-il orange? Quelles couleurs faut-il mélanger pour obtenir de l&#x27;orange? Ne soyez pas pressé comme une orange et prenez le temps de vous amuser avec ce jeu-questionnaire!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/90c1353b-a1d9-4f22-944c-703788cf4085/2023-07-04_05_01_00_ohleminiquizweb_0000_128.mp4" length="19846757" type="audio/mp4"/>
+      <itunes:duration>729</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Le soccer</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/732936/football-joueur-match-but</link>
+      <guid isPermaLink="false">ohdio-732936</guid>
+      <pubDate>Tue, 04 Jul 2023 09:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Pour jouer une partie de soccer, il vous faut&amp;nbsp;: un terrain rectangulaire avec un but à chaque extrémité, un ballon rond et deux équipes de 11&amp;nbsp;personnes. Ça, vous le saviez sans doute déjà. Mais connaissez-vous la durée d&amp;#x27;un match et la signification d&amp;#x27;un carton rouge? Au coup de sifflet, la partie commence!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/07659ad2-5ea3-415d-829b-314c4c7d8a26/2023-07-04_05_00_00_ohleminiquizweb_0000_128.mp4" length="20768835" type="audio/mp4"/>
+      <itunes:duration>787</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les flûtes</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/729060/flute-instrument-musique-questionnaire-jeu</link>
+      <guid isPermaLink="false">ohdio-729060</guid>
+      <pubDate>Tue, 16 May 2023 09:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Qu&#x27;elle soit à bec, de Pan ou traversière, la flûte est un instrument de musique à vent fait d&#x27;un tube allongé et étroit, d&#x27;une ouverture pour souffler et de trous pour les doigts. Es-tu flûtiste en herbe? Il est l&#x27;heure de le découvrir!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/78cf406e-3163-4062-ab88-8161bd9027ab/2023-05-16_05_00_04_ohleminiquizweb_0000_128.mp4" length="20529079" type="audio/mp4"/>
+      <itunes:duration>773</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Pokémon</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/729059/pikachu-pokemon-questionnaire-jeu-enfant</link>
+      <guid isPermaLink="false">ohdio-729059</guid>
+      <pubDate>Tue, 16 May 2023 09:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Je suis un Pokémon connu pour mes pouvoirs électriques et mes attaques vives comme l&#x27;éclair. Qui suis-je? Pika... Pikachu bien sûr! Pikachu est l&#x27;un des Pokémon les plus célèbres et les plus aimés. Lancez-vous dans cette chasse aux réponses maintenant! Et surtout... Attrapez-les toutes!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/c346b850-edb4-4013-8ece-036ac372923a/2023-05-16_05_00_03_ohleminiquizweb_0000_128.mp4" length="19936392" type="audio/mp4"/>
+      <itunes:duration>735</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les crayons</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/729058/questionnaire-crayon-bois-dessin-jeu</link>
+      <guid isPermaLink="false">ohdio-729058</guid>
+      <pubDate>Tue, 16 May 2023 09:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Je suis généralement long, mince et fabriqué en bois avec une mine à l&#x27;intérieur. Qui suis-je? Eh oui, un crayon! Apprenez à mieux connaître cet objet utilisé tous les jours, à l&#x27;école comme à la maison, pour écrire, dessiner et colorier.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/da2a6a8a-f86a-4c2d-b002-70d0563e7669/2023-05-16_05_00_02_ohleminiquizweb_0000_128.mp4" length="20437099" type="audio/mp4"/>
+      <itunes:duration>767</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les singes</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/729056/animaux-questionnaire-amusant-primates-jeu</link>
+      <guid isPermaLink="false">ohdio-729056</guid>
+      <pubDate>Tue, 16 May 2023 09:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Ce sont des animaux évolués et intelligents. Certains d&#x27;entre eux sont capables de fabriquer des outils, et d&#x27;autres, de parler le langage des signes. Qui sont-ils? Il s&#x27;agit des singes! Jouez à un amusant jeu-questionnaire sur ces mammifères du groupe qu&#x27;on appelle les primates. Allons-y!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/3d94b2d6-51fc-4f8a-80f1-db50c196a009/2023-05-16_05_00_01_ohleminiquizweb_0000_128.mp4" length="19293787" type="audio/mp4"/>
+      <itunes:duration>695</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>L&#x27;Agent Jean</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/729055/agent-jean-secret-quiz-jeu</link>
+      <guid isPermaLink="false">ohdio-729055</guid>
+      <pubDate>Tue, 16 May 2023 09:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Il est un agent secret surdoué qui travaille pour l&#x27;Agence, une organisation ultra-giga secrète qui protège la planète Terre A. De qui s&#x27;agit-il? Vous avez bien deviné, il s&#x27;agit de l&#x27;Agent Jean. Avez-vous lu, vu ou entendu ses aventures? Amusez-vous en apprenant à mieux le connaître.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/85141d7b-3e0c-407a-a82d-c71b95865484/2023-05-16_05_00_00_ohleminiquizweb_0000_128.mp4" length="20949238" type="audio/mp4"/>
+      <itunes:duration>799</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les pompiers</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/689437/jeu-enfant-pascal-morrissette</link>
+      <guid isPermaLink="false">ohdio-689437</guid>
+      <pubDate>Mon, 27 Feb 2023 19:05:00 +0000</pubDate>
+      <description>&lt;p&gt;Ils sont nos héros, nos tout-puissants, et ils s&#x27;habillent plus vite que leur ombre. C&#x27;est le moment de voir combien vous en savez sur les pompiers et sur tout ce qui les entoure, comme les casernes, les bornes-fontaines et l&#x27;équipement. Lancez-vous dans le feu de l&#x27;action!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/aaaa733e-370e-4950-a56e-83072f7f15a6/2023-02-27_14_05_00_ohleminiquizweb_0000_128.mp4" length="20981494" type="audio/mp4"/>
+      <itunes:duration>800</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les gâteaux</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/689440/jeu-enfant-pascal-morrissette</link>
+      <guid isPermaLink="false">ohdio-689440</guid>
+      <pubDate>Mon, 27 Feb 2023 19:04:00 +0000</pubDate>
+      <description>&lt;p&gt;Amoureux des gâteaux, régalez-vous! Ronds, carrés, à étages, avec ou sans glaçage, vous connaissez sans doute très bien ces desserts sucrés qui font le bonheur des petits comme des plus grands.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/792f44d2-cd59-4884-a048-f1898397c37d/2023-02-27_14_04_00_ohleminiquizweb_0000_128.mp4" length="20473118" type="audio/mp4"/>
+      <itunes:duration>768</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les dinosaures</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/689438/jeu-enfant-pascal-morrissette</link>
+      <guid isPermaLink="false">ohdio-689438</guid>
+      <pubDate>Mon, 27 Feb 2023 19:03:00 +0000</pubDate>
+      <description>&lt;p&gt;Retournons à l&#x27;ère préhistorique. À cette époque, des créatures gigantesques telles que les tyrannosaures, les ptérodactyles et les tricératops habitaient la terre. Apprenez-en davantage sur les dinosaures en répondant à quelques questions amusantes.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/740be862-e4e6-469c-97fb-984b389a0674/2023-02-27_14_03_01_ohleminiquizweb_0000_128.mp4" length="21367747" type="audio/mp4"/>
+      <itunes:duration>825</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les chapeaux</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/689435/jeu-pascal-morrissette-enfant</link>
+      <guid isPermaLink="false">ohdio-689435</guid>
+      <pubDate>Mon, 27 Feb 2023 19:02:00 +0000</pubDate>
+      <description>&lt;p&gt;De quel objet le magicien fait-il habituellement apparaître un lapin? Eh oui, d&#x27;un chapeau! Cet accessoire vestimentaire est un favori de notre animateur, qui raffole des casquettes! Chapeau melon, haut-de-forme ou chapeau de paille : apprenez à les différencier.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/6446c325-c004-4ea4-8c79-1bd5fa15c149/2023-02-27_14_02_00_ohleminiquizweb_0000_128.mp4" length="20739338" type="audio/mp4"/>
+      <itunes:duration>785</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les coccinelles</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/689434/jeu-enfance-pascal-morrissette</link>
+      <guid isPermaLink="false">ohdio-689434</guid>
+      <pubDate>Mon, 27 Feb 2023 19:01:00 +0000</pubDate>
+      <description>&lt;p&gt;J&#x27;ai 6 pattes, je suis de couleur vive, j&#x27;ai des points noirs sur les ailes, je pue parfois et on dit que ma présence porte chance! Qui suis-je? Vous avez bien deviné : je suis une coccinelle! Amusez-vous en apprenant à mieux me connaître.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/3ec8c872-0c38-45c7-b84f-4ee083b4bca6/2023-02-27_14_01_00_ohleminiquizweb_0000_128.mp4" length="20004584" type="audio/mp4"/>
+      <itunes:duration>739</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Oh! Le mini quiz – bande-annonce</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/10594/oh-le-mini-quiz/689433/jeu-pascal-morrissette-enfants</link>
+      <guid isPermaLink="false">ohdio-689433</guid>
+      <pubDate>Mon, 27 Feb 2023 19:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Vous aimez les jeux-questionnaires et les chansons rigolotes? Voici une activité qui saura plaire à toute la famille! Que vous soyez en voiture, à la maison, en voyage ou à l&#x27;école, laissez-vous chatouiller les neurones par les questions du maître du jeu Pascal Morrissette et voyez comme c&#x27;est amusant d&#x27;apprendre!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/ee6af059-d7d8-4b96-9e52-dccfe8a662e7/2023-02-27_14_00_00_ohleminiquizweb_0000_128.mp4" length="9253226" type="audio/mp4"/>
+      <itunes:duration>61</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
