@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>L&#x27;autre midi à la table d&#x27;à côté</title>
+    <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/105/l-autre-midi-a-la-table-d-a-cote</link>
+    <description>&lt;p&gt;Deux personnalités partagent un repas et des idées sur des sujets qui les préoccupent. &lt;/p&gt;</description>
+    <language>fr-ca</language>
+    <copyright>Radio-Canada</copyright>
+    <lastBuildDate>Wed, 02 Dec 2026 11:55:17 -0500</lastBuildDate>
+    <image>
+      <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/emission/1x1/autremidi-emission-premiere-visuel-moteur.jpg</url>
+      <title>L&#x27;autre midi à la table d&#x27;à côté</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/105/l-autre-midi-a-la-table-d-a-cote</link>
+    </image>
+    <itunes:image href="https://images.radio-canada.ca/q_auto,w_1400/v1/audio/emission/1x1/autremidi-emission-premiere-visuel-moteur.jpg"/>
+    <itunes:author>Radio-Canada</itunes:author>
+    <itunes:owner>
+      <itunes:name>Radio-Canada</itunes:name>
+      <itunes:email>lautre-midi-a-la-table-da-cote@radio-canada.ca</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Comedy"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Vendredi 2 janv. 2026&amp;nbsp;:&amp;nbsp;Elena Faita et Sophie Fouron</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/1130856/vendredi-2-janv-2026-elena-faita-et-sophie-fouron</link>
+      <guid isPermaLink="false">ohdio-1130856</guid>
+      <pubDate>Fri, 02 Jan 2026 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;L&amp;#x27;entrepreneure et pilier de la Petite Italie Elena Faita raconte son arrivée au Québec à partir de l&amp;#x27;Italie à l&amp;#x27;animatrice Sophie Fouron. Cette dernière lui parle de la grande histoire d&amp;#x27;amour de ses parents. Elles discutent également de leur rapport à leurs origines, du choc de valeurs que peut vivre une personne immigrant au Québec, de la mort de leurs êtres chers et de leur vision du multiculturalisme.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/7b6c5176-5f7d-4929-a226-1c8ce36514da/2026-01-02_13_06_00_lautremidialatabledacote_0000_128.mp4" length="58976601" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Jeudi 1er janv. 2026&amp;nbsp;: François Bellefeuille et Normand D’Amour</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/1130850/jeudi-1er-janv-2026-francois-bellefeuille-et-normand-damour</link>
+      <guid isPermaLink="false">ohdio-1130850</guid>
+      <pubDate>Thu, 01 Jan 2026 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;&lt;q data-attributes=&quot;{&amp;quot;lang&amp;quot;:{&amp;quot;value&amp;quot;:&amp;quot;fr&amp;quot;,&amp;quot;label&amp;quot;:&amp;quot;Français&amp;quot;},&amp;quot;value&amp;quot;:{&amp;quot;html&amp;quot;:&amp;quot;La schizophrénie m’a volé mon père &amp;quot;,&amp;quot;text&amp;quot;:&amp;quot;La schizophrénie m’a volé mon père &amp;quot;}}&quot;&gt;&lt;span lang=&quot;fr&quot; title=&quot;Français&quot;&gt;La schizophrénie m’a volé mon père &lt;/span&gt;&lt;/q&gt;, confie François Bellefeuille à Normand D’Amour. Dans cette discussion touchante, les deux comédiens s’ouvrent sur la relation complexe qu’ils ont entretenue avec leur père respectif. Ils explorent également les racines de leur colère et discutent de jeux de société ainsi que du pur bonheur de faire rire le public.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/0e8199f6-e879-4283-9d52-3979dea1c665/2026-01-01_13_06_00_lautremidialatabledacote_0000_128.mp4" length="58971001" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Mercredi 31 déc. 2025&amp;nbsp;: Jean-Philippe Dion et Gérald Fillion</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/1130849/mercredi-31-dec-2025-jean-philippe-dion-et-gerald-fillion</link>
+      <guid isPermaLink="false">ohdio-1130849</guid>
+      <pubDate>Wed, 31 Dec 2025 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Dans cet échange empreint de vulnérabilité, le journaliste Gérald Fillion et le producteur Jean-Philippe Dion se confient sur le chemin parcouru depuis la prise de conscience de leur homosexualité. Ils abordent aussi leur vision du couple, leur désir respectif de paternité et le regard de la société sur les familles homoparentales.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/c16c0f07-83d0-45be-8f0a-cb3edd18afd3/2025-12-31_13_06_00_lautremidialatabledacote_0000_128.mp4" length="58964823" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Mardi 30 déc. 2025&amp;nbsp;: Jonathan Roy et Catherine Dorion</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/1130844/mardi-30-dec-2025-jonathan-roy-et-catherine-dorion</link>
+      <guid isPermaLink="false">ohdio-1130844</guid>
+      <pubDate>Tue, 30 Dec 2025 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Bien que provenant d&amp;#x27;univers différents, l’ex-députée de Québec solidaire Catherine Dorion et l’ex-hockeyeur et musicien Jonathan Roy se rejoignent sur plusieurs points. Dans cet échange, les deux convives réfléchissent aux controverses qu&amp;#x27;il et elle ont traversées, discutent de leur héritage familial et partagent leurs réflexions sur la valeur de l’argent et leur vision des relations amoureuses.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/714f22e1-8f69-4d86-9928-94bf1315347f/2025-12-30_13_06_00_lautremidialatabledacote_0000_128.mp4" length="58967921" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lundi 29 déc. 2025&amp;nbsp;:&amp;nbsp;Claude Legault et Dave Morissette</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/1130843/lundi-29-dec-2025-claude-legault-et-dave-morissette</link>
+      <guid isPermaLink="false">ohdio-1130843</guid>
+      <pubDate>Mon, 29 Dec 2025 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Dans cette discussion touchante et empreinte de vérité, l&amp;#x27;acteur Claude Legault et l&amp;#x27;ex-hockeyeur et animateur Dave Morissette discutent de leurs souvenirs d&amp;#x27;enfance, de leur relation avec leur père, de leur amour pour les Canadiens de Montréal, des bagarres au hockey, de santé mentale et bien plus.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/09a91ed0-33f9-4d9e-99fe-92614fe34737/2025-12-29_13_06_00_lautremidialatabledacote_0000_128.mp4" length="58975004" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Vendredi 26 déc. 2025 : Les meilleurs moments des 20 ans</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/1130833/vendredi-26-dec-2025-les-meilleurs-moments-des-20-ans</link>
+      <guid isPermaLink="false">ohdio-1130833</guid>
+      <pubDate>Fri, 26 Dec 2025 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Patrick Masbourian et Mani Soleymanlou, Anne-France Goldwater et Vincent Graton, Carla Bruni et Lynda Lemay, Anne Dorval et Julie Snyder.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/66f741ef-6e16-4db2-8304-ce8421dd9b8f/2025-12-26_13_06_00_lautremidialatabledacote_0000_128.mp4" length="58974533" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Jeudi 25 déc. 2025 : Les meilleurs moments des 20 dernières années</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/1130820/jeudi-25-dec-2025-les-meilleurs-moments-des-20-ans</link>
+      <guid isPermaLink="false">ohdio-1130820</guid>
+      <pubDate>Thu, 25 Dec 2025 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Mehdi Bousaidan et Raed Hammoud, Kim Thúy et Sonia Benezra, Victor-Lévy Beaulieu et Dany Laferrière , Marc Labrèche et Normand Brathwaite.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/5110648d-c06a-4a1e-bbb7-56de21709b6c/2025-12-25_13_06_00_lautremidialatabledacote_0000_128.mp4" length="58973000" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Mercredi 24 déc. 2025 : Les meilleurs moments des 20 ans</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/1130813/mercredi-24-dec-2025-les-meilleurs-moments-des-20-ans</link>
+      <guid isPermaLink="false">ohdio-1130813</guid>
+      <pubDate>Wed, 24 Dec 2025 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Maripier Morin et France Castel, Michel Tremblay et Simon Boulerice, Christiane Charette et Julie Snyder, Michèle Richard et René Richard Cyr.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/38a11804-b192-4a33-9ac4-57ef7ea10a01/2025-12-24_13_06_00_lautremidialatabledacote_0000_128.mp4" length="58968424" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Mardi 23 déc. 2025 : Les meilleurs moments des 20 ans</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/1130809/mardi-23-dec-2025-le-meilleur-des-20-ans</link>
+      <guid isPermaLink="false">ohdio-1130809</guid>
+      <pubDate>Tue, 23 Dec 2025 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Franco Nuovo et Véronique Cloutier, Virginie Fortin et Varda Étienne, Fabienne Larouche et Nathalie Petrowski, Boucar Diouf et Angélique Kidjo.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/058f4c79-e190-4f4f-9924-c259853ba232/2025-12-23_13_06_00_lautremidialatabledacote_0000_128.mp4" length="58971513" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Lundi 22 déc. 2025 : Les meilleurs moments des 20 ans</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/1130804/lundi-22-dec-2025-le-meilleur-des-20-ans</link>
+      <guid isPermaLink="false">ohdio-1130804</guid>
+      <pubDate>Mon, 22 Dec 2025 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Pierre Foglia et Pierre Falardeau, Anne Dorval et Patrick Huard, Martin Matte et Christian Bégin, Robin Aubert et Louise Latraverse.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/32204338-6ceb-4304-a670-7b740c61aab2/2025-12-22_13_06_00_lautremidialatabledacote_0000_128.mp4" length="58968349" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Mercredi 30 juill. 2025 : 2005, le choc entre Pierre Falardeau et Pierre Foglia (rediffusion)</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/1097728/mercredi-30-juillet-2025</link>
+      <guid isPermaLink="false">ohdio-1097728</guid>
+      <pubDate>Thu, 31 Jul 2025 03:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Le journaliste et chroniqueur Pierre Foglia s’entretient avec le cinéaste Pierre Falardeau en mai 2005 pour le tout premier épisode de l’émission.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/16fff7ec-3245-4210-8d00-17f9f2e156df/2025-07-30_23_06_00_lautremidialatabledacote_0000_128.mp4" length="57306403" type="audio/mp4"/>
+      <itunes:duration>3089</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du 27 déc. 2024&amp;nbsp;: André Sauvé et Marc Séguin et leur pulsions de création et de vie</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/988522/rattrapage-du-27-dec-2024-andre-sauve-et-marc-seguin-et-leur-pulsions-de-creation-et-de-vie</link>
+      <guid isPermaLink="false">ohdio-988522</guid>
+      <pubDate>Fri, 27 Dec 2024 19:06:00 +0000</pubDate>
+      <description>&lt;p&gt;«&amp;nbsp;Selon moi, t’es comme une plaque tectonique, et je suis le &lt;em&gt;tip&lt;/em&gt; d’une flamme.&amp;nbsp;» Le fébrile André Sauvé salue la force tranquille qui émane de l’artiste Marc Séguin. Une drôle de rencontre entre deux gars qui aiment jongler avec les idées et qui observent le monde comme peu de gens savent le faire.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/fe54246f-2e8f-4b2e-b8f6-59100a627622/2024-12-27_14_06_00_lautremidialatabledacote_0000_128.mp4" length="58972528" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Samedi 9 août 2025&amp;nbsp;: Mani Soleymanlou et Patrick Masbourian</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/988521/rattrapage-du-26-dec-2024-mani-soleymanlou-patrick-masbourian-et-lidentite-a-redefinir</link>
+      <guid isPermaLink="false">ohdio-988521</guid>
+      <pubDate>Thu, 26 Dec 2024 19:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Une amitié est peut-être née de cette discussion entre deux hommes au cœur tendre&amp;nbsp;: Mani Soleymanlou et Patrick Masbourian. Ils parlent avec transparence de leur façon de composer avec les souvenirs familiaux liés à l’exil, de leur bonheur de bien manger et de leur crainte de transmettre la peur.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/042f4d3e-940f-4a5a-a6c4-be1fb320f0d0/2024-12-26_14_06_00_lautremidialatabledacote_0000_128.mp4" length="58970952" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du 25 déc. 2024 : Christine Beaulieu et Marthe Laverdière ou l’art de faire confiance à la vie</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/988520/rattrapage-du-25-dec-2024-christine-beaulieu-et-marthe-laverdiere-ou-lart-de-faire-confiance-a-la-vie</link>
+      <guid isPermaLink="false">ohdio-988520</guid>
+      <pubDate>Wed, 25 Dec 2024 19:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Les origines rurales de Christine Beaulieu et de Marthe Laverdière et la qualité d’écoute dont elles font preuve permettent à ces deux femmes de cœur d’ouvrir rapidement les vannes de l’émotion.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/f4073366-1f5b-4172-8416-ac5dcdb911a6/2024-12-25_14_06_00_lautremidialatabledacote_0000_128.mp4" length="58968821" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du 24 déc. 2024 : Denis Lévesque et Jean-Philippe Wauthier, des hommes de parole et d’émotion</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/988523/rattrapage-du-24-dec-2024-denis-levesque-et-jean-philippe-wauthier-des-hommes-de-parole-et-demotion</link>
+      <guid isPermaLink="false">ohdio-988523</guid>
+      <pubDate>Tue, 24 Dec 2024 19:06:00 +0000</pubDate>
+      <description>&lt;p&gt;L’admiration est bel et bien mutuelle entre Denis Lévesque et Jean-Philippe Wauthier qui entament leur discussion en se lançant des fleurs. Le duo témoigne, lors de cet échange parfois cru, de quelques moments de vie marquants.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/62b13c2a-301e-4e1c-adba-2a03398cae23/2024-12-24_14_06_00_lautremidialatabledacote_0000_128.mp4" length="58971966" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du 23 déc. 2024 : Christiane Charette et Nathalie Petrowski, ou des leçons dès le tout jeune âge</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/988519/rattrapage-lundi-23-decembre-2024</link>
+      <guid isPermaLink="false">ohdio-988519</guid>
+      <pubDate>Mon, 23 Dec 2024 19:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Voici deux grandes dames qui ont marqué les médias des 40 dernières années. Christiane Charette et Nathalie Petrowski sont parmi les voix les plus connues du Québec, et quand elles se rencontrent, ça fait des flammèches.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/06cd6686-1b3b-4c30-ae49-2b0c121fa57f/2024-12-23_14_06_00_lautremidialatabledacote_0000_128.mp4" length="58971986" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Samedi 16 août 2025 : France Castel et Maripier Morin</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/734099/rattrapage-samedi-19-aout-2023</link>
+      <guid isPermaLink="false">ohdio-734099</guid>
+      <pubDate>Sat, 19 Aug 2023 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;France Castel et Maripier Morin ont eu, par le passé, un fort désir de plaire. Les deux femmes fortes discutent avec franchise de leur période de consommation et de dépendance, des mouvements sociaux, de leur enfance, de sexualité et de l’étiquette de «&amp;nbsp;croqueuse d’hommes&amp;nbsp;». Entre larmes et fous rires, elles racontent également les rencontres marquantes qu’elles ont vécues en pratiquant leur métier d’animatrice. &lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/145421a3-bccd-4acf-a958-5d953ed1e057/2023-08-19_14_06_00_lautremidialatabledacote_0000_128.mp4" length="58971166" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du 12&amp;nbsp;août&amp;nbsp;2023&amp;nbsp;: La beauté d’Anne-Élisabeth Bossé et de Patrice Robitaille</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/733982/rattrapage-samedi-12-aout-2023</link>
+      <guid isPermaLink="false">ohdio-733982</guid>
+      <pubDate>Sat, 12 Aug 2023 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Anne-Élisabeth Bossé et Patrice Robitaille sont à la fois similaires et complètement différents l’un de l’autre :&amp;nbsp;Anne-Élisabeth – perfectionniste au cœur sensible et à l’esprit cartésien – et Patrice – frondeur à l’imagination débordante qui n&amp;#x27;a pas peur de se faire brasser la cage – mènent tous deux une carrière brillante et sont particulièrement aimés du public. Ces anciens étudiants du Conservatoire d’art dramatique de Montréal se remémorent leurs expériences divergentes à la fameuse école de jeu et échangent sur leurs rapports respectifs à l’autorité et à l’approche pédagogique du «&amp;nbsp;rentre-dedans&amp;nbsp;». Les deux acteurs discutent également de leur anxiété de performance, de leur amour des jurons et des diktats de l’apparence physique pour les acteurs et les actrices.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/58caa18d-e442-4cb8-9647-34150fea7572/2023-08-12_14_06_00_lautremidialatabledacote_0000_128.mp4" length="58972140" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Samedi 5 juill. 2025&amp;nbsp;: Julie Le Breton et Micheline Lanctôt</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/733866/rattrapage-samedi-5-aout-2023</link>
+      <guid isPermaLink="false">ohdio-733866</guid>
+      <pubDate>Sat, 05 Aug 2023 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Julie Le Breton est impressionnée par la carrière de Micheline Lanctôt. Elle l&amp;#x27;idolâtre et aspire à devenir comme elle. Les deux comédiennes ont pourtant beaucoup de points communs. Elles ont souvent joué des personnages de femmes fortes tout en brisant le stéréotype de la femme blonde aux yeux bleus et &lt;q data-attributes=&quot;{&amp;quot;lang&amp;quot;:{&amp;quot;value&amp;quot;:&amp;quot;fr&amp;quot;,&amp;quot;label&amp;quot;:&amp;quot;Français&amp;quot;},&amp;quot;value&amp;quot;:{&amp;quot;html&amp;quot;:&amp;quot;sexé &amp;quot;,&amp;quot;text&amp;quot;:&amp;quot;sexé &amp;quot;}}&quot;&gt;&lt;span lang=&quot;fr&quot; title=&quot;Français&quot;&gt;sexé &lt;/span&gt;&lt;/q&gt;, comme dirait Micheline Lanctôt. Les deux artistes parlent de leur rapport à l’amour, des changements vécus au début de leur quarantaine et de ce qu’elles observent dans la société américaine. &lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/8a6a30ad-b8c0-4982-9672-970387b435da/2023-08-05_14_06_00_lautremidialatabledacote_0000_128.mp4" length="58965484" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du 27 mars 2025&amp;nbsp;: Charles Lafortune et Janette Bertrand</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/733737/rattrapage-samedi-29-juillet-2023</link>
+      <guid isPermaLink="false">ohdio-733737</guid>
+      <pubDate>Sat, 29 Jul 2023 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Unis par leur amour du métier, Charles Lafortune et Janette Bertrand se connaissent depuis fort longtemps. Les deux artistes passionnés discutent notamment des origines modestes de leurs familles – toutes deux issues du Faubourg à m&amp;#x27;lasse, à Montréal –, de leur engagement respectif pour l’autisme et les droits des femmes, des défis de la parentalité, ainsi que de la longévité impressionnante – mais non sans écueils – de leur union avec leur douce moitié.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/3bcae0f3-6393-4012-add4-3c0b04149138/2023-07-29_14_06_00_lautremidialatabledacote_0000_128.mp4" length="58972535" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du 22 juill. 2023 : Pierre-Yves Lord et Régis Labeaume, deux irréductibles Québécois</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/733583/rattrapage-samedi-22-juillet-2023</link>
+      <guid isPermaLink="false">ohdio-733583</guid>
+      <pubDate>Sat, 22 Jul 2023 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Pierre-Yves Lord et Régis Labeaume vouent le même amour et la même dévotion à Québec, une ville qui s&amp;#x27;est affranchie de ses vieux complexes d&amp;#x27;infériorité et où il fait bon vivre, selon eux. L&amp;#x27;ancien maire et l&amp;#x27;animateur s&amp;#x27;ouvrent sur leur passé; la jeunesse mouvementée de Pierre-Yves Lord, les origines modestes de Régis Labeaume, mais aussi leur rapport à l&amp;#x27;adoption, un sujet qui les unit intimement.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/c71fc6a2-f163-4553-b094-18b70f5ac20f/2023-07-22_14_06_00_lautremidialatabledacote_0000_128.mp4" length="58974187" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du samedi 15 juill. 2023&amp;nbsp;: Un tête-à-tête sans retenue entre Kim Lizotte et Pierre-Yves McSween</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/733463/rattrapage-samedi-15-juillet-2023</link>
+      <guid isPermaLink="false">ohdio-733463</guid>
+      <pubDate>Sat, 15 Jul 2023 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Du monde de la finance de Pierre-Yves McSween à celui de la télévision de Kim Lizotte, il y a une frontière. Et pourtant, les deux personnalités la franchissent sans langue de bois le temps d&amp;#x27;un dîner. Milieux de travail, rapports familiaux ou conflits de genre, Pierre-Yves McSween et Kim Lizotte débattent de différents sujets et confrontent leurs idées. Les deux réussissent même à trouver des terrains d’entente, notamment sur la folie des jeux Loto-Québec ou encore sur les agressions subies par la réception de photos à caractère sexuel.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/9e43b354-9685-4e6d-b01a-328d0dfa22b8/2023-07-15_14_06_00_lautremidialatabledacote_0000_128.mp4" length="58968043" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du 8 juill. 2023&amp;nbsp;: Un tête-à-tête passionné entre Ricardo Larrivée et Alexandre Jardin</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/733323/rattrapage-samedi-8-juillet-2023</link>
+      <guid isPermaLink="false">ohdio-733323</guid>
+      <pubDate>Sat, 08 Jul 2023 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Ricardo Larrivée a lu tous les livres d’Alexandre Jardin. Le chef cuisinier aime la démesure de l’écrivain, dont les histoires personnelles ont des allures de roman. Au fil de la discussion, les deux hommes se découvrent plusieurs points communs, comme leur côté romantique ou encore le fait d’avoir eu des grand-mères extravagantes. Ils se racontent également les épreuves plus difficiles de leur vie, notamment la perte d’un être cher.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/cd769a45-6fa1-489e-af9d-cb4d579a9f91/2023-07-08_14_06_00_lautremidialatabledacote_0000_128.mp4" length="58965352" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du 1er juill. 2023&amp;nbsp;: Un tête-à-tête à cœur ouvert entre Patrick Huard et Bianca Gervais</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/733191/rattrapage-samedi-1-juillet-2023</link>
+      <guid isPermaLink="false">ohdio-733191</guid>
+      <pubDate>Sat, 01 Jul 2023 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Bianca Gervais et Patrick Huard se connaissaient peu. Lui a un rythme gaspésien, elle, un rythme effréné de personne qui travaille sur les plateaux de tournage depuis qu’elle est toute jeune. L’actrice parle à cœur ouvert de sa vie et de ses problèmes d’anorexie, qui ont fait de sa vie un enfer pendant 10&amp;nbsp;ans. De son côté, Patrick Huard s&amp;#x27;ouvre sur sa relation avec son père ou encore sur sa timidité maladive guérie seulement lorsqu’il a découvert l’improvisation.&lt;/p&gt;&lt;p&gt;&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/5ed08915-812d-4d60-85af-22215b59253b/2023-07-01_14_06_00_lautremidialatabledacote_0000_128.mp4" length="58969580" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du 6 janv. 2023 : Un tête-à-tête empreint de gratitude entre Michel Jean et Samian</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/677822/rattrapage-du-vendredi-6-janvier-2023</link>
+      <guid isPermaLink="false">ohdio-677822</guid>
+      <pubDate>Sat, 07 Jan 2023 01:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Ne pas parler la langue de ses ancêtres, c&#x27;est comme traîner une blessure, comme l&#x27;explique Michel Jean à Samian. Fiers représentants des nations autochtones, ces deux hommes de conviction font l&#x27;éloge de la transmission des traditions. Ils se prononcent aussi sur le besoin d&#x27;éveiller les consciences afin de parvenir à une réconciliation entre peuples.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/ce4b8e4d-50a2-4779-9588-aba0c6c0d446/2023-01-06_20_06_00_lautremidialatabledacote_0000_128.mp4" length="58966865" type="audio/mp4"/>
+      <itunes:duration>3196</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du 5 janv. 2023 : Un tête-à-tête surprenant entre Marina Orsini et Jean-François Mercier</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/677521/rattrapage-du-jeudi-5-janvier-2023</link>
+      <guid isPermaLink="false">ohdio-677521</guid>
+      <pubDate>Fri, 06 Jan 2023 01:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Voilà un duo dépareillé : l&#x27;une est lumineuse et l&#x27;autre, plus sombre. Néanmoins, ces deux êtres contrastés se rejoignent sur le plan de la sensibilité. Marina Orsini raconte son enfance stimulante parmi un clan de femmes, tandis que Jean-François Mercier explique pourquoi le film &lt;em&gt;Grease&lt;/em&gt; lui a permis de se sentir, pour une fois, intégré parmi les élèves de son école.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/2d639813-638f-4021-9cf0-91c6387ec821/2023-01-05_20_06_00_lautremidialatabledacote_0000_128.mp4" length="58976510" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du 4 janv. 2023 : Un tête-à-tête marqué par la transparence entre Lise Dion et Sam Breton</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/677517/rattrapage-du-mercredi-4-janvier-2023</link>
+      <guid isPermaLink="false">ohdio-677517</guid>
+      <pubDate>Thu, 05 Jan 2023 01:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Ces deux humoristes de générations différentes ne mettent pas de gants blancs pour parler des vraies affaires. Leur sensibilité hors pair et leur sens de l&#x27;autodérision leur ont permis, chacun et chacune à leur façon, de traiter de sujets très délicats, comme le suicide et la pauvreté. Un échange sous le signe du respect.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/b4b616e9-d695-482e-a7e0-e7779f121ea2/2023-01-04_20_06_00_lautremidialatabledacote_0000_128.mp4" length="58972651" type="audio/mp4"/>
+      <itunes:duration>3196</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du 3 janv. 2023 : Un tête-à-tête entre les talentueuses Sophie Lorain et Pascale Bussières</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/677400/rattrapage-du-mardi-3-janvier-2023</link>
+      <guid isPermaLink="false">ohdio-677400</guid>
+      <pubDate>Wed, 04 Jan 2023 01:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Ces comédiennes bien connues du public ont plus de choses en commun qu&#x27;il n&#x27;y paraît, à commencer par leur timidité marquée durant l&#x27;enfance, leur émergence à l&#x27;écran à un très jeune âge et leur fascination pour la féminité. Elles expliquent comment elles ont fait leur place dans le métier, insérant ici et là de savoureuses anecdotes de tournage.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/e75574df-98c0-4a7f-85df-bd37916fb0fd/2023-01-03_20_06_00_lautremidialatabledacote_0000_128.mp4" length="58969933" type="audio/mp4"/>
+      <itunes:duration>3196</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du 2 janv. 2023&amp;nbsp;: Le tête-à-tête entre le rire et les larmes de Bruno Blanchet et Guy Jodoin</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/677388/rattrapage-du-lundi-2-janvier-2023</link>
+      <guid isPermaLink="false">ohdio-677388</guid>
+      <pubDate>Tue, 03 Jan 2023 01:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Les maîtres de la comédie absurde se remémorent leurs années qu&#x27;ils ont passées à faire rire. Très tendres l&#x27;un envers l&#x27;autre, ils s&#x27;ouvrent sur leur jardin secret respectif. Une discussion à fleur de peau entre des amis qui rattrapent le temps perdu en parlant de paternité, de générosité envers autrui et de plaisir de voyager.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/9630431f-6b31-4e69-8411-bbdd9199da01/2023-01-02_20_06_00_lautremidialatabledacote_0000_128.mp4" length="58970459" type="audio/mp4"/>
+      <itunes:duration>3196</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du 1er janv. 2023&amp;nbsp;: Un tête-à-tête engagé entre Vincent Graton et Mélanie Maynard</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/677314/rattrapage-du-dimanche-1-janvier-2023</link>
+      <guid isPermaLink="false">ohdio-677314</guid>
+      <pubDate>Sun, 01 Jan 2023 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Vincent Graton et Mélanie Maynard ne cherchent pas très longtemps ce qui les unit : ces idéalistes s&#x27;indignent de toute forme d&#x27;injustice. Ces deux artistes ont aussi des points de vue similaires sur la mort, la colère et les relations amoureuses. Cet échange complice nous donne envie de nous asseoir à leur table et de prendre part à la discussion.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/fa30c0d1-c074-44d9-bd3d-be855f1e242a/2023-01-01_13_06_00_lautremidialatabledacote_0000_128.mp4" length="58969957" type="audio/mp4"/>
+      <itunes:duration>3196</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du 31 déc. 2022 : Un fabuleux tête-à-tête entre Boucar Diouf et Fred Pellerin</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/676712/rattrapage-du-samedi-31-decembre-2022</link>
+      <guid isPermaLink="false">ohdio-676712</guid>
+      <pubDate>Sat, 31 Dec 2022 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Une riche rencontre entre deux conteurs qui embellissent la réalité avec leurs mots. Ces deux hommes au cœur fantaisiste vantent les traditions, mais aussi l&#x27;expérience des aînés comme un trésor qu&#x27;il vaut mieux conserver. Ils se confient aussi de façon désarmante sur leurs blessures à l&#x27;âme. Un moment unique.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/8d01d714-63f3-4039-afe9-ef1545ad972f/2022-12-31_13_06_00_lautremidialatabledacote_0000_128.mp4" length="58973676" type="audio/mp4"/>
+      <itunes:duration>3196</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du 24 déc. 2022 : Les mots, l&#x27;amour et le reste : Lara Fabian et Marie Laberge en tête-à-tête</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/676493/rattrapage-du-samedi-24-decembre-2022</link>
+      <guid isPermaLink="false">ohdio-676493</guid>
+      <pubDate>Sat, 24 Dec 2022 17:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Ces deux femmes qui ont plusieurs liens en commun parlent de leur processus créatif respectif et des superstitions qui y sont rattachées. Au cours de cet échange fascinant, on apprend notamment que Marie Laberge dépose ses manuscrits à la banque pour les protéger! Elles discutent aussi de la puissance des mots, de la présence des hommes dans leur vie et de maladie.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-static.akamaized.net/mp4/68968c92-6600-4146-962c-df3273bcec40/2022-12-24_12_06_00_lautremidialatabledacote_0000_128.mp4" length="58967893" type="audio/mp4"/>
+      <itunes:duration>3196</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du 20 déc. 2021 : un tête-à-tête très dynamique entre Julie Snyder et Anne Dorval</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/591358/rattrapage-du-lundi-20-decembre-2021</link>
+      <guid isPermaLink="false">ohdio-591358</guid>
+      <pubDate>Mon, 20 Dec 2021 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;On a rarement vu une discussion démarrer de manière aussi vigoureuse! Julie Snyder déballe son pouvoir de persuasion pour convaincre Anne Dorval de participer à son émission &lt;em&gt;La semaine des 4 Julie&lt;/em&gt;.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/9cf48e2c-6ed3-43df-931e-6e8604749abf/2021-12-20_13_06_00_lautremidialatabledacote_0000_128.mp4" length="58971810" type="audio/mp4"/>
+      <itunes:duration>3196</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Samedi 26 juill. 2025 : Arnaud Soly et Yannick Nézet-Séguin</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/541631/rattrapage-du-samedi-24-juillet-2021</link>
+      <guid isPermaLink="false">ohdio-541631</guid>
+      <pubDate>Sat, 24 Jul 2021 20:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Même si l’un est un humoriste bien établi et l’autre, un chef d’orchestre de renommée mondiale, les deux partagent un amour indéfectible pour la musique classique. Le temps d’un dîner, Arnaud Soly et Yannick Nézet-Séguin nous livrent les anecdotes les plus fortes associées à cette passion commune tout en militant pour que cet art se démocratise et soit évacué de tout snobisme.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/b4803378-03b3-4a5f-bca0-feaefb8fd35e/2021-07-24_16_06_00_lautremidialatabledacote_0000_128.mp4" length="58963785" type="audio/mp4"/>
+      <itunes:duration>3196</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Samedi 2 août 2025&amp;nbsp;: Virginie Fortin et Varda Étienne</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/541630/rattrapage-du-samedi-17-juillet-2021</link>
+      <guid isPermaLink="false">ohdio-541630</guid>
+      <pubDate>Sat, 17 Jul 2021 20:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Conversation franche et sans filtre sur la santé mentale, l&#x27;amour, la féminité et la mort entre Virginie Fortin et Varda Étienne. &lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/da06f498-d69c-4acb-abb2-048d9ec51221/2021-07-17_16_06_00_lautremidialatabledacote_0000_128.mp4" length="58969920" type="audio/mp4"/>
+      <itunes:duration>3196</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Samedi 12 juill. 2025&amp;nbsp;: Martin Matte et Christian Bégin</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/541620/rattrapage-du-samedi-26-juin-2021</link>
+      <guid isPermaLink="false">ohdio-541620</guid>
+      <pubDate>Sat, 26 Jun 2021 20:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Quand le gars des pubs de Maxi et le gars des pubs d&amp;#x27;IGA se rencontrent le temps d&amp;#x27;un dîner, on peut certainement s&amp;#x27;attendre à un moment inoubliable. La complicité entre Martin Matte et Christian Bégin est criante. Les deux amis de longue date se remémorent les meilleurs et moins bons coups de leurs carrières et ressassent leurs vieux souvenirs d&amp;#x27;enfance. Au menu&amp;nbsp;: les premières amourettes dans un camp paroissial, l&amp;#x27;affrontement de l&amp;#x27;autorité parentale pour réaliser ses rêves, les numéros d&amp;#x27;humour qui ne font rire personne, les rêves brisés, le tabou autour de l&amp;#x27;argent et du succès, la pression de la performance, etc.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/25f995fb-68ab-418e-b054-110c86ac13b9/2021-06-26_16_06_00_lautremidialatabledacote_0000_128.mp4" length="58973529" type="audio/mp4"/>
+      <itunes:duration>3196</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Samedi 19 juill. 2025&amp;nbsp;: Sonia Benezra et Kim Thúy</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/501472/rattrapage-du-samedi-26-decembre-2020</link>
+      <guid isPermaLink="false">ohdio-501472</guid>
+      <pubDate>Sat, 26 Dec 2020 21:06:00 +0000</pubDate>
+      <description>&lt;p&gt;«&amp;nbsp;Je suis née ici&amp;nbsp;», tient à préciser Sonia Benezra, qui est d&amp;#x27;origine juive marocaine. «&amp;nbsp;On arrivait d&amp;#x27;un camp de réfugiés [au Vietnam]&amp;nbsp;», affirme quant à elle Kim Thúy sur l&amp;#x27;immigration de ses parents après la guerre. Au cours de cette conversation, l&amp;#x27;animatrice et l&amp;#x27;auteure discutent de leurs origines, de valeurs familiales, d&amp;#x27;immigration et d&amp;#x27;intégration.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/d34bca53-f9ef-4222-8b94-d8bff8ab92dd/2020-12-26_16_06_00_lautremidialatabledacote_0000_128.mp4" length="58972500" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du mardi 21 juill. 2020 : À table avec Soeur Angèle et Sophie Faucher</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/465553/rattrapage-du-mardi-21-juillet-2020</link>
+      <guid isPermaLink="false">ohdio-465553</guid>
+      <pubDate>Tue, 21 Jul 2020 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Un lunch complètement psychotronique avec Soeur Angèle et Sophie Faucher et non, elles n&#x27;ont pas pris de drogues!&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/bbfe97b8-144e-453c-a203-8b59bdf601c0/2020-07-21_14_06_00_lautremidialatabledacote_0000_128.mp4" length="58971470" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du samedi 30 décembre 2023</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/465454/rattrapage-du-mardi-23-juin-2020</link>
+      <guid isPermaLink="false">ohdio-465454</guid>
+      <pubDate>Tue, 23 Jun 2020 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Le divertissement, ça les connaît. Que ce soit pour faire rire ou pour émouvoir, ces deux artistes ont développé toute une maestria sur scène. Stéphane Rousseau et Lara Fabian plongent dans les confidences devant un repas et discutent de sujets très humains, entrecoupés de potins artistiques tendrement sympathiques. (Rediffusion du 25 juin 2016)&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/3f2a7534-4210-48f4-b46b-f79018f2eb43/2020-06-23_14_06_00_lautremidialatabledacote_0000_128.mp4" length="58971935" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du samedi 13 janvier 2024 : Guylaine Tremblay et Sylvie Drapeau</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/440525/audio-fil-du-samedi-17-aout-2019</link>
+      <guid isPermaLink="false">ohdio-440525</guid>
+      <pubDate>Sat, 17 Aug 2019 20:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Il est peu fréquent d&amp;#x27;entendre deux grandes comédiennes, amies de surcroît, parler de la désobéissance. Qu&amp;#x27;il soit question de désobéir à son corps ou aux conventions du milieu, ou encore de refuser d&amp;#x27;obéir à la mort, Guylaine Tremblay et Sylvie Drapeau se livrent ici dans une discussion marquée par des révélations.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/8e177b4f-32b7-4907-9dfd-9bb1ba1978a6/2019-08-17_16_06_00_lautremidialatabledacote_0000_128.mp4" length="58440562" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du samedi 6 janvier 2024</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/423435/audio-fil-du-samedi-5-janvier-2019</link>
+      <guid isPermaLink="false">ohdio-423435</guid>
+      <pubDate>Sat, 05 Jan 2019 16:06:00 +0000</pubDate>
+      <description></description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/7ccef83a-26e1-4832-8b35-17e98cbc80cc/2019-01-05_11_06_00_lautremidialatabledacote_0000_128.mp4" length="58435594" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du samedi 23 décembre 2023</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/422829/audio-fil-du-samedi-22-decembre-2018</link>
+      <guid isPermaLink="false">ohdio-422829</guid>
+      <pubDate>Sat, 22 Dec 2018 16:06:00 +0000</pubDate>
+      <description></description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/c8d28ca9-2809-4763-9f46-9f14c5171619/2018-12-22_11_06_00_lautremidialatabledacote_0000_128.mp4" length="58435437" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rattrapage du 11 janv. 2025 : Michel Tremblay et Simon Boulerice</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/413025/audio-fil-du-samedi-18-aout-2018</link>
+      <guid isPermaLink="false">ohdio-413025</guid>
+      <pubDate>Sat, 18 Aug 2018 17:06:00 +0000</pubDate>
+      <description></description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/9457d3dc-291d-44d3-b6d1-b81dab43ff12/2018-08-18_13_06_00_lautremidialatabledacote_0000_128.mp4" length="58444156" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
