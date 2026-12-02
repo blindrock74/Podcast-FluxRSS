@@ -235,7 +235,7 @@ def write_html(slug, show, episodes):
     for ep in episodes:
         d = ep["date"]
         blocks.append(f"""<article>
-  <h2><a href="{escape(ep['link'])}">{escape(ep['title'])}</a></h2>
+  <h2><a href="{escape(ep['link'])}">{escape(titre_episode(ep['title']))}</a></h2>
   <p class="meta">{d.day} {MOIS[d.month - 1]} {d.year} · {hms(ep['seconds'])}</p>
   <div class="desc">{ep['summary']}</div>
   <audio controls preload="none" src="{escape(ep['audio'])}"></audio>
