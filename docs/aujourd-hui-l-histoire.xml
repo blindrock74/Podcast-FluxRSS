@@ -6,7 +6,7 @@
     <description>&lt;p&gt;Comprendre notre passé, c&#x27;est comprendre ce que nous avons été pour mieux comprendre qui nous sommes aujourd&#x27;hui. Maxime Coutié aborde un fait, un événement ou une idée qui a marqué l&#x27;histoire, la nôtre ou celle des autres, en compagnie d&#x27;un ou de plusieurs invités. Les sujets peuvent être sérieux ou légers.&lt;/p&gt;&lt;p&gt;Regards de jeunes, regards empreints d&#x27;expérience, regards de femmes, regards d&#x27;hommes, regards d&#x27;ici et d&#x27;ailleurs... l&#x27;émission aborde le passé dans toutes ses dimensions&amp;nbsp;: histoire politique, histoire sociale, histoire populaire. Naturellement, les événements liés à l&#x27;histoire contemporaine sont illustrés par des extraits d&#x27;archives sonores tirés de la collection de Radio-Canada.&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 16:01:12 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:01:21 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/emission/1x1/aujourdhui-lhistoire-visuel-moteur-maxime-coutie.jpg</url>
       <title>Aujourd&#x27;hui l&#x27;histoire</title>
@@ -21,6 +21,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>René Goscinny, le père de la bande dessinée moderne</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1242918/rene-goscinny-le-pere-de-la-bande-dessinee-moderne</link>
+      <guid isPermaLink="false">ohdio-1242918</guid>
+      <pubDate>Tue, 01 Dec 2026 20:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Près de 500 millions d’albums d’Astérix, de Lucky Luke et du Petit Nicolas ont trouvé preneur auprès d’un lectorat international. Cet immense succès est dû en grande partie à l’humour et au talent de René Goscinny. &lt;q data-attributes=&quot;{&amp;quot;lang&amp;quot;:{&amp;quot;value&amp;quot;:&amp;quot;fr&amp;quot;,&amp;quot;label&amp;quot;:&amp;quot;Français&amp;quot;,&amp;quot;data&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;fr&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;Français&amp;quot;}},&amp;quot;value&amp;quot;:{&amp;quot;html&amp;quot;:&amp;quot;Il a inventé la profession de scénariste, mais il a aussi structuré le milieu de la bande dessinée&amp;quot;,&amp;quot;text&amp;quot;:&amp;quot;Il a inventé la profession de scénariste, mais il a aussi structuré le milieu de la bande dessinée&amp;quot;}}&quot;&gt;&lt;span lang=&quot;fr&quot; title=&quot;Français&quot;&gt;Il a inventé la profession de scénariste, mais il a aussi structuré le milieu de la bande dessinée&lt;/span&gt;&lt;/q&gt;, explique le chroniqueur spécialisé en bande dessinée Jean-Dominic Leduc.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/5b569bf6-9337-48dd-b6a3-705755050dd4/2026-12-01_15_06_00_aujourdhuilhistoire_0000_128.mp4" length="30175723" type="audio/mp4"/>
+      <itunes:duration>1380</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Le Bloc populaire, un parti né de l’opposition à la conscription de 1942</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1242886/lundi-30-novembre-2026</link>
