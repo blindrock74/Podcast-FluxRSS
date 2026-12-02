@@ -6,7 +6,7 @@
     <description>&lt;p&gt;Comprendre notre passé, c&#x27;est comprendre ce que nous avons été pour mieux comprendre qui nous sommes aujourd&#x27;hui. Maxime Coutié aborde un fait, un événement ou une idée qui a marqué l&#x27;histoire, la nôtre ou celle des autres, en compagnie d&#x27;un ou de plusieurs invités. Les sujets peuvent être sérieux ou légers.&lt;/p&gt;&lt;p&gt;Regards de jeunes, regards empreints d&#x27;expérience, regards de femmes, regards d&#x27;hommes, regards d&#x27;ici et d&#x27;ailleurs... l&#x27;émission aborde le passé dans toutes ses dimensions&amp;nbsp;: histoire politique, histoire sociale, histoire populaire. Naturellement, les événements liés à l&#x27;histoire contemporaine sont illustrés par des extraits d&#x27;archives sonores tirés de la collection de Radio-Canada.&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 16:01:21 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:45:02 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/emission/1x1/aujourdhui-lhistoire-visuel-moteur-maxime-coutie.jpg</url>
       <title>Aujourd&#x27;hui l&#x27;histoire</title>
@@ -172,7 +172,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les 90 ans de Radio-Canada : les débuts de la radio et de la télévision</title>
+      <title>Les 90 ans de Radio-Canada - les débuts de la radio et de la télévision</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1242291/les-90-ans-de-radio-canada-les-debuts-de-la-radio-et-de-la-television</link>
       <guid isPermaLink="false">ohdio-1242291</guid>
       <pubDate>Mon, 02 Nov 2026 20:06:00 +0000</pubDate>
@@ -182,7 +182,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les momies d’Égypte : tout sur ce rituel funéraire encore fascinant</title>
+      <title>Les momies d’Égypte - tout sur ce rituel funéraire encore fascinant</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1237134/les-momies-degypte-tout-sur-ce-rituel-funeraire-encore-fascinant</link>
       <guid isPermaLink="false">ohdio-1237134</guid>
       <pubDate>Fri, 30 Oct 2026 00:06:00 +0000</pubDate>
@@ -272,7 +272,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le métro de Montréal : 60 ans d’histoire</title>
+      <title>Le métro de Montréal - 60 ans d’histoire</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1236786/mercredi-14-octobre-2026</link>
       <guid isPermaLink="false">ohdio-1236786</guid>
       <pubDate>Thu, 15 Oct 2026 00:06:00 +0000</pubDate>
@@ -532,7 +532,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le Kamasutra&amp;nbsp;: au-delà de l’érotisme, un livre sur l’art de vivre</title>
+      <title>Le Kamasutra - au-delà de l’érotisme, un livre sur l’art de vivre</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1235407/le-kamasutra-au-dela-de-lerotisme-un-livre-sur-lart-de-vivre</link>
       <guid isPermaLink="false">ohdio-1235407</guid>
       <pubDate>Wed, 19 Aug 2026 00:06:00 +0000</pubDate>
@@ -542,7 +542,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>De Canadien à Québécois&amp;nbsp;: se nommer en Amérique</title>
+      <title>De Canadien à Québécois - se nommer en Amérique</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1235372/de-canadien-a-quebecois-se-nommer-en-amerique</link>
       <guid isPermaLink="false">ohdio-1235372</guid>
       <pubDate>Tue, 18 Aug 2026 00:06:00 +0000</pubDate>
@@ -552,7 +552,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La Coupe du monde de 1986&amp;nbsp;: le triomphe de Diego Maradona</title>
+      <title>La Coupe du monde de 1986 - le triomphe de Diego Maradona</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1091726/la-coupe-du-monde-de-1986-le-triomphe-de-diego-maradona</link>
       <guid isPermaLink="false">ohdio-1091726</guid>
       <pubDate>Fri, 05 Jun 2026 00:06:00 +0000</pubDate>
@@ -562,7 +562,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Argentine, 1978 : une Coupe du monde de soccer en pleine dictature</title>
+      <title>Argentine, 1978 - une Coupe du monde de soccer en pleine dictature</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1091704/argentine-1978-une-coupe-du-monde-de-soccer-en-pleine-dictature</link>
       <guid isPermaLink="false">ohdio-1091704</guid>
       <pubDate>Thu, 04 Jun 2026 00:06:00 +0000</pubDate>
@@ -672,7 +672,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Giacomo Puccini : de l’opéra à la récupération politique</title>
+      <title>Giacomo Puccini - de l’opéra à la récupération politique</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1091189/mardi-12-mai-2026</link>
       <guid isPermaLink="false">ohdio-1091189</guid>
       <pubDate>Wed, 13 May 2026 00:06:00 +0000</pubDate>
@@ -692,7 +692,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>L’hygiène dans les villes&amp;nbsp;: une affaire de santé publique</title>
+      <title>L’hygiène dans les villes - une affaire de santé publique</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1091094/lhygiene-dans-les-villes-une-affaire-de-sante-publique</link>
       <guid isPermaLink="false">ohdio-1091094</guid>
       <pubDate>Fri, 08 May 2026 00:06:00 +0000</pubDate>
@@ -712,7 +712,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Bain et santé publique&amp;nbsp;: l’hygiène au Moyen-Âge</title>
+      <title>Bain et santé publique - l’hygiène au Moyen-Âge</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1091036/bain-et-sante-publique-lhygiene-au-moyen-age</link>
       <guid isPermaLink="false">ohdio-1091036</guid>
       <pubDate>Wed, 06 May 2026 00:06:00 +0000</pubDate>
@@ -802,7 +802,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La presse dans la rue&amp;nbsp;: de la vente à la criée aux kiosques de journaux</title>
+      <title>La presse dans la rue - de la vente à la criée aux kiosques de journaux</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1090597/la-presse-dans-la-rue-de-la-vente-a-la-criee-aux-kiosques-de-journaux</link>
       <guid isPermaLink="false">ohdio-1090597</guid>
       <pubDate>Thu, 16 Apr 2026 00:06:00 +0000</pubDate>
@@ -822,7 +822,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La Loi de l’assistance publique&amp;nbsp;: aux origines de la solidarité sociale</title>
+      <title>La Loi de l’assistance publique - aux origines de la solidarité sociale</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1090568/lundi-13-avril-2026</link>
       <guid isPermaLink="false">ohdio-1090568</guid>
       <pubDate>Tue, 14 Apr 2026 00:06:00 +0000</pubDate>
@@ -852,7 +852,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Québec en 1666&amp;nbsp;: une ville en pleine effervescence</title>
+      <title>Québec en 1666 - une ville en pleine effervescence</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1090426/quebec-en-1666-une-ville-en-pleine-effervescence</link>
       <guid isPermaLink="false">ohdio-1090426</guid>
       <pubDate>Wed, 08 Apr 2026 00:06:00 +0000</pubDate>
@@ -862,7 +862,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Québec avant 1608&amp;nbsp;: de Stadaconé à la fondation de la ville</title>
+      <title>Québec avant 1608 - de Stadaconé à la fondation de la ville</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1090401/lundi-6-avril-2026</link>
       <guid isPermaLink="false">ohdio-1090401</guid>
       <pubDate>Tue, 07 Apr 2026 00:06:00 +0000</pubDate>
@@ -892,7 +892,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La Greatest Generation : du krach boursier à la reconstruction économique</title>
+      <title>La Greatest Generation - du krach boursier à la reconstruction économique</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1090283/la-greatest-generation-du-krach-boursier-a-la-reconstruction-economique</link>
       <guid isPermaLink="false">ohdio-1090283</guid>
       <pubDate>Wed, 01 Apr 2026 00:06:00 +0000</pubDate>
@@ -922,7 +922,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La grande purge LGBTQ+ : quand l’orientation sexuelle menaçait la sécurité nationale </title>
+      <title>La grande purge LGBTQ+ - quand l’orientation sexuelle menaçait la sécurité nationale</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1090102/la-grande-purge-lgbtq-quand-lorientation-sexuelle-menacait-la-securite-nationale</link>
       <guid isPermaLink="false">ohdio-1090102</guid>
       <pubDate>Tue, 24 Mar 2026 00:06:00 +0000</pubDate>
@@ -972,7 +972,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le musée Éden : entre reproduction de scènes de crime et divertissement familial</title>
+      <title>Le musée Éden - entre reproduction de scènes de crime et divertissement familial</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1089854/le-musee-eden-entre-reproduction-de-scenes-de-crime-et-divertissement-familial</link>
       <guid isPermaLink="false">ohdio-1089854</guid>
       <pubDate>Fri, 13 Mar 2026 00:06:00 +0000</pubDate>
@@ -1002,7 +1002,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les mouvements de jeunesse catholique&amp;nbsp;: la foi pour changer la société</title>
+      <title>Les mouvements de jeunesse catholique - la foi pour changer la société</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1089782/les-mouvements-de-jeunesse-catholique-la-foi-pour-changer-la-societe</link>
       <guid isPermaLink="false">ohdio-1089782</guid>
       <pubDate>Tue, 10 Mar 2026 00:06:00 +0000</pubDate>
@@ -1072,7 +1072,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>L’élection de Miss Radio-Télévision&amp;nbsp;: l’incarnation d’un idéal féminin</title>
+      <title>L’élection de Miss Radio-Télévision - l’incarnation d’un idéal féminin</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1089218/lundi-23-fevrier-2026</link>
       <guid isPermaLink="false">ohdio-1089218</guid>
       <pubDate>Tue, 24 Feb 2026 01:06:00 +0000</pubDate>
@@ -1122,7 +1122,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Cortina d’Ampezzo 1956&amp;nbsp;: l’entrée des Jeux olympiques dans la guerre froide</title>
+      <title>Cortina d’Ampezzo 1956 - l’entrée des Jeux olympiques dans la guerre froide</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1088968/cortina-dampezzo-1956-lentree-des-jeux-olympiques-dans-la-guerre-froide</link>
       <guid isPermaLink="false">ohdio-1088968</guid>
       <pubDate>Thu, 12 Feb 2026 01:06:00 +0000</pubDate>
@@ -1132,7 +1132,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les Flyers de l’Aviation royale canadienne :&amp;nbsp;l’autre «&amp;nbsp;miracle sur glace&amp;nbsp;» de 1948</title>
+      <title>Les Flyers de l’Aviation royale canadienne - l’autre «&amp;nbsp;miracle sur glace&amp;nbsp;» de 1948</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1088944/mardi-10-fevrier-2026</link>
       <guid isPermaLink="false">ohdio-1088944</guid>
       <pubDate>Wed, 11 Feb 2026 01:06:00 +0000</pubDate>
@@ -1182,7 +1182,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La révolution iranienne : du régime du shah à celui des mollahs</title>
+      <title>La révolution iranienne - du régime du shah à celui des mollahs</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1088753/la-revolution-iranienne-du-regime-du-shah-a-celui-des-mollahs</link>
       <guid isPermaLink="false">ohdio-1088753</guid>
       <pubDate>Tue, 03 Feb 2026 01:06:00 +0000</pubDate>
@@ -1252,7 +1252,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le canal Rideau&amp;nbsp;: une voie navigable devenue un emblème d’Ottawa</title>
+      <title>Le canal Rideau - une voie navigable devenue un emblème d’Ottawa</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1088456/le-canal-rideau-une-voie-navigable-devenue-un-embleme-dottawa</link>
       <guid isPermaLink="false">ohdio-1088456</guid>
       <pubDate>Tue, 20 Jan 2026 01:06:00 +0000</pubDate>
@@ -1282,7 +1282,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Lester B. Pearson : de diplomate célébré à premier ministre parfois malmené</title>
+      <title>Lester B. Pearson - de diplomate célébré à premier ministre parfois malmené</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1088321/lester-b-pearson-de-diplomate-celebre-a-premier-ministre-parfois-malmene</link>
       <guid isPermaLink="false">ohdio-1088321</guid>
       <pubDate>Wed, 14 Jan 2026 01:06:00 +0000</pubDate>
@@ -1312,7 +1312,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La trêve de Noël de 1914&amp;nbsp;: une belle histoire de paix en temps de guerre</title>
+      <title>La trêve de Noël de 1914 - une belle histoire de paix en temps de guerre</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1087728/la-treve-de-noel-de-1914-une-belle-histoire-de-paix-en-temps-de-guerre</link>
       <guid isPermaLink="false">ohdio-1087728</guid>
       <pubDate>Thu, 18 Dec 2025 01:06:00 +0000</pubDate>
@@ -1322,7 +1322,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le réveillon de 1975 : un match historique entre le Canadien et l’Armée rouge</title>
+      <title>Le réveillon de 1975 - un match historique entre le Canadien et l’Armée rouge</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1087695/le-reveillon-de-1975-un-match-historique-entre-le-canadien-et-larmee-rouge</link>
       <guid isPermaLink="false">ohdio-1087695</guid>
       <pubDate>Wed, 17 Dec 2025 01:06:00 +0000</pubDate>
@@ -1332,7 +1332,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le commerce de la glace au 19e siècle : du fleuve à la glacière</title>
+      <title>Le commerce de la glace au 19e siècle - du fleuve à la glacière</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1087672/le-commerce-de-la-glace-au-19e-siecle-du-fleuve-a-la-glaciere</link>
       <guid isPermaLink="false">ohdio-1087672</guid>
       <pubDate>Tue, 16 Dec 2025 01:06:00 +0000</pubDate>
@@ -1382,7 +1382,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Schefferville&amp;nbsp;: la ville minière qui a poussé au milieu de nulle part</title>
+      <title>Schefferville - la ville minière qui a poussé au milieu de nulle part</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1087399/schefferville-la-ville-miniere-qui-a-pousse-au-milieu-de-nulle-part</link>
       <guid isPermaLink="false">ohdio-1087399</guid>
       <pubDate>Thu, 04 Dec 2025 01:06:00 +0000</pubDate>
@@ -1422,7 +1422,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le Cercle Molière&amp;nbsp;: 100 ans de théâtre francophone au Manitoba</title>
+      <title>Le Cercle Molière - 100 ans de théâtre francophone au Manitoba</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1087267/le-cercle-moliere-100-ans-de-theatre-francophone-au-manitoba</link>
       <guid isPermaLink="false">ohdio-1087267</guid>
       <pubDate>Thu, 27 Nov 2025 01:06:00 +0000</pubDate>
@@ -1442,7 +1442,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le Code noir de 1685&amp;nbsp;: le symbole de l’esclavage dans les colonies françaises</title>
+      <title>Le Code noir de 1685 - le symbole de l’esclavage dans les colonies françaises</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1087215/le-code-noir-de-1685-le-symbole-de-lesclavage-dans-les-colonies-francaises</link>
       <guid isPermaLink="false">ohdio-1087215</guid>
       <pubDate>Tue, 25 Nov 2025 01:06:00 +0000</pubDate>
@@ -1452,7 +1452,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Francisco Franco&amp;nbsp;: près de 40&amp;nbsp;ans de règne sans partage en Espagne</title>
+      <title>Francisco Franco - près de 40&amp;nbsp;ans de règne sans partage en Espagne</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1087120/francisco-franco-pres-de-40-ans-de-regne-sans-partage-en-espagne</link>
       <guid isPermaLink="false">ohdio-1087120</guid>
       <pubDate>Fri, 21 Nov 2025 01:06:00 +0000</pubDate>
@@ -1502,7 +1502,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>L’Inquisition en France et en Espagne : son fanatisme et ses procès expéditifs</title>
+      <title>L’Inquisition en France et en Espagne - son fanatisme et ses procès expéditifs</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1086953/linquisition-en-france-et-en-espagne-son-fanatisme-et-ses-proces-expeditifs</link>
       <guid isPermaLink="false">ohdio-1086953</guid>
       <pubDate>Thu, 13 Nov 2025 01:06:00 +0000</pubDate>
@@ -1512,7 +1512,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La Haute-Ville et la Basse-Ville de Québec&amp;nbsp;: une distinction géographique et sociale</title>
+      <title>La Haute-Ville et la Basse-Ville de Québec - une distinction géographique et sociale</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1086906/la-haute-ville-et-la-basse-ville-de-quebec-une-distinction-geographique-et-sociale</link>
       <guid isPermaLink="false">ohdio-1086906</guid>
       <pubDate>Tue, 11 Nov 2025 01:06:00 +0000</pubDate>
@@ -1522,7 +1522,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Drogues et création&amp;nbsp;: les artistes et les paradis artificiels</title>
+      <title>Drogues et création - les artistes et les paradis artificiels</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1086820/drogues-et-creation-les-artistes-et-les-paradis-artificiels</link>
       <guid isPermaLink="false">ohdio-1086820</guid>
       <pubDate>Fri, 07 Nov 2025 01:06:00 +0000</pubDate>
@@ -1532,7 +1532,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Drogues et répression&amp;nbsp;: quand les États-Unis ont déclaré la guerre à la drogue</title>
+      <title>Drogues et répression - quand les États-Unis ont déclaré la guerre à la drogue</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1086796/drogues-et-repression-quand-les-etats-unis-ont-declare-la-guerre-a-la-drogue</link>
       <guid isPermaLink="false">ohdio-1086796</guid>
       <pubDate>Thu, 06 Nov 2025 01:06:00 +0000</pubDate>
@@ -1542,7 +1542,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Drogue et guerre&amp;nbsp;: quand les soldats sont sous l’emprise de la drogue</title>
+      <title>Drogue et guerre - quand les soldats sont sous l’emprise de la drogue</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1086773/drogue-et-guerre-quand-les-soldats-sont-sous-lemprise-de-la-drogue</link>
       <guid isPermaLink="false">ohdio-1086773</guid>
       <pubDate>Wed, 05 Nov 2025 01:06:00 +0000</pubDate>
@@ -1552,7 +1552,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Drogue et médecine&amp;nbsp;: les vertus curatives des psychotropes</title>
+      <title>Drogue et médecine - les vertus curatives des psychotropes</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1086753/drogue-et-medecine-les-vertus-curatives-des-psychotropes</link>
       <guid isPermaLink="false">ohdio-1086753</guid>
       <pubDate>Tue, 04 Nov 2025 01:06:00 +0000</pubDate>
@@ -1562,7 +1562,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les zombies :&amp;nbsp;de la culture vaudou aux films de morts-vivants</title>
+      <title>Les zombies - de la culture vaudou aux films de morts-vivants</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1085162/jeudi-30-octobre-2025</link>
       <guid isPermaLink="false">ohdio-1085162</guid>
       <pubDate>Fri, 31 Oct 2025 00:06:00 +0000</pubDate>
@@ -1652,7 +1652,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Crise d’Octobre : Louise Lanctôt parle de la vie au sein du FLQ </title>
+      <title>Crise d’Octobre - Louise Lanctôt parle de la vie au sein du FLQ</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1084788/crise-doctobre-louise-lanctot-parle-de-la-vie-au-sein-du-flq</link>
       <guid isPermaLink="false">ohdio-1084788</guid>
       <pubDate>Tue, 14 Oct 2025 00:06:00 +0000</pubDate>
@@ -1692,7 +1692,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les catholiques au Vietnam : une exception dans cette région du monde</title>
+      <title>Les catholiques au Vietnam - une exception dans cette région du monde</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1084641/les-catholiques-au-vietnam-une-exception-dans-cette-region-du-monde</link>
       <guid isPermaLink="false">ohdio-1084641</guid>
       <pubDate>Tue, 07 Oct 2025 00:06:00 +0000</pubDate>
@@ -1802,7 +1802,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les écoles ménagères&amp;nbsp;: la formation des mères et des épouses parfaites</title>
+      <title>Les écoles ménagères - la formation des mères et des épouses parfaites</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1084176/les-ecoles-menageres-la-formation-des-meres-et-des-epouses-parfaites</link>
       <guid isPermaLink="false">ohdio-1084176</guid>
       <pubDate>Tue, 16 Sep 2025 00:06:00 +0000</pubDate>
@@ -2102,7 +2102,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>[SPÉCIALE 10 ANS] Mirabel : la longue bataille des personnes expropriées</title>
+      <title>[SPÉCIALE 10 ANS] Mirabel - la longue bataille des personnes expropriées</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/953126/speciale-10-ans-mirabel-la-longue-bataille-des-personnes-expropriees</link>
       <guid isPermaLink="false">ohdio-953126</guid>
       <pubDate>Thu, 15 May 2025 00:06:00 +0000</pubDate>
@@ -2112,7 +2112,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>[SPÉCIALE 10 ANS] Le Faubourg à m’lasse&amp;nbsp;: «&amp;nbsp;On a brisé un quartier&amp;nbsp;»</title>
+      <title>[SPÉCIALE 10 ANS] Le Faubourg à m’lasse - «&amp;nbsp;On a brisé un quartier&amp;nbsp;»</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/953080/speciale-10-ans-le-faubourg-a-mlasse-on-a-brise-un-quartier</link>
       <guid isPermaLink="false">ohdio-953080</guid>
       <pubDate>Wed, 14 May 2025 00:06:00 +0000</pubDate>
@@ -2802,7 +2802,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Nuremberg&amp;nbsp;: l’accablant procès des médecins nazis</title>
+      <title>Nuremberg - l’accablant procès des médecins nazis</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/949667/nuremberg-laccablant-proces-des-medecins-nazis</link>
       <guid isPermaLink="false">ohdio-949667</guid>
       <pubDate>Thu, 16 Jan 2025 01:06:00 +0000</pubDate>
@@ -2842,7 +2842,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La soupe populaire&amp;nbsp;: du réconfort en pleine Grande Dépression</title>
+      <title>La soupe populaire - du réconfort en pleine Grande Dépression</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/948998/la-soupe-populaire-du-reconfort-en-pleine-grande-depression</link>
       <guid isPermaLink="false">ohdio-948998</guid>
       <pubDate>Fri, 20 Dec 2024 01:06:00 +0000</pubDate>
@@ -3152,7 +3152,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les origines des États-Unis&amp;nbsp;: l’arrivée du Mayflower en 1620</title>
+      <title>Les origines des États-Unis - l’arrivée du Mayflower en 1620</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/947361/les-origines-des-etats-unis-larrivee-du-mayflower-en-1620</link>
       <guid isPermaLink="false">ohdio-947361</guid>
       <pubDate>Tue, 29 Oct 2024 00:06:00 +0000</pubDate>
@@ -3322,7 +3322,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La famille Molson : de la bière au hockey en passant par les bateaux</title>
+      <title>La famille Molson - de la bière au hockey en passant par les bateaux</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/946704/la-famille-molson-de-la-biere-au-hockey-en-passant-par-les-bateaux</link>
       <guid isPermaLink="false">ohdio-946704</guid>
       <pubDate>Wed, 02 Oct 2024 00:06:00 +0000</pubDate>
@@ -3552,7 +3552,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>René Lévesque et Pierre Elliott Trudeau, une relation tumultueuse </title>
+      <title>René Lévesque et Pierre Elliott Trudeau, une relation tumultueuse</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/945744/rene-levesque-et-pierre-elliott-trudeau-une-relation-tumultueuse</link>
       <guid isPermaLink="false">ohdio-945744</guid>
       <pubDate>Wed, 21 Aug 2024 00:06:00 +0000</pubDate>
@@ -3612,7 +3612,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le «&amp;nbsp;déclubage&amp;nbsp;» au Québec : la fin des clubs privés de pêche et de chasse</title>
+      <title>Le «&amp;nbsp;déclubage&amp;nbsp;» au Québec - la fin des clubs privés de pêche et de chasse</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/805180/rattrapage-lundi-3-juin-2024</link>
       <guid isPermaLink="false">ohdio-805180</guid>
       <pubDate>Tue, 04 Jun 2024 00:06:00 +0000</pubDate>
@@ -3702,7 +3702,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les villes socialistes : un nouvel espoir dans l’après-guerre</title>
+      <title>Les villes socialistes - un nouvel espoir dans l’après-guerre</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/804993/rattrapage-lundi-13-mai-2024</link>
       <guid isPermaLink="false">ohdio-804993</guid>
       <pubDate>Tue, 14 May 2024 00:06:00 +0000</pubDate>
@@ -3742,7 +3742,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les croisades&amp;nbsp;: quand l’Europe voulait délivrer Jérusalem</title>
+      <title>Les croisades - quand l’Europe voulait délivrer Jérusalem</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/804967/rattrapage-mardi-7-mai-2024</link>
       <guid isPermaLink="false">ohdio-804967</guid>
       <pubDate>Wed, 08 May 2024 00:06:00 +0000</pubDate>
@@ -3922,7 +3922,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le drapeau canadien&amp;nbsp;: un choix qui ne s’est pas fait sans heurts</title>
+      <title>Le drapeau canadien - un choix qui ne s’est pas fait sans heurts</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/805132/rattrapage-jeudi-11-avril-2024</link>
       <guid isPermaLink="false">ohdio-805132</guid>
       <pubDate>Fri, 12 Apr 2024 00:06:00 +0000</pubDate>
@@ -4032,7 +4032,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les balbutiements de l’hydroélectricité avant sa nationalisation </title>
+      <title>Les balbutiements de l’hydroélectricité avant sa nationalisation</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/805143/rattrapage-lundi-25-mars-2024</link>
       <guid isPermaLink="false">ohdio-805143</guid>
       <pubDate>Tue, 26 Mar 2024 00:06:00 +0000</pubDate>
@@ -4152,8 +4152,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le film pour ados, un genre avec ses codes bien à lui
-</title>
+      <title>Le film pour ados, un genre avec ses codes bien à lui</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/804998/rattrapage-mardi-5-mars-2024</link>
       <guid isPermaLink="false">ohdio-804998</guid>
       <pubDate>Wed, 06 Mar 2024 01:06:00 +0000</pubDate>
@@ -4223,7 +4222,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les contes de Charles Perrault : des classiques de la littérature jeunesse</title>
+      <title>Les contes de Charles Perrault - des classiques de la littérature jeunesse</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/805123/rattrapage-vendredi-23-fevrier-2024</link>
       <guid isPermaLink="false">ohdio-805123</guid>
       <pubDate>Sat, 24 Feb 2024 01:06:00 +0000</pubDate>
@@ -4303,7 +4302,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Adidas et Puma : la querelle sans fin des frères Dassler</title>
+      <title>Adidas et Puma - la querelle sans fin des frères Dassler</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/805166/rattrapage-mardi-13-fevrier-2024</link>
       <guid isPermaLink="false">ohdio-805166</guid>
       <pubDate>Wed, 14 Feb 2024 01:06:00 +0000</pubDate>
@@ -4433,7 +4432,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La pierre de Rosette&amp;nbsp;: la clé pour comprendre l’Égypte ancienne</title>
+      <title>La pierre de Rosette - la clé pour comprendre l’Égypte ancienne</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/805172/rattrapage-mardi-23-janvier-2024</link>
       <guid isPermaLink="false">ohdio-805172</guid>
       <pubDate>Wed, 24 Jan 2024 01:06:00 +0000</pubDate>
@@ -4513,7 +4512,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les contes et légendes au Québec&amp;nbsp;: une invitation au fantastique</title>
+      <title>Les contes et légendes au Québec - une invitation au fantastique</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/805105/rattrapage-jeudi-21-decembre-2023</link>
       <guid isPermaLink="false">ohdio-805105</guid>
       <pubDate>Fri, 22 Dec 2023 01:06:00 +0000</pubDate>
@@ -4603,7 +4602,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>L’intelligence artificielle : de la machine de Turing à ChatGPT</title>
+      <title>L’intelligence artificielle - de la machine de Turing à ChatGPT</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/805044/rattrapage-mercredi-6-decembre-2023</link>
       <guid isPermaLink="false">ohdio-805044</guid>
       <pubDate>Thu, 07 Dec 2023 01:06:00 +0000</pubDate>
@@ -4633,7 +4632,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les studios Cinecittà&amp;nbsp;: grandeur et décadence du cinéma italien</title>
+      <title>Les studios Cinecittà - grandeur et décadence du cinéma italien</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/805028/rattrapage-vendredi-1-decembre-2023</link>
       <guid isPermaLink="false">ohdio-805028</guid>
       <pubDate>Sat, 02 Dec 2023 01:06:00 +0000</pubDate>
@@ -4713,7 +4712,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le Village gai de Montréal : du Faubourg à m’lasse au drapeau arc-en-ciel</title>
+      <title>Le Village gai de Montréal - du Faubourg à m’lasse au drapeau arc-en-ciel</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/805148/rattrapage-mardi-21-novembre-2023</link>
       <guid isPermaLink="false">ohdio-805148</guid>
       <pubDate>Wed, 22 Nov 2023 01:06:00 +0000</pubDate>
@@ -4743,7 +4742,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les Opérations Dignité : la résistance à la destruction de villages en région</title>
+      <title>Les Opérations Dignité - la résistance à la destruction de villages en région</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/805055/rattrapage-jeudi-16-novembre-2023</link>
       <guid isPermaLink="false">ohdio-805055</guid>
       <pubDate>Fri, 17 Nov 2023 01:06:00 +0000</pubDate>
@@ -4763,7 +4762,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Robert Cliche : avocat, juge, politicien et humaniste</title>
+      <title>Robert Cliche - avocat, juge, politicien et humaniste</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/805171/rattrapage-lundi-13-novembre-2023</link>
       <guid isPermaLink="false">ohdio-805171</guid>
       <pubDate>Tue, 14 Nov 2023 01:06:00 +0000</pubDate>
@@ -5073,7 +5072,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Vache, poule, cheval&amp;nbsp;: le patrimoine animalier du Québec</title>
+      <title>Vache, poule, cheval - le patrimoine animalier du Québec</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/805058/rattrapage-mercredi-27-septembre-2023</link>
       <guid isPermaLink="false">ohdio-805058</guid>
       <pubDate>Thu, 28 Sep 2023 00:06:00 +0000</pubDate>
@@ -5183,7 +5182,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>L’immigration chilienne au Canada : fuir la dictature de Pinochet</title>
+      <title>L’immigration chilienne au Canada - fuir la dictature de Pinochet</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/805017/rattrapage-lundi-11-septembre-2023</link>
       <guid isPermaLink="false">ohdio-805017</guid>
       <pubDate>Tue, 12 Sep 2023 00:06:00 +0000</pubDate>
@@ -5193,7 +5192,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le condo&amp;nbsp;: du logement modeste au luxe accessible</title>
+      <title>Le condo - du logement modeste au luxe accessible</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/805075/rattrapage-vendredi-8-septembre-2023</link>
       <guid isPermaLink="false">ohdio-805075</guid>
       <pubDate>Sat, 09 Sep 2023 00:06:00 +0000</pubDate>
@@ -5213,7 +5212,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>L’homosexualité en politique : du secret à la sortie du placard</title>
+      <title>L’homosexualité en politique - du secret à la sortie du placard</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/805176/rattrapage-mardi-5-septembre-2023</link>
       <guid isPermaLink="false">ohdio-805176</guid>
       <pubDate>Wed, 06 Sep 2023 00:06:00 +0000</pubDate>
@@ -5233,7 +5232,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les jouets sexuels&amp;nbsp;: du cornet en papyrus de Cléopâtre aux vibrateurs électriques</title>
+      <title>Les jouets sexuels - du cornet en papyrus de Cléopâtre aux vibrateurs électriques</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/805037/rattrapage-vendredi-1-septembre-2023</link>
       <guid isPermaLink="false">ohdio-805037</guid>
       <pubDate>Sat, 02 Sep 2023 00:06:00 +0000</pubDate>
@@ -5263,7 +5262,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Pierre Le Moyne d’Iberville&amp;nbsp;: corsaire, flibustier et conquérant des mers</title>
+      <title>Pierre Le Moyne d’Iberville - corsaire, flibustier et conquérant des mers</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/805015/rattrapage-lundi-28-aout-2023</link>
       <guid isPermaLink="false">ohdio-805015</guid>
       <pubDate>Tue, 29 Aug 2023 00:06:00 +0000</pubDate>
@@ -5313,7 +5312,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les gâteaux Vachon&amp;nbsp;: 100&amp;nbsp;ans de petites douceurs</title>
+      <title>Les gâteaux Vachon - 100&amp;nbsp;ans de petites douceurs</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/703196/rattrapage-mercredi-14-juin-2023</link>
       <guid isPermaLink="false">ohdio-703196</guid>
       <pubDate>Thu, 15 Jun 2023 00:06:00 +0000</pubDate>
@@ -5353,7 +5352,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les Juifs séfarades&amp;nbsp;: de l’Afrique du Nord au Québec</title>
+      <title>Les Juifs séfarades - de l’Afrique du Nord au Québec</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/703202/rattrapage-mardi-6-juin-2023</link>
       <guid isPermaLink="false">ohdio-703202</guid>
       <pubDate>Wed, 07 Jun 2023 00:06:00 +0000</pubDate>
@@ -5383,7 +5382,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>L’Union européenne&amp;nbsp;: du marché commun à l’Europe des 27</title>
+      <title>L’Union européenne - du marché commun à l’Europe des 27</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/703206/rattrapage-mercredi-31-mai-2023</link>
       <guid isPermaLink="false">ohdio-703206</guid>
       <pubDate>Thu, 01 Jun 2023 00:06:00 +0000</pubDate>
@@ -5443,7 +5442,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les patriotes en exil&amp;nbsp;: de la prison du Pied-du-Courant à l’Australie</title>
+      <title>Les patriotes en exil - de la prison du Pied-du-Courant à l’Australie</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/703224/rattrapage-lundi-22-mai-2023</link>
       <guid isPermaLink="false">ohdio-703224</guid>
       <pubDate>Tue, 23 May 2023 00:06:00 +0000</pubDate>
@@ -5483,7 +5482,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La violence conjugale&amp;nbsp;: l’histoire d’une lutte sans fin</title>
+      <title>La violence conjugale - l’histoire d’une lutte sans fin</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/703213/rattrapage-mardi-9-mai-2023</link>
       <guid isPermaLink="false">ohdio-703213</guid>
       <pubDate>Wed, 10 May 2023 00:06:00 +0000</pubDate>
@@ -5523,7 +5522,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La Place des Arts de Montréal&amp;nbsp;: 60&amp;nbsp;ans de présence culturelle</title>
+      <title>La Place des Arts de Montréal - 60&amp;nbsp;ans de présence culturelle</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/703217/rattrapage-mercredi-3-mai-2023</link>
       <guid isPermaLink="false">ohdio-703217</guid>
       <pubDate>Thu, 04 May 2023 00:06:00 +0000</pubDate>
@@ -5593,7 +5592,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le Stade olympique de Montréal : de sa construction au gouffre financier</title>
+      <title>Le Stade olympique de Montréal - de sa construction au gouffre financier</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/703189/rattrapage-lundi-24-avril-2023</link>
       <guid isPermaLink="false">ohdio-703189</guid>
       <pubDate>Tue, 25 Apr 2023 00:06:00 +0000</pubDate>
@@ -5783,7 +5782,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Robin des bois&amp;nbsp;: entre vérité et légende</title>
+      <title>Robin des bois - entre vérité et légende</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/696047/rattrapage-du-vendredi-24-mars-2023</link>
       <guid isPermaLink="false">ohdio-696047</guid>
       <pubDate>Sat, 25 Mar 2023 00:06:00 +0000</pubDate>
@@ -5793,7 +5792,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La fessée&amp;nbsp;: hier éducative, aujourd&#x27;hui interdite</title>
+      <title>La fessée - hier éducative, aujourd&#x27;hui interdite</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/695998/rattrapage-du-jeudi-23-mars-2023</link>
       <guid isPermaLink="false">ohdio-695998</guid>
       <pubDate>Fri, 24 Mar 2023 00:06:00 +0000</pubDate>
@@ -5823,7 +5822,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les dictionnaires québécois&amp;nbsp;: des ouvrages de référence distincts</title>
+      <title>Les dictionnaires québécois - des ouvrages de référence distincts</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/694736/rattrapage-du-lundi-20-mars-2023</link>
       <guid isPermaLink="false">ohdio-694736</guid>
       <pubDate>Tue, 21 Mar 2023 00:06:00 +0000</pubDate>
@@ -5963,7 +5962,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le travail des enfants au Canada&amp;nbsp;: de la ferme familiale à l’ère industrielle</title>
+      <title>Le travail des enfants au Canada - de la ferme familiale à l’ère industrielle</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/690054/rattrapage-du-mardi-28-fevrier-2023</link>
       <guid isPermaLink="false">ohdio-690054</guid>
       <pubDate>Wed, 01 Mar 2023 01:06:00 +0000</pubDate>
@@ -6023,7 +6022,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le hockey féminin au Canada&amp;nbsp;: une histoire en dents de scie</title>
+      <title>Le hockey féminin au Canada - une histoire en dents de scie</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/686598/rattrapage-du-jeudi-16-fevrier-2023</link>
       <guid isPermaLink="false">ohdio-686598</guid>
       <pubDate>Fri, 17 Feb 2023 01:06:00 +0000</pubDate>
@@ -6043,7 +6042,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Quand le sang coulait à flots&amp;nbsp;: de la saignée aux transfusions sanguines</title>
+      <title>Quand le sang coulait à flots - de la saignée aux transfusions sanguines</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/686566/rattrapage-du-lundi-13-fevrier-2023</link>
       <guid isPermaLink="false">ohdio-686566</guid>
       <pubDate>Tue, 14 Feb 2023 01:06:00 +0000</pubDate>
@@ -6153,7 +6152,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Caribou, bagosse et p’tit blanc&amp;nbsp;: l’alcool maison et sa consommation</title>
+      <title>Caribou, bagosse et p’tit blanc - l’alcool maison et sa consommation</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/682098/rattrapage-du-jeudi-26-janvier-2023</link>
       <guid isPermaLink="false">ohdio-682098</guid>
       <pubDate>Fri, 27 Jan 2023 01:06:00 +0000</pubDate>
@@ -6183,7 +6182,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les villes de compagnie&amp;nbsp;: de Shawinigan à Arvida en passant par Noranda</title>
+      <title>Les villes de compagnie - de Shawinigan à Arvida en passant par Noranda</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/681867/rattrapage-du-lundi-23-janvier-2023</link>
       <guid isPermaLink="false">ohdio-681867</guid>
       <pubDate>Tue, 24 Jan 2023 01:06:00 +0000</pubDate>
@@ -6203,7 +6202,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Marcel Duchamp&amp;nbsp;: figure phare du mouvement dada et inspirateur du pop art</title>
+      <title>Marcel Duchamp - figure phare du mouvement dada et inspirateur du pop art</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/680409/rattrapage-du-jeudi-19-janvier-2023</link>
       <guid isPermaLink="false">ohdio-680409</guid>
       <pubDate>Fri, 20 Jan 2023 01:06:00 +0000</pubDate>
@@ -6223,7 +6222,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La guerre civile américaine, 2e&amp;nbsp;partie&amp;nbsp;: le premier conflit armé moderne</title>
+      <title>La guerre civile américaine, 2e&amp;nbsp;partie - le premier conflit armé moderne</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/680397/rattrapage-du-mardi-17-janvier-2023</link>
       <guid isPermaLink="false">ohdio-680397</guid>
       <pubDate>Wed, 18 Jan 2023 01:06:00 +0000</pubDate>
@@ -6233,7 +6232,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La guerre civile américaine, 1re&amp;nbsp;partie&amp;nbsp;: la sécession des États du Sud</title>
+      <title>La guerre civile américaine, 1re&amp;nbsp;partie - la sécession des États du Sud</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/680394/rattrapage-du-lundi-16-janvier-2023</link>
       <guid isPermaLink="false">ohdio-680394</guid>
       <pubDate>Tue, 17 Jan 2023 01:06:00 +0000</pubDate>
@@ -6243,7 +6242,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les albums pour enfants Martine&amp;nbsp;: un personnage réconfortant</title>
+      <title>Les albums pour enfants Martine - un personnage réconfortant</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/676742/rattrapage-du-vendredi-13-janvier-2023</link>
       <guid isPermaLink="false">ohdio-676742</guid>
       <pubDate>Sat, 14 Jan 2023 01:06:00 +0000</pubDate>
@@ -6293,7 +6292,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les films des Contes pour tous&amp;nbsp;: un succès ici et dans le monde entier</title>
+      <title>Les films des Contes pour tous - un succès ici et dans le monde entier</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/675025/rattrapage-du-vendredi-16-decembre-2022</link>
       <guid isPermaLink="false">ohdio-675025</guid>
       <pubDate>Sat, 17 Dec 2022 01:06:00 +0000</pubDate>
@@ -6303,7 +6302,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les orgues Casavant&amp;nbsp;: de Saint-Hyacinthe au monde entier</title>
+      <title>Les orgues Casavant - de Saint-Hyacinthe au monde entier</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/674792/rattrapage-du-jeudi-15-decembre-2022</link>
       <guid isPermaLink="false">ohdio-674792</guid>
       <pubDate>Fri, 16 Dec 2022 01:06:00 +0000</pubDate>
@@ -6373,7 +6372,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La vie dans les phares&amp;nbsp;: un témoignage important du passé maritime canadien</title>
+      <title>La vie dans les phares - un témoignage important du passé maritime canadien</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/672176/rattrapage-du-lundi-5-decembre-2022</link>
       <guid isPermaLink="false">ohdio-672176</guid>
       <pubDate>Tue, 06 Dec 2022 01:06:00 +0000</pubDate>
@@ -6383,7 +6382,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Dr. Martens&amp;nbsp;: l&#x27;origine des populaires chaussures et leur influence sur la mode</title>
+      <title>Dr. Martens - l&#x27;origine des populaires chaussures et leur influence sur la mode</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/670671/rattrapage-du-vendredi-2-decembre-2022</link>
       <guid isPermaLink="false">ohdio-670671</guid>
       <pubDate>Sat, 03 Dec 2022 01:06:00 +0000</pubDate>
@@ -6403,7 +6402,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les 40&amp;nbsp;ans de&amp;nbsp;Thriller&amp;nbsp;de Michael Jackson&amp;nbsp;: la genèse d’un succès monstre</title>
+      <title>Les 40&amp;nbsp;ans de&amp;nbsp;Thriller&amp;nbsp;de Michael Jackson - la genèse d’un succès monstre</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/670652/rattrapage-du-mercredi-30-novembre-2022</link>
       <guid isPermaLink="false">ohdio-670652</guid>
       <pubDate>Thu, 01 Dec 2022 01:06:00 +0000</pubDate>
@@ -6503,7 +6502,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Disraeli&amp;nbsp;: le portrait photographique d’un Québec rural à la recherche d’identité</title>
+      <title>Disraeli - le portrait photographique d’un Québec rural à la recherche d’identité</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/667554/rattrapage-du-mardi-15-novembre-2022</link>
       <guid isPermaLink="false">ohdio-667554</guid>
       <pubDate>Wed, 16 Nov 2022 01:06:00 +0000</pubDate>
@@ -6583,7 +6582,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les conventions de Genève&amp;nbsp;: limiter les conséquences des conflits armés</title>
+      <title>Les conventions de Genève - limiter les conséquences des conflits armés</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/665222/rattrapage-du-mercredi-2-novembre-2022</link>
       <guid isPermaLink="false">ohdio-665222</guid>
       <pubDate>Thu, 03 Nov 2022 00:06:00 +0000</pubDate>
@@ -6603,7 +6602,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le Brésil des années de plomb&amp;nbsp;: 20&amp;nbsp;ans de dictature militaire</title>
+      <title>Le Brésil des années de plomb - 20&amp;nbsp;ans de dictature militaire</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/665039/rattrapage-du-lundi-31-octobre-2022</link>
       <guid isPermaLink="false">ohdio-665039</guid>
       <pubDate>Tue, 01 Nov 2022 00:06:00 +0000</pubDate>
@@ -6673,7 +6672,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les Cercles de Fermières&amp;nbsp;: plus d’un siècle consacré à la socialisation des femmes</title>
+      <title>Les Cercles de Fermières - plus d’un siècle consacré à la socialisation des femmes</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/662197/rattrapage-du-mercredi-19-octobre-2022</link>
       <guid isPermaLink="false">ohdio-662197</guid>
       <pubDate>Thu, 20 Oct 2022 00:06:00 +0000</pubDate>
@@ -6713,7 +6712,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>L’abbé Proulx et sa caméra&amp;nbsp;: la promotion du Québec sur pellicule</title>
+      <title>L’abbé Proulx et sa caméra - la promotion du Québec sur pellicule</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/659312/rattrapage-du-jeudi-13-octobre-2022</link>
       <guid isPermaLink="false">ohdio-659312</guid>
       <pubDate>Fri, 14 Oct 2022 00:06:00 +0000</pubDate>
@@ -6743,7 +6742,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La commission Pépin-Robarts&amp;nbsp;: tenter de résoudre l’équation de l’unité canadienne</title>
+      <title>La commission Pépin-Robarts - tenter de résoudre l’équation de l’unité canadienne</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/660038/rattrapage-du-lundi-10-octobre-2022</link>
       <guid isPermaLink="false">ohdio-660038</guid>
       <pubDate>Tue, 11 Oct 2022 00:06:00 +0000</pubDate>
@@ -6803,7 +6802,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Muhammad Ali contre George Foreman en 1974&amp;nbsp;: le combat de boxe du siècle</title>
+      <title>Muhammad Ali contre George Foreman en 1974 - le combat de boxe du siècle</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/657171/rattrapage-du-jeudi-29-septembre-2022</link>
       <guid isPermaLink="false">ohdio-657171</guid>
       <pubDate>Fri, 30 Sep 2022 00:06:00 +0000</pubDate>
@@ -6873,7 +6872,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La querelle du joual&amp;nbsp;: deux conceptions de l’identité québécoise</title>
+      <title>La querelle du joual - deux conceptions de l’identité québécoise</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/654705/rattrapage-du-lundi-19-septembre-2022</link>
       <guid isPermaLink="false">ohdio-654705</guid>
       <pubDate>Tue, 20 Sep 2022 00:06:00 +0000</pubDate>
@@ -6923,7 +6922,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les castrats&amp;nbsp;: l’engouement populaire pour les voix des anges</title>
+      <title>Les castrats - l’engouement populaire pour les voix des anges</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/653773/rattrapage-du-lundi-12-septembre-2022</link>
       <guid isPermaLink="false">ohdio-653773</guid>
       <pubDate>Tue, 13 Sep 2022 00:06:00 +0000</pubDate>
@@ -6943,7 +6942,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La construction des tours jumelles&amp;nbsp;: le World Trade Center avant le 11&amp;nbsp;Septembre</title>
+      <title>La construction des tours jumelles - le World Trade Center avant le 11&amp;nbsp;Septembre</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/651941/rattrapage-du-jeudi-8-septembre-2022</link>
       <guid isPermaLink="false">ohdio-651941</guid>
       <pubDate>Fri, 09 Sep 2022 00:06:00 +0000</pubDate>
@@ -6953,7 +6952,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les origines de la mafia de Montréal&amp;nbsp;: des Calabrais aux Siciliens</title>
+      <title>Les origines de la mafia de Montréal - des Calabrais aux Siciliens</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/651940/rattrapage-du-mercredi-7-septembre-2022</link>
       <guid isPermaLink="false">ohdio-651940</guid>
       <pubDate>Thu, 08 Sep 2022 00:06:00 +0000</pubDate>
@@ -6993,7 +6992,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le Studio 54&amp;nbsp;: sexe, drogue et culture disco</title>
+      <title>Le Studio 54 - sexe, drogue et culture disco</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/633309/rattrapage-du-mercredi-15-juin-2022</link>
       <guid isPermaLink="false">ohdio-633309</guid>
       <pubDate>Thu, 16 Jun 2022 00:06:00 +0000</pubDate>
@@ -7153,7 +7152,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le Programme énergétique national&amp;nbsp;: la colère des Albertains contre le gouvernement Trudeau</title>
+      <title>Le Programme énergétique national - la colère des Albertains contre le gouvernement Trudeau</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/627240/rattrapage-du-lundi-16-mai-2022</link>
       <guid isPermaLink="false">ohdio-627240</guid>
       <pubDate>Tue, 17 May 2022 00:06:00 +0000</pubDate>
@@ -7243,7 +7242,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le new wave&amp;nbsp;: des origines post-punk à la culture MTV</title>
+      <title>Le new wave - des origines post-punk à la culture MTV</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/622676/rattrapage-du-jeudi-28-avril-2022</link>
       <guid isPermaLink="false">ohdio-622676</guid>
       <pubDate>Fri, 29 Apr 2022 00:06:00 +0000</pubDate>
@@ -7273,7 +7272,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La haute couture française&amp;nbsp;: des grandes maisons à l’industrie du luxe</title>
+      <title>La haute couture française - des grandes maisons à l’industrie du luxe</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/621018/rattrapage-du-jeudi-21-avril-2022</link>
       <guid isPermaLink="false">ohdio-621018</guid>
       <pubDate>Fri, 22 Apr 2022 00:06:00 +0000</pubDate>
@@ -7293,7 +7292,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le Front commun de 1972&amp;nbsp;: les espoirs et les déceptions du monde syndical</title>
+      <title>Le Front commun de 1972 - les espoirs et les déceptions du monde syndical</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/621008/rattrapage-du-mardi-19-avril-2022</link>
       <guid isPermaLink="false">ohdio-621008</guid>
       <pubDate>Wed, 20 Apr 2022 00:06:00 +0000</pubDate>
@@ -7353,7 +7352,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les origines du hip-hop québécois : du disco au breakdance</title>
+      <title>Les origines du hip-hop québécois - du disco au breakdance</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/618886/rattrapage-du-jeudi-7-avril-2022</link>
       <guid isPermaLink="false">ohdio-618886</guid>
       <pubDate>Fri, 08 Apr 2022 00:06:00 +0000</pubDate>
@@ -7393,7 +7392,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Fifi Brindacier&amp;nbsp;: le «&amp;nbsp;Peter Pan féminin&amp;nbsp;», selon Marie-Christine Blais</title>
+      <title>Fifi Brindacier - le «&amp;nbsp;Peter Pan féminin&amp;nbsp;», selon Marie-Christine Blais</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/616276/rattrapage-du-jeudi-31-mars-2022</link>
       <guid isPermaLink="false">ohdio-616276</guid>
       <pubDate>Fri, 01 Apr 2022 00:06:00 +0000</pubDate>
@@ -7533,7 +7532,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>L’érable et le temps des sucres&amp;nbsp;: toute une tradition!</title>
+      <title>L’érable et le temps des sucres - toute une tradition!</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/608530/rattrapage-du-mardi-1-mars-2022</link>
       <guid isPermaLink="false">ohdio-608530</guid>
       <pubDate>Wed, 02 Mar 2022 01:06:00 +0000</pubDate>
@@ -7633,7 +7632,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Inflation et chômage records&amp;nbsp;: la grande récession des années 1980</title>
+      <title>Inflation et chômage records - la grande récession des années 1980</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/603946/rattrapage-du-mercredi-9-fevrier-2022</link>
       <guid isPermaLink="false">ohdio-603946</guid>
       <pubDate>Thu, 10 Feb 2022 01:06:00 +0000</pubDate>
@@ -7713,7 +7712,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le choc pétrolier de 1973&amp;nbsp;: la fin d’une époque</title>
+      <title>Le choc pétrolier de 1973 - la fin d’une époque</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/596550/rattrapage-du-mercredi-26-janvier-2022</link>
       <guid isPermaLink="false">ohdio-596550</guid>
       <pubDate>Thu, 27 Jan 2022 01:06:00 +0000</pubDate>
@@ -7733,7 +7732,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le quartier chinois de Vancouver&amp;nbsp;: l’immigration asiatique au fil du temps</title>
+      <title>Le quartier chinois de Vancouver - l’immigration asiatique au fil du temps</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/596548/rattrapage-du-lundi-24-janvier-2022</link>
       <guid isPermaLink="false">ohdio-596548</guid>
       <pubDate>Tue, 25 Jan 2022 01:06:00 +0000</pubDate>
@@ -7783,7 +7782,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le disque compact&amp;nbsp;: de la révolution laser à la musique en ligne</title>
+      <title>Le disque compact - de la révolution laser à la musique en ligne</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/591566/rattrapage-du-jeudi-13-janvier-2022</link>
       <guid isPermaLink="false">ohdio-591566</guid>
       <pubDate>Fri, 14 Jan 2022 01:06:00 +0000</pubDate>
@@ -7823,7 +7822,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le bogue de l’an 2000&amp;nbsp;: chronique d’une débâcle annoncée</title>
+      <title>Le bogue de l’an 2000 - chronique d’une débâcle annoncée</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/590759/rattrapage-du-jeudi-16-decembre-2021</link>
       <guid isPermaLink="false">ohdio-590759</guid>
       <pubDate>Fri, 17 Dec 2021 01:06:00 +0000</pubDate>
@@ -7943,7 +7942,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La planche à roulettes&amp;nbsp;: de la culture rebelle californienne aux Jeux olympiques</title>
+      <title>La planche à roulettes - de la culture rebelle californienne aux Jeux olympiques</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/585284/rattrapage-du-jeudi-25-novembre-2021</link>
       <guid isPermaLink="false">ohdio-585284</guid>
       <pubDate>Fri, 26 Nov 2021 01:06:00 +0000</pubDate>
@@ -7973,7 +7972,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les quatre mousquetaires du Québec&amp;nbsp;: René Chaloult, Oscar Drouin, Ernest Grégoire et Philippe Hamel</title>
+      <title>Les quatre mousquetaires du Québec - René Chaloult, Oscar Drouin, Ernest Grégoire et Philippe Hamel</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/585273/rattrapage-du-lundi-22-novembre-2021</link>
       <guid isPermaLink="false">ohdio-585273</guid>
       <pubDate>Tue, 23 Nov 2021 01:06:00 +0000</pubDate>
@@ -8073,7 +8072,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>L’exode des pieds-noirs&amp;nbsp;: la grande déchirure des Français d’Algérie</title>
+      <title>L’exode des pieds-noirs - la grande déchirure des Français d’Algérie</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/580516/rattrapage-du-mercredi-3-novembre-2021</link>
       <guid isPermaLink="false">ohdio-580516</guid>
       <pubDate>Thu, 04 Nov 2021 00:06:00 +0000</pubDate>
@@ -8263,7 +8262,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La guerre d’Algérie&amp;nbsp;: des pleins pouvoirs du président de Gaulle à l’indépendance</title>
+      <title>La guerre d’Algérie - des pleins pouvoirs du président de Gaulle à l’indépendance</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/572401/rattrapage-du-mercredi-29-septembre-2021</link>
       <guid isPermaLink="false">ohdio-572401</guid>
       <pubDate>Thu, 30 Sep 2021 00:06:00 +0000</pubDate>
@@ -8273,7 +8272,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>La guerre d’Algérie&amp;nbsp;: de la colonisation à l&#x27;escalade</title>
+      <title>La guerre d’Algérie - de la colonisation à l&#x27;escalade</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/573261/rattrapage-du-mardi-28-septembre-2021</link>
       <guid isPermaLink="false">ohdio-573261</guid>
       <pubDate>Wed, 29 Sep 2021 00:06:00 +0000</pubDate>
@@ -8383,7 +8382,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Marchand, Pelletier et Trudeau : les trois colombes de la politique canadienne</title>
+      <title>Marchand, Pelletier et Trudeau - les trois colombes de la politique canadienne</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/568086/rattrapage-du-lundi-6-septembre-2021</link>
       <guid isPermaLink="false">ohdio-568086</guid>
       <pubDate>Tue, 07 Sep 2021 00:06:00 +0000</pubDate>
@@ -8393,7 +8392,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Les fromages du Québec&amp;nbsp;: du bon vieux cheddar au fromage fin</title>
+      <title>Les fromages du Québec - du bon vieux cheddar au fromage fin</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/561241/rattrapage-du-jeudi-2-septembre-2021</link>
       <guid isPermaLink="false">ohdio-561241</guid>
       <pubDate>Fri, 03 Sep 2021 00:06:00 +0000</pubDate>
@@ -8503,7 +8502,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Massacre de Kent State&amp;nbsp;: des jeunes tués au nom de la paix</title>
+      <title>Massacre de Kent State - des jeunes tués au nom de la paix</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/537566/rattrapage-du-lundi-7-juin-2021</link>
       <guid isPermaLink="false">ohdio-537566</guid>
       <pubDate>Tue, 08 Jun 2021 00:06:00 +0000</pubDate>
@@ -8643,7 +8642,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>L’homme d’un seul livre&amp;nbsp;: Choderlos de Laclos et ses Liaisons dangereuses</title>
+      <title>L’homme d’un seul livre - Choderlos de Laclos et ses Liaisons dangereuses</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/530735/rattrapage-du-mercredi-12-mai-2021</link>
       <guid isPermaLink="false">ohdio-530735</guid>
       <pubDate>Thu, 13 May 2021 00:06:00 +0000</pubDate>
@@ -8803,7 +8802,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Pierre Elliott Trudeau, 1968-1972&amp;nbsp;: un premier mandat annonciateur</title>
+      <title>Pierre Elliott Trudeau, 1968-1972 - un premier mandat annonciateur</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/524676/rattrapage-du-lundi-12-avril-2021</link>
       <guid isPermaLink="false">ohdio-524676</guid>
       <pubDate>Tue, 13 Apr 2021 00:06:00 +0000</pubDate>
@@ -8863,7 +8862,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Diego Maradona à Naples: chronique d’un coup de foudre</title>
+      <title>Diego Maradona à Naples - chronique d’un coup de foudre</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/520860/rattrapage-du-mercredi-31-mars-2021</link>
       <guid isPermaLink="false">ohdio-520860</guid>
       <pubDate>Thu, 01 Apr 2021 00:06:00 +0000</pubDate>
@@ -8983,7 +8982,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Léa Roback&amp;nbsp;: une vie au service de la justice sociale</title>
+      <title>Léa Roback - une vie au service de la justice sociale</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/517318/rattrapage-du-mardi-9-mars-2021</link>
       <guid isPermaLink="false">ohdio-517318</guid>
       <pubDate>Wed, 10 Mar 2021 01:06:00 +0000</pubDate>
@@ -9073,7 +9072,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Le conflit du Manoir Richelieu&amp;nbsp;: les souvenirs de Gérald Larose</title>
+      <title>Le conflit du Manoir Richelieu - les souvenirs de Gérald Larose</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/513010/rattrapage-du-lundi-22-fevrier-2021</link>
       <guid isPermaLink="false">ohdio-513010</guid>
       <pubDate>Tue, 23 Feb 2021 01:06:00 +0000</pubDate>
@@ -9163,7 +9162,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>André Mathieu&amp;nbsp;: la vie en decrescendo d’un romantique québécois</title>
+      <title>André Mathieu - la vie en decrescendo d’un romantique québécois</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/508629/rattrapage-du-jeudi-4-fevrier-2021</link>
       <guid isPermaLink="false">ohdio-508629</guid>
       <pubDate>Fri, 05 Feb 2021 01:06:00 +0000</pubDate>
@@ -9273,7 +9272,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Darwin et la théorie de l’évolution&amp;nbsp;: l’œuvre d’une vie</title>
+      <title>Darwin et la théorie de l’évolution - l’œuvre d’une vie</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/505910/rattrapage-du-lundi-18-janvier-2021</link>
       <guid isPermaLink="false">ohdio-505910</guid>
       <pubDate>Tue, 19 Jan 2021 01:06:00 +0000</pubDate>
@@ -9513,7 +9512,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Robert Gravel&amp;nbsp;: une vie à réinventer le théâtre en s’amusant</title>
+      <title>Robert Gravel - une vie à réinventer le théâtre en s’amusant</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/491401/rattrapage-du-jeudi-12-novembre-2020</link>
       <guid isPermaLink="false">ohdio-491401</guid>
       <pubDate>Fri, 13 Nov 2020 01:06:00 +0000</pubDate>
@@ -9543,7 +9542,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>11&amp;nbsp;novembre 2004&amp;nbsp;: dans le chaos, la mort de Yasser Arafat</title>
+      <title>11&amp;nbsp;novembre 2004 - dans le chaos, la mort de Yasser Arafat</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/491390/rattrapage-du-lundi-9-novembre-2020</link>
       <guid isPermaLink="false">ohdio-491390</guid>
       <pubDate>Tue, 10 Nov 2020 01:06:00 +0000</pubDate>
@@ -10233,7 +10232,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>The Wire&amp;nbsp;: plus qu’une série policière, un portrait de société</title>
+      <title>The Wire - plus qu’une série policière, un portrait de société</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/462376/rattrapage-du-mercredi-6-mai-2020</link>
       <guid isPermaLink="false">ohdio-462376</guid>
       <pubDate>Thu, 07 May 2020 00:06:00 +0000</pubDate>
@@ -10243,7 +10242,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Mars&amp;nbsp;2011&amp;nbsp;: circuler dans un Japon dévasté par une triple catastrophe</title>
+      <title>Mars&amp;nbsp;2011 - circuler dans un Japon dévasté par une triple catastrophe</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/462374/rattrapage-du-mardi-5-mai-2020</link>
       <guid isPermaLink="false">ohdio-462374</guid>
       <pubDate>Wed, 06 May 2020 00:06:00 +0000</pubDate>
@@ -10293,7 +10292,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Dopage&amp;nbsp;: la longue traque qui a mené aux aveux de Geneviève Jeanson</title>
+      <title>Dopage - la longue traque qui a mené aux aveux de Geneviève Jeanson</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/461785/rattrapage-du-lundi-27-avril-2020</link>
       <guid isPermaLink="false">ohdio-461785</guid>
       <pubDate>Tue, 28 Apr 2020 00:06:00 +0000</pubDate>
@@ -10983,7 +10982,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Hitler-Mussolini&amp;nbsp;: la relation complexe ayant mené au fatal pacte d’Acier</title>
+      <title>Hitler-Mussolini - la relation complexe ayant mené au fatal pacte d’Acier</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/447411/audio-fil-du-lundi-11-novembre-2019</link>
       <guid isPermaLink="false">ohdio-447411</guid>
       <pubDate>Tue, 12 Nov 2019 01:06:00 +0000</pubDate>
@@ -11123,7 +11122,7 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Adoré par Bourassa, honni par Landry&amp;nbsp;: le bunker, un bâtiment contesté</title>
+      <title>Adoré par Bourassa, honni par Landry - le bunker, un bâtiment contesté</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/445457/audio-fil-du-mardi-15-octobre-2019</link>
       <guid isPermaLink="false">ohdio-445457</guid>
       <pubDate>Wed, 16 Oct 2019 00:06:00 +0000</pubDate>

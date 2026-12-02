@@ -19,6 +19,8 @@ from html import escape
 from pathlib import Path
 from urllib.parse import urlsplit
 
+from titres import titre_episode, titres_a_corriger
+
 
 USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36")
@@ -189,7 +191,7 @@ def write_rss(slug, show, episodes):
     for ep in episodes:
         season = f"\n      <itunes:season>{ep['season']}</itunes:season>" if ep["season"] else ""
         items.append(f"""    <item>
-      <title>{escape(ep['title'])}</title>
+      <title>{escape(titre_episode(ep['title']))}</title>
       <link>{escape(ep['link'])}</link>
       <guid isPermaLink="false">qub-{escape(ep['guid'])}</guid>
       <pubDate>{format_datetime(ep['date'])}</pubDate>
@@ -290,7 +292,8 @@ def traiter(url):
         print("Aucun épisode trouvé")
         return
     # rien de neuf (épisodes 404 retirés compris) : on ne réécrit pas le flux
-    if {ep["guid"]: ep["length"] for ep in episodes} == {g: ep["length"] for g, ep in history.items()}:
+    if ({ep["guid"]: ep["length"] for ep in episodes} == {g: ep["length"] for g, ep in history.items()}
+            and not titres_a_corriger(feed)):
         print("Déjà à jour")
         return
     write_rss(slug, show, episodes)
