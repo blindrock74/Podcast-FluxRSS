@@ -108,26 +108,40 @@ def main():
   <div class="tri" role="group" aria-label="Trier les flux">
     Trier :
     <button type="button" data-tri="alpha" aria-pressed="true">A → Z</button>
-    <button type="button" data-tri="recent" aria-pressed="false">Plus récent</button>
+    <button type="button" data-tri="date" aria-pressed="false">Plus récent</button>
   </div>
 </header>
 <ul>
 {chr(10).join(cartes)}
 </ul>
 <script>
-// Tri des cartes : alphabétique ou dernier épisode le plus récent d'abord (choix retenu par le navigateur).
+// Tri des cartes : A → Z / Z → A, ou plus récent / plus ancien (dernier épisode).
+// Recliquer sur le bouton actif inverse l'ordre ; le choix est retenu par le navigateur.
 const liste = document.querySelector("ul");
-function trier(mode) {{
+const LIBELLES = {{ alpha: ["A → Z", "Z → A"], date: ["Plus récent", "Plus ancien"] }};
+let tri = {{ cle: "alpha", inverse: false }};
+function trier(cle, inverse) {{
+  const alpha = (a, b) => a.dataset.alpha.localeCompare(b.dataset.alpha);
   const cartes = [...liste.children];
-  cartes.sort(mode === "recent"
-    ? (a, b) => b.dataset.date.localeCompare(a.dataset.date) || a.dataset.alpha.localeCompare(b.dataset.alpha)
-    : (a, b) => a.dataset.alpha.localeCompare(b.dataset.alpha));
+  cartes.sort(cle === "date"
+    ? (a, b) => (inverse ? a.dataset.date.localeCompare(b.dataset.date)
+                         : b.dataset.date.localeCompare(a.dataset.date)) || alpha(a, b)
+    : (a, b) => inverse ? alpha(b, a) : alpha(a, b));
   liste.append(...cartes);
-  document.querySelectorAll("[data-tri]").forEach(b => b.setAttribute("aria-pressed", b.dataset.tri === mode));
-  try {{ localStorage.setItem("tri", mode); }} catch {{}}
+  document.querySelectorAll("[data-tri]").forEach(b => {{
+    const actif = b.dataset.tri === cle;
+    b.setAttribute("aria-pressed", actif);
+    b.textContent = LIBELLES[b.dataset.tri][actif && inverse ? 1 : 0];
+  }});
+  tri = {{ cle, inverse }};
+  try {{ localStorage.setItem("tri", JSON.stringify(tri)); }} catch {{}}
 }}
-document.querySelectorAll("[data-tri]").forEach(b => b.addEventListener("click", () => trier(b.dataset.tri)));
-try {{ if (localStorage.getItem("tri") === "recent") trier("recent"); }} catch {{}}
+document.querySelectorAll("[data-tri]").forEach(b => b.addEventListener("click", () =>
+  trier(b.dataset.tri, b.dataset.tri === tri.cle ? !tri.inverse : false)));
+try {{
+  const memo = JSON.parse(localStorage.getItem("tri"));
+  if (memo && LIBELLES[memo.cle]) trier(memo.cle, !!memo.inverse);
+}} catch {{}}
 
 document.addEventListener("click", async (e) => {{
   const b = e.target.closest("button[data-url]");
