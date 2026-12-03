@@ -6,7 +6,7 @@
     <description>&lt;p&gt;À moitié endormi, Olivier Niquet commente l&#x27;actualité un café à la main tous les matins de semaine. &lt;/p&gt;&lt;p&gt;Retrouvez les produits dérivés d&#x27;&lt;em&gt;Olivier Niquet 24/7 (en jaquette) &lt;/em&gt;&lt;a title=&quot;https://ifboutiqueweb.com/categorie-produit/olivier-niquet-24-7/&quot; href=&quot;https://ifboutiqueweb.com/categorie-produit/olivier-niquet-24-7/&quot;&gt;ici.&lt;/a&gt;&lt;em&gt;&lt;/em&gt;&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 12:13:30 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:00:31 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/olivier-niquet-247-en-jaquette-visuel-moteur.jpg</url>
       <title>Olivier Niquet 24/7 (en jaquette)</title>
@@ -21,6 +21,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Une fausse alerte à l’Université Concordia, et un couple distributeur de noix à la faune de Chicago</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/12095/olivier-niquet-24-7-en-jaquette/1293756/une-fausse-alerte-a-luniversite-concordia-et-un-couple-distributeur-de-noix-a-la-faune-de-chicago</link>
+      <guid isPermaLink="false">ohdio-1293756</guid>
+      <pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
+      <description></description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/a88619da-fa8f-40d4-ba4c-0305cd2f925b/2026-12-03_07_42_30_olivierniquet247enjaquetteohdio_0000_128.mp4" length="31779285" type="audio/mp4"/>
+      <itunes:duration>1481</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Le passé de rappeur de Lawrence David, et une blague sur le pénis du David de Michel-Ange</title>
       <link>https://ici.radio-canada.ca/ohdio/balados/12095/olivier-niquet-24-7-en-jaquette/1293342/le-passe-de-rappeur-de-lawrence-david-et-une-blague-sur-le-penis-du-david-de-michel-ange</link>
