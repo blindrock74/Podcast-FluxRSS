@@ -6,7 +6,7 @@
     <description>&lt;p&gt;&lt;em&gt;L’histoire (est encore jeune),&lt;/em&gt; des éphémérides sur l’acide! Jean-Philippe Wauthier insuffle l’énergie, l’esprit et le mordant de &lt;em&gt;La journée (est encore jeune) &lt;/em&gt;au récit historique. Entouré de complices et de spécialistes, il présente le passé avec un sens du rythme, une curiosité et un humour assumé : c’est de l’histoire autrement!&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 19:00:06 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 19:00:08 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg</url>
       <title>L’histoire (est encore jeune)</title>
@@ -21,6 +21,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>2 décembre 1805 : la bataille d’Austerlitz</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1292847/2-decembre-1805-la-bataille-dausterlitz</link>
+      <guid isPermaLink="false">ohdio-1292847</guid>
+      <pubDate>Wed, 02 Dec 2026 23:30:00 +0000</pubDate>
+      <description>&lt;p&gt;Un an jour pour jour après avoir été couronné empereur, Napoléon signe l’un de ses plus grands succès militaires. Martin Laberge, professeur d&amp;#x27;histoire des relations internationales, explique comment la victoire des troupes françaises sur l’empire d’Autriche et l’empire russe lors de la bataille d’Austerlitz a amplifié le mythe napoléonien. Jean-Philippe s’intéresse à Maria Callas, l’une des plus grandes chanteuses d’opéra au monde, et Jean-Sébastien pallie le manque d’extraits grâce à son sublime jeu d’acteur.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/4a4815e4-f5a5-495b-8178-6d7c209010b6/2026-11-30_10_57_00_lhistoireestencorejeune_0000_128.mp4" length="39449353" type="audio/mp4"/>
+      <itunes:duration>1964</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>1er décembre 1955 : Rosa Parks refuse de céder sa place dans un autobus </title>
       <link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1292845/1er-decembre-1955-rosa-parks-refuse-de-ceder-sa-place-dans-un-autobus</link>
