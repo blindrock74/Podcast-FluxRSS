@@ -6,7 +6,7 @@
     <description>&lt;p&gt;À moitié endormi, Olivier Niquet commente l&#x27;actualité un café à la main tous les matins de semaine. &lt;/p&gt;&lt;p&gt;Retrouvez les produits dérivés d&#x27;&lt;em&gt;Olivier Niquet 24/7 (en jaquette) &lt;/em&gt;&lt;a title=&quot;https://ifboutiqueweb.com/categorie-produit/olivier-niquet-24-7/&quot; href=&quot;https://ifboutiqueweb.com/categorie-produit/olivier-niquet-24-7/&quot;&gt;ici.&lt;/a&gt;&lt;em&gt;&lt;/em&gt;&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 09:00:31 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:00:35 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/olivier-niquet-247-en-jaquette-visuel-moteur.jpg</url>
       <title>Olivier Niquet 24/7 (en jaquette)</title>
@@ -21,6 +21,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Du tartare à l’hôtel de ville, et une immatriculation pour cycliste</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/12095/olivier-niquet-24-7-en-jaquette/1294093/du-tartare-a-lhotel-de-ville-et-une-immatriculation-pour-cycliste</link>
+      <guid isPermaLink="false">ohdio-1294093</guid>
+      <pubDate>Fri, 04 Dec 2026 13:15:00 +0000</pubDate>
+      <description></description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/6ea82689-bf41-4941-9272-e6f0c1b403df/2026-12-04_07_57_05_olivierniquet247enjaquetteohdio_0000_128.mp4" length="33612385" type="audio/mp4"/>
+      <itunes:duration>1596</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Une fausse alerte à l’Université Concordia, et un couple distributeur de noix à la faune de Chicago</title>
       <link>https://ici.radio-canada.ca/ohdio/balados/12095/olivier-niquet-24-7-en-jaquette/1293756/une-fausse-alerte-a-luniversite-concordia-et-un-couple-distributeur-de-noix-a-la-faune-de-chicago</link>
