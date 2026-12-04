@@ -26,7 +26,7 @@ Mais quelqu’un qui la comprend, oui.
 Disponible en balado audio et en podcast vidéo, sur la chaîne Youtube de QUB ou en direct à la radio numérique et la chaîne télé au https://www.qub.ca/.  </description>
     <language>fr-ca</language>
     <copyright>QUB radio</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 17:00:23 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 18:00:26 -0500</lastBuildDate>
     <image>
       <url>https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/f987d04a-a0e8-4dc1-80df-b42101041165/image.jpg?t=1775231217&amp;size=Large</url>
       <title>iA-tu pensé?</title>
@@ -40,6 +40,18 @@ Disponible en balado audio et en podcast vidéo, sur la chaîne Youtube de QUB o
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>IA au Québec : faut-il freiner les centres de données?</title>
+      <link>https://www.qub.ca/balado/ia-tu-pense/ia-tu-pense-s2ep15-20261204-audio-1267992384</link>
+      <guid isPermaLink="false">qub-9dbb38a9-e9a9-4ed6-bb39-b515016c7192</guid>
+      <pubDate>Fri, 04 Dec 2026 22:32:47 +0000</pubDate>
+      <description>L’intelligence artificielle est-elle une occasion économique à saisir ou un risque environnemental à encadrer? Dans cet épisode, David Proulx reçoit Daniel Rotman, directeur général d’Équiterre, pour une discussion franche sur le moratoire demandé par l’organisme concernant les nouveaux centres de données au Québec.
+
+Au menu : consommation énergétique des centres de données, utilisation de l’eau, protection du territoire, rôle d’Hydro-Québec, souveraineté numérique et avenir de l’IA au Québec. Les deux invités confrontent leurs points de vue sur les géants technologiques, les modèles ouverts, les occasions économiques et les conditions nécessaires pour concilier innovation, environnement et intérêt collectif. Une conversation nuancée qui mise davantage sur le dialogue que sur la polarisation.</description>
+      <enclosure url="https://traffic.omny.fm/d/clips/bf51a523-1f9d-4e51-9cdf-a8d501394d60/f987d04a-a0e8-4dc1-80df-b42101041165/9dbb38a9-e9a9-4ed6-bb39-b515016c7192/audio.mp3" length="50742750" type="audio/mpeg"/>
+      <itunes:duration>3138</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>ChatGPT dans votre assiette : jusqu&#x27;où lui faire confiance?</title>
       <link>https://www.qub.ca/balado/ia-tu-pense/ia-tu-pense-s2ep14-20261127-audio-1206386083</link>
