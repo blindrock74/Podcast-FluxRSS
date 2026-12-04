@@ -22,7 +22,7 @@ Sceptique? Parfait. Croyant? Encore mieux. Une chose est sûre : après l’éco
 Troublant. Parce que certaines vérités ne veulent pas être trouvées.</description>
     <language>fr-ca</language>
     <copyright>QUB radio</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 12:00:26 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:00:28 -0500</lastBuildDate>
     <image>
       <url>https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/a563e634-c95e-45ed-b79a-aefb00da0cda/image.jpg?t=1792113168&amp;size=Large</url>
       <title>Troublant - Christian Page</title>
@@ -36,6 +36,23 @@ Troublant. Parce que certaines vérités ne veulent pas être trouvées.</descri
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Le tigre de Tasmanie pourrait-il renaître de ses cendres?</title>
+      <link>https://www.qub.ca/balado/troublant-christian-page/saison2/le-tigre-de-tasmanie-pourrait-il-renaitre-de-ses-cendres-1841571761</link>
+      <guid isPermaLink="false">qub-ffe9dac4-f461-49df-ac3f-b51601031ac5</guid>
+      <pubDate>Fri, 04 Dec 2026 15:44:40 +0000</pubDate>
+      <description>En 1936, le dernier thylacine ― appelé aussi «tigre de Tasmanie» ― est mort dans un jardin zoologique de Hobart en Tasmanie. L&#x27;espèce, maintenant disparue, est devenue une sorte de saint Graal. Contre toute attente, la tête empaillée d&#x27;un thylacine a fait son apparition dans une vente aux enchères en Angleterre. .
+
+Phénomènes de l’étrange avec Christian Page, spécialiste du paranormal.
+
+ 
+
+Regardez aussi cette discussion en vidéo via https://www.qub.ca/videos ou en vous abonnant à QUB télé : https://www.tvaplus.ca/qub ou sur la chaîne YouTube QUB https://www.youtube.com/@qub_radio</description>
+      <enclosure url="https://traffic.omny.fm/d/clips/bf51a523-1f9d-4e51-9cdf-a8d501394d60/a563e634-c95e-45ed-b79a-aefb00da0cda/ffe9dac4-f461-49df-ac3f-b51601031ac5/audio.mp3" length="12946123" type="audio/mpeg"/>
+      <itunes:duration>746</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Vers une organisation canadienne d&#x27;étude sur les OVNIS!</title>
       <link>https://www.qub.ca/balado/troublant-christian-page/saison2/vers-une-organisation-canadienne-d-etude-sur-les-ovnis-1814634423</link>
