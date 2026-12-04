@@ -16,7 +16,7 @@ Un balado mordant, punché et rafraîchissant… où l’immobilier prend enfin 
 Disponible en balado audio et en podcast vidéo, sur la chaîne Youtube de QUB ou en direct à la radio numérique et la chaîne télé au https://www.qub.ca/.  </description>
     <language>fr-ca</language>
     <copyright>QUB radio</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 17:00:26 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:00:29 -0500</lastBuildDate>
     <image>
       <url>https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/6fc5bdce-c599-4c28-bcb2-b35200f02f9e/image.jpg?t=1757342075&amp;size=Large</url>
       <title>Sans vice caché</title>
@@ -30,6 +30,16 @@ Disponible en balado audio et en podcast vidéo, sur la chaîne Youtube de QUB o
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>75% des Québécois n&#x27;ont aucune idée des règles de base entourant le courtage immobilier! </title>
+      <link>https://www.qub.ca/balado/sans-vice-cache/sans-vice-cache-edition-04-dec-guylene-lominy-20261204-audio-389366576</link>
+      <guid isPermaLink="false">qub-0f8d6644-b265-4836-9267-b514017c426e</guid>
+      <pubDate>Fri, 04 Dec 2026 21:00:00 +0000</pubDate>
+      <description>Un sondage récent révélait que le métier de courtier immobilier trône dans les derniers rangs au niveau confiance des Québécois. Pourquoi cet état de fait? Comment pourrais t&#x27;on améliorer cette perception négative? Cette semaine nous avons le plaisir de recevoir Guylène Lominy directrice de l&#x27;agence immobilière Proprio Direct et nous n&#x27;évitons aucun sujet avec elle. Usage des réseaux sociaux à outrance, sécurité des femmes courtiers immobilier, confiance du public; Guylène n&#x27;évite aucune question. Est ce que les courtiers immobiliers sont leur propre pire ennemi? </description>
+      <enclosure url="https://traffic.omny.fm/d/clips/bf51a523-1f9d-4e51-9cdf-a8d501394d60/6fc5bdce-c599-4c28-bcb2-b35200f02f9e/0f8d6644-b265-4836-9267-b514017c426e/audio.mp3" length="50096120" type="audio/mpeg"/>
+      <itunes:duration>3096</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>&quot;Le tourisme immobilier MACABRE est hyper populaire! Mon rêve était d&#x27;acheter un château hanté...&quot;</title>
       <link>https://www.qub.ca/balado/sans-vice-cache/sans-vice-cache-edition-27-nov-christian-page-20261127-audio-2113958401</link>
