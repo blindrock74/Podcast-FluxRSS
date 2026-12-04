@@ -6,7 +6,7 @@
     <description>&lt;p&gt;Les décrypteurs discutent de ce qui a retenu leur attention dans l’actualité de la semaine : des phénomènes web, des tendances virales, de l’intelligence artificielle, de la science et des technologies. Des discussions sans montage (ou presque), spontanées et très décontractées pour mieux comprendre le monde numérique et distinguer le vrai du faux. &lt;/p&gt;&lt;p&gt;&lt;a title=&quot;https://ici.tou.tv/decrypteurs&quot; href=&quot;https://ici.tou.tv/decrypteurs&quot;&gt;Aussi sur Tou.tv&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Prix Signal 2025&lt;/strong&gt;&amp;nbsp;&lt;strong&gt;: &lt;/strong&gt;bronze et prix du public dans la catégorie technologie&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 13:00:18 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:00:12 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/visuel-moteur-les-decrypteurs-balado-2026.jpg</url>
       <title>Décrypteurs : le balado</title>
@@ -21,6 +21,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Panique dans le monde de la cybersécurité</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/11099/decrypteurs/1294208/panique-dans-le-monde-de-la-cybersecurite</link>
+      <guid isPermaLink="false">ohdio-1294208</guid>
+      <pubDate>Fri, 04 Dec 2026 17:25:00 +0000</pubDate>
+      <description>&lt;p&gt;Une cyberattaque assistée par l’IA visant le Canada; la cryptographie prétendument menacée par l’IA; le témoignage de l’entrepreneur Jensen Huang au Congrès; la plateforme Steam inondée de jeux générés par l’IA; &lt;em&gt;Slopaganda, &lt;/em&gt;le mot de l’année du dictionnaire Oxford; et la menace que l’IA fait peser sur l’avenir des mathématiques.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/6d09e132-7437-4366-99fb-73b957a4a6cd/2026-12-04_11_21_35_decrypteurslebaladoohdio_0000_128.mp4" length="79147977" type="audio/mp4"/>
+      <itunes:duration>4467</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nvidia : « un gros scandale »</title>
       <link>https://ici.radio-canada.ca/ohdio/balados/11099/decrypteurs/1292397/nvidia-un-gros-scandale</link>
