@@ -6,7 +6,7 @@
     <description>&lt;p&gt;Un sujet, un invité et une quinzaine de minutes pour en jaser. Du mardi au jeudi et le samedi, c&#x27;est le rendez-vous matinal que propose Alexis De Lancer. Il va au-delà de la nouvelle pour mieux comprendre les grands enjeux d&#x27;actualité.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;New York Festivals Radio Awards (2024)&lt;/strong&gt;&amp;nbsp;&lt;strong&gt;:&lt;/strong&gt; finaliste dans la catégorie du meilleur balado d&#x27;information&lt;br/&gt;&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 05:00:57 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:01:17 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/ca-sexplique-balado-premiere.jpg</url>
       <title>Ça s&#x27;explique</title>
@@ -21,6 +21,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Violence faite aux femmes : d’hier à aujourd’hui, quel est le chemin parcouru?</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/6108/ca-sexplique-balado-info-alexis-de-lancer/1294320/violence-femmes-journee-nationale-conjugale-sexuelle-psychologique</link>
+      <guid isPermaLink="false">ohdio-1294320</guid>
+      <pubDate>Sat, 05 Dec 2026 11:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Les 12&amp;nbsp;jours d’action contre la violence faite aux femmes culmineront avec la Journée nationale de commémoration de la tuerie de Polytechnique, le 6&amp;nbsp;décembre. Si des progrès ont été faits au cours des dernières décennies dans le combat collectif contre la violence faite aux femmes, ces efforts sont loin d’être suffisants. Rachel Chagnon, doyenne de la Faculté de science politique et de droit de l&amp;#x27;Université du Québec à Montréal, explique comment ont évolué les lois visant à contrer les violences faites aux femmes.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/0cb2331c-c1d7-43eb-a3c5-cdeec1c5083c/2026-12-05_08_31_00_casexplique_0000_128.mp4" length="32850609" type="audio/mp4"/>
+      <itunes:duration>1549</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Montée de la droite&amp;nbsp;: vers où va l’Europe?</title>
       <link>https://ici.radio-canada.ca/ohdio/balados/6108/ca-sexplique-balado-info-alexis-de-lancer/1293689/montee-de-la-droite-vers-ou-va-leurope</link>
