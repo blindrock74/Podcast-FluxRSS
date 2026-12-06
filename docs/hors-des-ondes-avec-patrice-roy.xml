@@ -3,10 +3,10 @@
   <channel>
     <title>Hors des ondes avec Patrice Roy</title>
     <link>https://ici.radio-canada.ca/ohdio/balados/13843/hors-des-ondes-avec-patrice-roy</link>
-    <description>&lt;p&gt;Patrice Roy prend le temps de discuter avec des personnalités afin de mieux comprendre des enjeux de notre société.  Toutes les deux semaines, en dehors du rythme effréné de l’actualité, il nous convie à des conversations intimes qui donnent lieu à des échanges pertinents et parfois inédits, Patrice et les gens qu’il reçoit ayant l&#x27;occasion de dévoiler un peu plus le fond de leur pensée.&lt;/p&gt;</description>
+    <description>&lt;p&gt;Patrice Roy prend le temps de discuter avec des personnalités afin de mieux comprendre des enjeux de notre société.  Toutes les deux semaines, en dehors du rythme effréné de l’actualité, il nous convie à des conversations intimes qui donnent lieu à des échanges pertinents et parfois inédits, Patrice et les gens qu’il reçoit ayant l&#x27;occasion de dévoiler un peu plus le fond de leur pensée.&lt;/p&gt;&lt;p&gt;Également disponible sur &lt;a title=&quot;https://ici.tou.tv/hors-des-ondes-avec-patrice-roy&quot; href=&quot;https://ici.tou.tv/hors-des-ondes-avec-patrice-roy&quot;&gt;Tou.tv&lt;/a&gt;.&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Sun, 22 Nov 2026 11:00:17 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:00:13 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/hors-des-ondes-balado-visuel-moteur-ohdio.jpg</url>
       <title>Hors des ondes avec Patrice Roy</title>
@@ -20,6 +20,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Le dangereux pouvoir des géants de la tech, avec Giuliano da Empoli </title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/13843/hors-des-ondes-avec-patrice-roy/1294294/le-dangereux-pouvoir-des-geants-de-la-tech-avec-giuliano-da-empoli</link>
+      <guid isPermaLink="false">ohdio-1294294</guid>
+      <pubDate>Sun, 06 Dec 2026 16:00:00 +0000</pubDate>
+      <description>&lt;p&gt;La ligne est très mince entre la réalité et la fiction dans l&amp;#x27;œuvre de l&amp;#x27;auteur Giuliano da Empoli. Dans son plus récent roman, &lt;em&gt;Le fondateur&lt;/em&gt;, l&amp;#x27;ancien conseiller politique se penche sur &lt;q data-attributes=&quot;{&amp;quot;lang&amp;quot;:{&amp;quot;value&amp;quot;:&amp;quot;fr&amp;quot;,&amp;quot;label&amp;quot;:&amp;quot;Français&amp;quot;},&amp;quot;value&amp;quot;:{&amp;quot;html&amp;quot;:&amp;quot;le tournant militaire de la tech&amp;quot;,&amp;quot;text&amp;quot;:&amp;quot;le tournant militaire de la tech&amp;quot;}}&quot;&gt;&lt;span lang=&quot;fr&quot; title=&quot;Français&quot;&gt;le tournant militaire de la tech&lt;/span&gt;&lt;/q&gt; en s&amp;#x27;inspirant de Peter Thiel et de son entreprise Palantir, spécialisée dans le renseignement et l’analyse de données. Les géants de la tech tueront-ils la démocratie?&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/d10c4a3e-00de-4312-ac7e-8de2822ad80e/2026-12-04_15_10_00_horsdesondespatriceroyohdio_0000_128.mp4" length="66681630" type="audio/mp4"/>
+      <itunes:duration>3682</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>La biologiste Catherine Potvin dénonce le pouvoir du lobby du pétrole au Canada</title>
       <link>https://ici.radio-canada.ca/ohdio/balados/13843/hors-des-ondes-avec-patrice-roy/1290613/la-biologiste-catherine-potvin-denonce-le-pouvoir-du-lobby-du-petrole-au-canada</link>
