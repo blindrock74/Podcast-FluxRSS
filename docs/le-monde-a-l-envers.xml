@@ -22,7 +22,7 @@ Sceptique? Parfait. Croyant? Encore mieux. Une chose est sûre : après l’éco
 Troublant. Parce que certaines vérités ne veulent pas être trouvées.</description>
     <language>fr-ca</language>
     <copyright>QUB radio</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 11:00:28 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:00:24 -0500</lastBuildDate>
     <image>
       <url>https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/a563e634-c95e-45ed-b79a-aefb00da0cda/image.jpg?t=1792113168&amp;size=Large</url>
       <title>Troublant - Christian Page</title>
@@ -36,6 +36,23 @@ Troublant. Parce que certaines vérités ne veulent pas être trouvées.</descri
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Extraterrestres: 25 signaux «dignes d&#x27;intérêt» détectés dans les deux dernières années!</title>
+      <link>https://www.qub.ca/balado/troublant-christian-page/extraterrestres-25-signaux-dignes-d-interet-detectes-dans-les-deux-dernieres-a-669420837</link>
+      <guid isPermaLink="false">qub-8aaecf35-6940-4620-b758-b5190101d60f</guid>
+      <pubDate>Mon, 07 Dec 2026 15:40:18 +0000</pubDate>
+      <description>Les chercheurs du Projet SETI (Search for extraterrestrial Intelligence) et son projet soeur, Breakthrough listen, ont annoncé qu&#x27;ils avaient détecté ― lors d&#x27;une période d&#x27;écoute de 2024 à 2026 ― plus de 25 signaux qui pourraient être d&#x27;origine artificielle. Parmi les grandes quêtes de l&#x27;archéologie, la découverte des tombeaux d&#x27;Alexandre le Grand et de Cléopâtre occupent le haut de la liste. L&#x27;une d&#x27;elles est peut-être sur le point de prendre fin.
+
+Phénomènes de l’étrange avec Christian Page, spécialiste du paranormal.
+
+ 
+
+Regardez aussi cette discussion en vidéo via https://www.qub.ca/videos ou en vous abonnant à QUB télé : https://www.tvaplus.ca/qub ou sur la chaîne YouTube QUB https://www.youtube.com/@qub_radio </description>
+      <enclosure url="https://traffic.omny.fm/d/clips/bf51a523-1f9d-4e51-9cdf-a8d501394d60/a563e634-c95e-45ed-b79a-aefb00da0cda/8aaecf35-6940-4620-b758-b5190101d60f/audio.mp3" length="16276458" type="audio/mpeg"/>
+      <itunes:duration>924</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Le tigre de Tasmanie pourrait-il renaître de ses cendres?</title>
       <link>https://www.qub.ca/balado/troublant-christian-page/saison2/le-tigre-de-tasmanie-pourrait-il-renaitre-de-ses-cendres-1841571761</link>
