@@ -6,7 +6,7 @@
     <description>&lt;p&gt;Jean-Philippe Wauthier et ses complices, dont le bel Olivier Niquet, passent l&#x27;actualité dans le tordeur, avec l&#x27;esprit mordant et affûté qu&#x27;on leur connaît. Évidemment, Jean-Sébastien Girard y fait quelques saucettes. Les fans de l&#x27;émission culte &lt;em&gt;La soirée est (encore) jeune&lt;/em&gt; en retrouveront l&#x27;énergie, le plaisir et le côté juste assez piquant.&lt;/p&gt;&lt;p&gt;&lt;a title=&quot;https://ici.tou.tv/la-journee-est-encore-jeune&quot; href=&quot;https://ici.tou.tv/la-journee-est-encore-jeune&quot;&gt;Aussi sur Tou.tv&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Retrouvez les produits dérivés de&lt;em&gt; La journée (est encore jeune)&lt;/em&gt;&amp;nbsp;&lt;em&gt;&lt;/em&gt;&lt;a title=&quot;https://ifboutiqueweb.com/categorie-produit/la-journee-est-encore-jeune/&quot; href=&quot;https://ifboutiqueweb.com/categorie-produit/la-journee-est-encore-jeune/&quot;&gt;ici&lt;/a&gt;.&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 15:00:43 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:00:36 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/emission/1x1/la-journee-est-encore-jeune-visuel-moteur.jpg</url>
       <title>La journée (est encore jeune)</title>
@@ -21,6 +21,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Mardi 8 déc. 2026 : Magali Saint-Vincent, Marie-Ève Rocheleau et Marie-Pier Pagé</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1294926/mardi-8-dec-2026-magali-saint-vincent-marie-eve-rocheleau-et-marie-pier-page</link>
+      <guid isPermaLink="false">ohdio-1294926</guid>
+      <pubDate>Tue, 08 Dec 2026 19:30:00 +0000</pubDate>
+      <description>&lt;p&gt;Olivier nous fait écouter Mario Dumont, qui s’interroge sur le &lt;q data-attributes=&quot;{&amp;quot;lang&amp;quot;:{&amp;quot;value&amp;quot;:&amp;quot;fr&amp;quot;,&amp;quot;label&amp;quot;:&amp;quot;Français&amp;quot;},&amp;quot;value&amp;quot;:{&amp;quot;html&amp;quot;:&amp;quot;mystère Montréal &amp;quot;,&amp;quot;text&amp;quot;:&amp;quot;mystère Montréal &amp;quot;}}&quot;&gt;&lt;span lang=&quot;fr&quot; title=&quot;Français&quot;&gt;mystère Montréal&lt;/span&gt;&lt;/q&gt; au lendemain des élections partielles. Magali Saint-Vincent explique aux hommes le problème avec le Prometrium. Et l’infirmière Marie-Pier Pagé et Marie-Ève Rocheleau parlent de ce médicament hormonal qui suscite de l&amp;#x27;inquiétude.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/64744af3-4e83-434d-aa5d-82b6556d0614/2026-12-08_14_30_00_lajourneeestencorejeuneohdio_0000_128.mp4" length="43688730" type="audio/mp4"/>
+      <itunes:duration>2231</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Lundi 7 déc. 2026 : Yves Boisvert et Charles-Alexandre Théorêt</title>
       <link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1294657/lundi-7-dec-2026-yves-boisvert-et-charles-alexandre-theoret</link>
