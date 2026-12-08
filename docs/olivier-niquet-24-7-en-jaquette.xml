@@ -6,7 +6,7 @@
     <description>&lt;p&gt;À moitié endormi, Olivier Niquet commente l&#x27;actualité un café à la main tous les matins de semaine. &lt;/p&gt;&lt;p&gt;Retrouvez les produits dérivés d&#x27;&lt;em&gt;Olivier Niquet 24/7 (en jaquette) &lt;/em&gt;&lt;a title=&quot;https://ifboutiqueweb.com/categorie-produit/olivier-niquet-24-7/&quot; href=&quot;https://ifboutiqueweb.com/categorie-produit/olivier-niquet-24-7/&quot;&gt;ici.&lt;/a&gt;&lt;em&gt;&lt;/em&gt;&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 09:00:34 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:00:32 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/olivier-niquet-247-en-jaquette-visuel-moteur.jpg</url>
       <title>Olivier Niquet 24/7 (en jaquette)</title>
@@ -21,6 +21,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Un château de glace à Montréal, et GardaWorld, un prestataire pour l’ICE</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/12095/olivier-niquet-24-7-en-jaquette/1294748/un-chateau-de-glace-a-montreal-et-gardaworld-un-prestataire-pour-lice</link>
+      <guid isPermaLink="false">ohdio-1294748</guid>
+      <pubDate>Tue, 08 Dec 2026 13:00:00 +0000</pubDate>
+      <description></description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/737cc2c2-3338-42dd-b412-799f85c15a54/2026-12-08_07_50_29_olivierniquet247enjaquetteohdio_0000_128.mp4" length="31840750" type="audio/mp4"/>
+      <itunes:duration>1484</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Le contenu de pet sur Internet, et le retour des Expos</title>
       <link>https://ici.radio-canada.ca/ohdio/balados/12095/olivier-niquet-24-7-en-jaquette/1294505/le-contenu-de-pet-sur-internet-et-le-retour-des-expos</link>
