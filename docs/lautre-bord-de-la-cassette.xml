@@ -6,7 +6,7 @@
     <description>&lt;p&gt;Si les grands événements de l’Histoire nous sont familiers, les récits officiels occultent parfois des trajectoires insolites, des figures oubliées ou des détails insoupçonnés. Accompagnée d&#x27;historiens et d&#x27;historiennes, Myriam Wojcik éclaire les angles morts du passé à travers des récits authentiques, surprenants et captivants.&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 12:14:01 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:00:21 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lautre-bord-de-la-cassette-ohdio-visuel-moteur.jpg</url>
       <title>L’autre bord de la cassette</title>
@@ -21,6 +21,46 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Une chanson de trop</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1293938/une-chanson-de-trop</link>
+      <guid isPermaLink="false">ohdio-1293938</guid>
+      <pubDate>Mon, 07 Dec 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;En 1709, un apothicaire est agressé en pleine rue à Montréal. Accusé à tort, le peintre-chansonnier Jean Berger compose une chanson satirique dans laquelle il se moque notamment des représentants de la justice. Une initiative qui lui coûtera cher! Dans cette affaire judiciaire rocambolesque, on plonge dans les mœurs et les pratiques de la justice à l’époque de la Nouvelle-France.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/99043f4f-bab1-4c57-9df9-4b5a3d65a59e/2026-12-03_11_32_49_lautreborddelacassetteohdio_0000_128.mp4" length="13990987" type="audio/mp4"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>L’expédition sur le Nil</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1293935/lexpedition-sur-le-nil</link>
+      <guid isPermaLink="false">ohdio-1293935</guid>
+      <pubDate>Mon, 07 Dec 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;En 1884, l’armée britannique recrute 379 bateliers au Canada pour une périlleuse mission de sauvetage au Soudan. Parmi eux, Big John Canadian, un Mohawk reconnu pour ses exploits dans les rapides de Lachine. Des eaux du Saint-Laurent à celles du Nil, ces voyageurs vivront une aventure hors du commun qui marquera l’histoire militaire canadienne.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/2b625cd1-043a-452e-88b9-06dd7a235230/2026-12-03_11_32_48_lautreborddelacassetteohdio_0000_128.mp4" length="13990099" type="audio/mp4"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>L’année miracle d’Albert Einstein</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1293924/lannee-miracle-dalbert-einstein</link>
+      <guid isPermaLink="false">ohdio-1293924</guid>
+      <pubDate>Mon, 07 Dec 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;En 1905, alors qu’il travaille dans un bureau de brevets en Suisse, le jeune Albert Einstein publie quatre articles scientifiques qui vont révolutionner la physique moderne. En quelques mois seulement, il bouleverse notre compréhension de la lumière, du temps, de l’espace et de la matière. Ces découvertes exceptionnelles auront des conséquences insoupçonnées sur le cours de l’histoire.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/2fd8f38e-2ada-4581-93c5-8784ec85b783/2026-12-03_11_32_47_lautreborddelacassetteohdio_0000_128.mp4" length="13991136" type="audio/mp4"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Babe Ruth à Hull</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1293918/babe-ruth-a-hull</link>
+      <guid isPermaLink="false">ohdio-1293918</guid>
+      <pubDate>Mon, 07 Dec 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;En octobre 1928, au lendemain de la conquête de la Série mondiale par les Yankees de New York, les légendaires Babe Ruth et Lou Gehrig sont de passage à Hull pour un match de baseball hors concours. Leur visite provoque un véritable engouement dans la région. Pourtant, peu de gens ont finalement assisté au match. &lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/128c9e43-68b6-4373-951a-88a44451e764/2026-12-03_11_32_46_lautreborddelacassetteohdio_0000_128.mp4" length="13988546" type="audio/mp4"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>L’Opération Tocsin-B</title>
       <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1292157/loperation-tocsin-b</link>
