@@ -22,7 +22,7 @@ Sceptique? Parfait. Croyant? Encore mieux. Une chose est sûre : après l’éco
 Troublant. Parce que certaines vérités ne veulent pas être trouvées.</description>
     <language>fr-ca</language>
     <copyright>QUB radio</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 11:00:25 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:00:30 -0500</lastBuildDate>
     <image>
       <url>https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/a563e634-c95e-45ed-b79a-aefb00da0cda/image.jpg?t=1792113168&amp;size=Large</url>
       <title>Troublant - Christian Page</title>
@@ -36,6 +36,23 @@ Troublant. Parce que certaines vérités ne veulent pas être trouvées.</descri
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Les recherches pour retrouver le mystique vol MH370 ont recommencé !</title>
+      <link>https://www.qub.ca/balado/troublant-christian-page/saison2/les-recherches-pour-retrouver-le-mystique-vol-mh370-ont-recommence-439772590</link>
+      <guid isPermaLink="false">qub-9009041e-8cc7-43ee-bf98-b51b0104806f</guid>
+      <pubDate>Wed, 09 Dec 2026 15:49:11 +0000</pubDate>
+      <description>Ce dimanche, la compagnie Ocean Infinity a repris les recherches pour retrouver le vol MH370 de Malaysian Airlines. Un géologue de l&#x27;université de Bologne (Italie) a procédé à une nouvelle datation de la grande pyramide de Khéops (Égypte).
+
+Phénomènes de l’étrange avec Christian Page, spécialiste du paranormal.
+
+ 
+
+Regardez aussi cette discussion en vidéo via https://www.qub.ca/videos ou en vous abonnant à QUB télé : https://www.tvaplus.ca/qub ou sur la chaîne YouTube QUB https://www.youtube.com/@qub_radio </description>
+      <enclosure url="https://traffic.omny.fm/d/clips/bf51a523-1f9d-4e51-9cdf-a8d501394d60/a563e634-c95e-45ed-b79a-aefb00da0cda/9009041e-8cc7-43ee-bf98-b51b0104806f/audio.mp3" length="8381601" type="audio/mpeg"/>
+      <itunes:duration>476</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>«La CIA a menti!»: un nouveau rapport «explosif» sur le meurtre de JFK</title>
       <link>https://www.qub.ca/balado/troublant-christian-page/la-cia-a-menti-un-nouveau-rapport-explosif-sur-le-meurtre-de-jfk-1552850483</link>
