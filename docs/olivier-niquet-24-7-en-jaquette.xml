@@ -6,7 +6,7 @@
     <description>&lt;p&gt;À moitié endormi, Olivier Niquet commente l&#x27;actualité un café à la main tous les matins de semaine. &lt;/p&gt;&lt;p&gt;Retrouvez les produits dérivés d&#x27;&lt;em&gt;Olivier Niquet 24/7 (en jaquette) &lt;/em&gt;&lt;a title=&quot;https://ifboutiqueweb.com/categorie-produit/olivier-niquet-24-7/&quot; href=&quot;https://ifboutiqueweb.com/categorie-produit/olivier-niquet-24-7/&quot;&gt;ici.&lt;/a&gt;&lt;em&gt;&lt;/em&gt;&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Tue, 08 Dec 2026 09:00:32 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:00:36 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/olivier-niquet-247-en-jaquette-visuel-moteur.jpg</url>
       <title>Olivier Niquet 24/7 (en jaquette)</title>
@@ -21,6 +21,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Une perquisition chez Julien «&amp;nbsp;Medusa&amp;nbsp;» Duguay, et une évasion stupéfiante en Belgique</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/12095/olivier-niquet-24-7-en-jaquette/1295056/une-perquisition-chez-julien-medusa-duguay-et-une-evasion-stupefiante-en-belgique</link>
+      <guid isPermaLink="false">ohdio-1295056</guid>
+      <pubDate>Wed, 09 Dec 2026 13:00:00 +0000</pubDate>
+      <description></description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/1ad4f0be-a1ed-4ee0-91ac-c413e4adc4da/2026-12-09_07_45_24_olivierniquet247enjaquetteohdio_0000_128.mp4" length="28012191" type="audio/mp4"/>
+      <itunes:duration>1243</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Un château de glace à Montréal, et GardaWorld, un prestataire pour l’ICE</title>
       <link>https://ici.radio-canada.ca/ohdio/balados/12095/olivier-niquet-24-7-en-jaquette/1294748/un-chateau-de-glace-a-montreal-et-gardaworld-un-prestataire-pour-lice</link>
