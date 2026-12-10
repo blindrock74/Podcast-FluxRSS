@@ -6,7 +6,7 @@
     <description>Stéphan Bureau mène de longs entretiens avec des invités qui pensent, créent ou façonnent notre monde. Dans l’air du temps sans être dans l’actualité brûlante, Contact se veut une tribune plurielle pour sortir des sentiers battus du prêt-à-penser.</description>
     <language>fr-ca</language>
     <copyright>QUB radio</copyright>
-    <lastBuildDate>Thu, 26 Nov 2026 07:00:21 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:00:26 -0500</lastBuildDate>
     <image>
       <url>https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/5d2ac7a2-858e-4b84-9a7f-af96016df29f/image.jpg?t=1706562609&amp;size=Large</url>
       <title>Contact - avec Stéphan Bureau</title>
@@ -20,6 +20,21 @@
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>L&#x27;IA et le quantique menacent tous nos secrets. Entretien avec Sami Khoury, ancien agent supérieur pour la cybersécurité du gouvernement du Canada</title>
+      <link>https://www.qub.ca/balado/contact-avec-stephan-bureau/20261128-contact-sami-khouri-vf-a-q-1854797842</link>
+      <guid isPermaLink="false">qub-57949372-56bb-4557-8684-b51b0146e7f5</guid>
+      <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Pendant 34 ans, Sami Khoury a évolué dans les coulisses du renseignement canadien, au sein d&#x27;une organisation dont les activités demeurent largement méconnues du grand public. Jusqu&#x27;à tout récemment à la tête du Centre canadien pour la cybersécurité, il a consacré une partie de sa carrière à la collecte de renseignements électroniques et l&#x27;autre, à la protection des réseaux et des infrastructures du pays. Dans cet entretien exceptionnel, l&#x27;ancien responsable lève le voile sur les méthodes du Centre de la sécurité des télécommunications (CST), ses liens avec les puissants services de renseignement des Five Eyes et les opérations clandestines auxquelles le Canada participe.
+
+Mais derrière la discrétion de ces opérations se cache une réalité beaucoup plus inquiétante : celle d&#x27;un monde où les cyberattaques peuvent désormais déstabiliser un pays sans qu&#x27;un seul coup de feu soit tiré. Rançongiciels, sabotage d&#x27;infrastructures, espionnage industriel, attaques contre les réseaux hospitaliers ou les systèmes énergétiques. 
+
+L&#x27;arrivée de l&#x27;intelligence artificielle et, plus encore, le développement de l&#x27;informatique quantique ouvrent par ailleurs un nouveau chapitre dans cette course technologique. Les capacités croissantes de l&#x27;IA permettent déjà de détecter des vulnérabilités à une vitesse inédite, tandis que les futurs ordinateurs quantiques pourraient éventuellement bouleverser les systèmes de chiffrement sur lesquels repose une grande partie de nos communications. Le Canada est-il prêt à affronter cette nouvelle réalité? Quelles informations les services de renseignement sont-ils autorisés à collecter sur leurs propres citoyens? Jusqu&#x27;où peuvent aller les opérations offensives menées dans le cyberespace? Sami Khoury aborde ces questions sensibles, évoque les échéances qui se dessinent pour la transition vers la cryptographie post-quantique et met en garde contre les risques d&#x27;un retard dans la préparation. Une plongée rare dans un univers où la prochaine guerre pourrait bien se jouer sans que personne ne s&#x27;en aperçoive.</description>
+      <enclosure url="https://traffic.omny.fm/d/clips/bf51a523-1f9d-4e51-9cdf-a8d501394d60/5d2ac7a2-858e-4b84-9a7f-af96016df29f/57949372-56bb-4557-8684-b51b0146e7f5/audio.mp3" length="75626711" type="audio/mpeg"/>
+      <itunes:duration>4634</itunes:duration>
+      <itunes:season>1</itunes:season>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>« Le rôle de l&#x27;État, c&#x27;est justement de faire prévaloir le bien commun sur les intérêts particuliers. Quand vous détricotez l&#x27;État, vous n&#x27;avez plus les anticorps pour lutter ! » Entretien avec Natacha Polony, journaliste, ancienne directrice de Marianne et candidate aux présidentielles de 2027.</title>
       <link>https://www.qub.ca/balado/contact-avec-stephan-bureau/20261120-contact-natacha-polony-vf-q-1376342014</link>
