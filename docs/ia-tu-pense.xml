@@ -26,7 +26,7 @@ Mais quelqu’un qui la comprend, oui.
 Disponible en balado audio et en podcast vidéo, sur la chaîne Youtube de QUB ou en direct à la radio numérique et la chaîne télé au https://www.qub.ca/.  </description>
     <language>fr-ca</language>
     <copyright>QUB radio</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 18:00:26 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:00:27 -0500</lastBuildDate>
     <image>
       <url>https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/f987d04a-a0e8-4dc1-80df-b42101041165/image.jpg?t=1775231217&amp;size=Large</url>
       <title>iA-tu pensé?</title>
@@ -40,6 +40,18 @@ Disponible en balado audio et en podcast vidéo, sur la chaîne Youtube de QUB o
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Entreprendre avec l&#x27;IA : le véritable secret du succès</title>
+      <link>https://www.qub.ca/balado/ia-tu-pense/ia-tu-pense-s2ep16-20261211-audio-1317666447</link>
+      <guid isPermaLink="false">qub-781d9171-e20b-41af-84bc-b51d014d668a</guid>
+      <pubDate>Fri, 11 Dec 2026 21:42:56 +0000</pubDate>
+      <description>À l&#x27;ère où l&#x27;intelligence artificielle permet à presque tout le monde de créer des produits technologiques, comment faire pour vraiment se démarquer? David Proulx reçoit François Arbour, entrepreneur, investisseur et cofondateur de Pareto, pour une discussion passionnante sur les nouvelles règles du jeu en affaires. De la création de PremiumBeat à sa vente à Shutterstock, François partage son parcours, ses apprentissages et sa vision de l&#x27;entrepreneuriat.
+
+Pourquoi la technologie ne suffit-elle plus à bâtir une entreprise solide? Quelle place reste-t-il au jugement humain, à la créativité et aux relations de confiance? Les deux passionnés d&#x27;IA explorent l&#x27;importance de la distribution, les limites des agents intelligents, la fiabilité des modèles et les occasions qui s&#x27;ouvrent aux jeunes entrepreneurs. Une conversation sans filtre sur ce qui fera la différence dans un monde où tout le monde peut utiliser l&#x27;IA.</description>
+      <enclosure url="https://traffic.omny.fm/d/clips/bf51a523-1f9d-4e51-9cdf-a8d501394d60/f987d04a-a0e8-4dc1-80df-b42101041165/781d9171-e20b-41af-84bc-b51d014d668a/audio.mp3" length="46299007" type="audio/mpeg"/>
+      <itunes:duration>2830</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>IA au Québec : faut-il freiner les centres de données?</title>
       <link>https://www.qub.ca/balado/ia-tu-pense/ia-tu-pense-s2ep15-20261204-audio-1267992384</link>

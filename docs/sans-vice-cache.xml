@@ -16,7 +16,7 @@ Un balado mordant, punché et rafraîchissant… où l’immobilier prend enfin 
 Disponible en balado audio et en podcast vidéo, sur la chaîne Youtube de QUB ou en direct à la radio numérique et la chaîne télé au https://www.qub.ca/.  </description>
     <language>fr-ca</language>
     <copyright>QUB radio</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 17:00:29 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:00:30 -0500</lastBuildDate>
     <image>
       <url>https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/6fc5bdce-c599-4c28-bcb2-b35200f02f9e/image.jpg?t=1757342075&amp;size=Large</url>
       <title>Sans vice caché</title>
@@ -30,6 +30,18 @@ Disponible en balado audio et en podcast vidéo, sur la chaîne Youtube de QUB o
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Ils perdent 100000$ dans un terrain qu&#x27;ils ne pourront jamais construire ni mettre une roulotte. La ville menace de démolir! </title>
+      <link>https://www.qub.ca/balado/sans-vice-cache/sans-vice-cache-edition-11-dec-zone-inondable-20261211-audio-1138911772</link>
+      <guid isPermaLink="false">qub-5dfb7892-647e-4fa2-ae09-b51c0157aa67</guid>
+      <pubDate>Fri, 11 Dec 2026 21:00:00 +0000</pubDate>
+      <description>Ça semblait pourtant le scénario idéal : Achat d&#x27;un terrain sur un site bucolique, démarches effectuées auprès de la ville pour se protéger et valider les règles… Pourtant après coup la municipalité les convoque: Impossible de construire, même pas le droit d&#x27;y mettre une roulotte! Perte de l&#x27;investissement d&#x27;une vie, dépression, découragement. 
+
+Avec nous cette semaine Marie Josée Dupont et maître Paulus qui nous raconte cette histoire troublante. Du rêve au drame. Toute la notion des zones inondables au Québec encore floues aussi qui créent multiples problématiques. À NE PAS MANQUER!</description>
+      <enclosure url="https://traffic.omny.fm/d/clips/bf51a523-1f9d-4e51-9cdf-a8d501394d60/6fc5bdce-c599-4c28-bcb2-b35200f02f9e/5dfb7892-647e-4fa2-ae09-b51c0157aa67/audio.mp3" length="38089439" type="audio/mpeg"/>
+      <itunes:duration>2315</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>75% des Québécois n&#x27;ont aucune idée des règles de base entourant le courtage immobilier! </title>
       <link>https://www.qub.ca/balado/sans-vice-cache/sans-vice-cache-edition-04-dec-guylene-lominy-20261204-audio-389366576</link>
