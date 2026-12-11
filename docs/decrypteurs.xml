@@ -6,7 +6,7 @@
     <description>&lt;p&gt;Les décrypteurs discutent de ce qui a retenu leur attention dans l’actualité de la semaine : des phénomènes web, des tendances virales, de l’intelligence artificielle, de la science et des technologies. Des discussions sans montage (ou presque), spontanées et très décontractées pour mieux comprendre le monde numérique et distinguer le vrai du faux. &lt;/p&gt;&lt;p&gt;&lt;a title=&quot;https://ici.tou.tv/decrypteurs&quot; href=&quot;https://ici.tou.tv/decrypteurs&quot;&gt;Aussi sur Tou.tv&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Prix Signal 2025&lt;/strong&gt;&amp;nbsp;&lt;strong&gt;: &lt;/strong&gt;bronze et prix du public dans la catégorie technologie&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 13:00:12 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:00:14 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/visuel-moteur-les-decrypteurs-balado-2026.jpg</url>
       <title>Décrypteurs : le balado</title>
@@ -21,6 +21,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Tumbler Ridge : ChatGPT, complice de la tuerie?</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/11099/decrypteurs/1295740/tumbler-ridge-chatgpt-complice-de-la-tuerie</link>
+      <guid isPermaLink="false">ohdio-1295740</guid>
+      <pubDate>Fri, 11 Dec 2026 17:00:00 +0000</pubDate>
+      <description>&lt;p&gt;Les échanges troublants entre la tueuse de Tumbler Ridge et ChatGPT; la multiplication des mécanismes de vérification de l’âge sur le web; l’interdiction des paiements de rançons pour contrer les rançongiciels au Royaume-Uni; et le moteur de recherche actuel de Google en fin de vie.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/63cc6360-2a1b-48bb-a65e-19185e94f9fc/2026-12-11_10_32_20_decrypteurslebaladoohdio_0000_128.mp4" length="71167600" type="audio/mp4"/>
+      <itunes:duration>3964</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Panique dans le monde de la cybersécurité</title>
       <link>https://ici.radio-canada.ca/ohdio/balados/11099/decrypteurs/1294208/panique-dans-le-monde-de-la-cybersecurite</link>
