@@ -6,7 +6,7 @@
     <description>&lt;p&gt;Si les grands événements de l’Histoire nous sont familiers, les récits officiels occultent parfois des trajectoires insolites, des figures oubliées ou des détails insoupçonnés. Accompagnée d&#x27;historiens et d&#x27;historiennes, Myriam Wojcik éclaire les angles morts du passé à travers des récits authentiques, surprenants et captivants.&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 19:00:21 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:00:26 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lautre-bord-de-la-cassette-ohdio-visuel-moteur.jpg</url>
       <title>L’autre bord de la cassette</title>
@@ -21,6 +21,46 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>La soupe à la tortue</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1295506/la-soupe-a-la-tortue</link>
+      <guid isPermaLink="false">ohdio-1295506</guid>
+      <pubDate>Mon, 14 Dec 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;Au 19e siècle, la soupe à la tortue est un mets raffiné et très prisé que l’on retrouve même au menu de certains restaurants montréalais. Héritée de la cuisine britannique, cette spécialité culinaire donne lieu à des pratiques pour le moins surprenantes. Ce potage est un exemple des habitudes gastronomiques d’une autre époque, où les goûts et les divertissements étaient bien différents des nôtres.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/af33103d-1fbe-4b6e-bcf7-34287e8c181d/2026-12-10_12_55_39_lautreborddelacassetteohdio_0000_128.mp4" length="13996041" type="audio/mp4"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Ucal-Henri Dandurand</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1295503/ucal-henri-dandurand</link>
+      <guid isPermaLink="false">ohdio-1295503</guid>
+      <pubDate>Mon, 14 Dec 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;À la fin du 19e siècle, l’homme d’affaires montréalais Ucal-Henri Dandurand se passionne pour une invention qui révolutionnera nos habitudes de vie : l’automobile. De la naissance du quartier Rosemont à l’obtention de la première plaque d’immatriculation au Québec, découvrez le parcours étonnant de cet homme audacieux et inventif, qui avait une bonne longueur d’avance sur son époque.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/a35365d3-bde1-47b9-a2a9-d296665e3d33/2026-12-10_12_55_37_lautreborddelacassetteohdio_0000_128.mp4" length="13996831" type="audio/mp4"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Le bip qui a changé le monde</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1295498/le-bip-qui-a-change-le-monde</link>
+      <guid isPermaLink="false">ohdio-1295498</guid>
+      <pubDate>Mon, 14 Dec 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;Le 4 octobre 1957, l’Union soviétique lance Spoutnik, le tout premier satellite artificiel de l’histoire. Alors que les Soviétiques célèbrent cet exploit technologique, les États-Unis y voient une véritable menace militaire. Comment le simple bip d’une petite boule d’aluminium a-t-il bouleversé l’équilibre mondial et donné le coup d’envoi de la course à l’espace?&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/b07cefe7-5c19-40c9-9323-e90637d3e266/2026-12-10_12_55_35_lautreborddelacassetteohdio_0000_128.mp4" length="13996846" type="audio/mp4"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Le fiasco olympique de 1904</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1295496/le-fiasco-olympique-de-1904</link>
+      <guid isPermaLink="false">ohdio-1295496</guid>
+      <pubDate>Mon, 14 Dec 2026 23:25:00 +0000</pubDate>
+      <description>&lt;p&gt;En 1904, à Saint Louis, aux États-Unis, le marathon olympique prend des allures de véritable course à obstacles. Trente-deux coureurs étaient sur la ligne de départ, mais seulement quatorze franchissent la ligne d’arrivée. La chaleur accablante, des méthodes d’entraînement douteuses et même de la tricherie marquent cette épreuve complètement rocambolesque, qui restera dans les annales des Jeux olympiques.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/ca2c56da-47b1-4e67-b5a5-6df23d976a88/2026-12-10_12_55_33_lautreborddelacassetteohdio_0000_128.mp4" length="13996559" type="audio/mp4"/>
+      <itunes:duration>360</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Une chanson de trop</title>
       <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1293938/une-chanson-de-trop</link>
@@ -66,8 +106,8 @@
       <link>https://ici.radio-canada.ca/ohdio/balados/14023/lautre-bord-de-la-cassette/1292157/loperation-tocsin-b</link>
       <guid isPermaLink="false">ohdio-1292157</guid>
       <pubDate>Mon, 30 Nov 2026 23:25:00 +0000</pubDate>
-      <description>&lt;p&gt;Le 13 novembre 1961, des centaines de sirènes d’alarme retentissent partout au Canada, annonçant une attaque nucléaire imminente. Heureusement, il ne s’agit que d’une simulation. En pleine guerre froide, le gouvernement canadien organise le plus important exercice de défense civile de son histoire. Pourtant, cette opération d’envergure ne se déroulera pas exactement comme prévu.&lt;/p&gt;</description>
-      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/3686e8f8-ad7b-42e0-96fd-1b89422c9174/2026-11-26_12_24_51_lautreborddelacassetteohdio_0000_128.mp4" length="13041978" type="audio/mp4"/>
+      <description>&lt;p&gt;Le 13 novembre 1961, des centaines de sirènes d’alarme retentissent partout au Canada, annonçant une attaque nucléaire imminente. Heureusement, il ne s’agit que d’une simulation. En pleine guerre froide, le gouvernement canadien organise le plus important exercice de défense civile de son histoire. Pourtant, cette opération d’envergure ne se déroulera pas exactement comme prévu.&lt;br/&gt;&lt;br/&gt;&lt;em&gt;L&amp;#x27;audio original de l&amp;#x27;épisode a été modifié par souci d’exactitude.&lt;/em&gt;&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/5fc93b7f-f25e-47f3-b9de-32653bdfacf8/2026-12-09_16_46_25_lautreborddelacassetteohdio_0000_128.mp4" length="13035666" type="audio/mp4"/>
       <itunes:duration>300</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
