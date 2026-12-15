@@ -6,7 +6,7 @@
     <description>&lt;p&gt;À moitié endormi, Olivier Niquet commente l&#x27;actualité un café à la main tous les matins de semaine. &lt;/p&gt;&lt;p&gt;Retrouvez les produits dérivés d&#x27;&lt;em&gt;Olivier Niquet 24/7 (en jaquette) &lt;/em&gt;&lt;a title=&quot;https://ifboutiqueweb.com/categorie-produit/olivier-niquet-24-7/&quot; href=&quot;https://ifboutiqueweb.com/categorie-produit/olivier-niquet-24-7/&quot;&gt;ici.&lt;/a&gt;&lt;em&gt;&lt;/em&gt;&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 09:00:29 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:00:33 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/olivier-niquet-247-en-jaquette-visuel-moteur.jpg</url>
       <title>Olivier Niquet 24/7 (en jaquette)</title>
@@ -21,6 +21,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Les écoles de Montréal bannissent l’argile, et Cnews doit s’excuser en onde</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/12095/olivier-niquet-24-7-en-jaquette/1296377/les-ecoles-de-montreal-bannissent-largile-et-cnews-doit-sexcuser-en-onde</link>
+      <guid isPermaLink="false">ohdio-1296377</guid>
+      <pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
+      <description></description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/c28b3c74-7d05-4afd-8a8f-58895da27cb1/2026-12-15_07_59_10_olivierniquet247enjaquetteohdio_0000_128.mp4" length="31010539" type="audio/mp4"/>
+      <itunes:duration>1432</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>La mode des vêtements Arc’teryx, et du sashimi de chevaux canadiens</title>
       <link>https://ici.radio-canada.ca/ohdio/balados/12095/olivier-niquet-24-7-en-jaquette/1296046/la-mode-des-vetements-arcteryx-et-du-sashimi-de-chevaux-canadiens</link>
