@@ -6,7 +6,7 @@
     <description>&lt;p&gt;Jean-Philippe Wauthier et ses complices, dont le bel Olivier Niquet, passent l&#x27;actualité dans le tordeur, avec l&#x27;esprit mordant et affûté qu&#x27;on leur connaît. Évidemment, Jean-Sébastien Girard y fait quelques saucettes. Les fans de l&#x27;émission culte &lt;em&gt;La soirée est (encore) jeune&lt;/em&gt; en retrouveront l&#x27;énergie, le plaisir et le côté juste assez piquant.&lt;/p&gt;&lt;p&gt;&lt;a title=&quot;https://ici.tou.tv/la-journee-est-encore-jeune&quot; href=&quot;https://ici.tou.tv/la-journee-est-encore-jeune&quot;&gt;Aussi sur Tou.tv&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Retrouvez les produits dérivés de&lt;em&gt; La journée (est encore jeune)&lt;/em&gt;&amp;nbsp;&lt;em&gt;&lt;/em&gt;&lt;a title=&quot;https://ifboutiqueweb.com/categorie-produit/la-journee-est-encore-jeune/&quot; href=&quot;https://ifboutiqueweb.com/categorie-produit/la-journee-est-encore-jeune/&quot;&gt;ici&lt;/a&gt;.&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 15:00:37 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:00:38 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/emission/1x1/la-journee-est-encore-jeune-visuel-moteur.jpg</url>
       <title>La journée (est encore jeune)</title>
@@ -21,6 +21,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Mardi 15 déc. 2026 : Thomas Juneau et Félix Lemieux</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1296567/mardi-15-dec-2026-thomas-juneau-et-felix-lemieux</link>
+      <guid isPermaLink="false">ohdio-1296567</guid>
+      <pubDate>Tue, 15 Dec 2026 19:30:00 +0000</pubDate>
+      <description>&lt;p&gt;Olivier parle du problème de lave-vaisselle à l’hôpital Fleury. Félix Lemieux, remplaçant d’Olivier Niquet à &lt;em&gt;L’histoire (est encore jeune)&lt;/em&gt;, et donc son rival, propose une trêve. Et Thomas Juneau, spécialiste du renseignement et de la sécurité nationale, explique comment fonctionne le recrutement d&amp;#x27;espions.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/3fe011b1-5340-4137-8ecf-d10ac2287c9f/2026-12-15_14_30_00_lajourneeestencorejeuneohdio_0000_128.mp4" length="36358164" type="audio/mp4"/>
+      <itunes:duration>1770</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Lundi 14 déc. 2026 : Simon-Olivier Lorange et Nada Boumeftah</title>
       <link>https://ici.radio-canada.ca/ohdio/balados/9887/la-journee-est-encore-jeune/1296264/lundi-14-dec-2026-simon-olivier-lorange-et-nada-boumeftah</link>
