@@ -6,7 +6,7 @@
     <description>&lt;p&gt;À moitié endormi, Olivier Niquet commente l&#x27;actualité un café à la main tous les matins de semaine. &lt;/p&gt;&lt;p&gt;Retrouvez les produits dérivés d&#x27;&lt;em&gt;Olivier Niquet 24/7 (en jaquette) &lt;/em&gt;&lt;a title=&quot;https://ifboutiqueweb.com/categorie-produit/olivier-niquet-24-7/&quot; href=&quot;https://ifboutiqueweb.com/categorie-produit/olivier-niquet-24-7/&quot;&gt;ici.&lt;/a&gt;&lt;em&gt;&lt;/em&gt;&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 09:00:33 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:00:28 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/olivier-niquet-247-en-jaquette-visuel-moteur.jpg</url>
       <title>Olivier Niquet 24/7 (en jaquette)</title>
@@ -22,7 +22,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
-      <title>Les écoles de Montréal bannissent l’argile, et Cnews doit s’excuser en onde</title>
+      <title>Les diplômes de la ministre Anne Nguyen, et l’IA dans les thèses de doctorat</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/12095/olivier-niquet-24-7-en-jaquette/1296792/les-diplomes-de-la-ministre-anne-nguyen-et-lia-dans-les-theses-de-doctorat</link>
+      <guid isPermaLink="false">ohdio-1296792</guid>
+      <pubDate>Wed, 16 Dec 2026 13:00:00 +0000</pubDate>
+      <description></description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/0d4d6ea4-2230-4f4c-bba7-e3b92f13f6c7/2026-12-16_07_55_18_olivierniquet247enjaquetteohdio_0000_128.mp4" length="35186483" type="audio/mp4"/>
+      <itunes:duration>1696</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Les écoles de Montréal bannissent l’argile, et CNews doit s’excuser en ondes</title>
       <link>https://ici.radio-canada.ca/ohdio/balados/12095/olivier-niquet-24-7-en-jaquette/1296377/les-ecoles-de-montreal-bannissent-largile-et-cnews-doit-sexcuser-en-onde</link>
       <guid isPermaLink="false">ohdio-1296377</guid>
       <pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
