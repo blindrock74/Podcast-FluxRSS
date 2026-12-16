@@ -6,7 +6,7 @@
     <description>&lt;p&gt;&lt;em&gt;L’histoire (est encore jeune),&lt;/em&gt; des éphémérides sur l’acide! Jean-Philippe Wauthier insuffle l’énergie, l’esprit et le mordant de &lt;em&gt;La journée (est encore jeune) &lt;/em&gt;au récit historique. Entouré de complices et de spécialistes, il présente le passé avec un sens du rythme, une curiosité et un humour assumé : c’est de l’histoire autrement!&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Mon, 14 Dec 2026 19:00:06 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:00:05 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg</url>
       <title>L’histoire (est encore jeune)</title>
@@ -21,6 +21,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>15 décembre 2000 : la fermeture de la centrale nucléaire de Tchernobyl</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1296061/15-decembre-2000-la-fermeture-de-la-centrale-nucleaire-de-tchernobyl</link>
+      <guid isPermaLink="false">ohdio-1296061</guid>
+      <pubDate>Tue, 15 Dec 2026 23:30:00 +0000</pubDate>
+      <description>&lt;p&gt;Quatorze ans après l’explosion à Tchernobyl, survenue le 26 avril 1986, la centrale nucléaire ferme ses portes, le 15 décembre 2000. Guy Marleau, professeur en génie physique et nucléaire, explique pourquoi les trois réacteurs restants ont continué de fonctionner malgré la catastrophe. Camille Laurin-Desjardins s’intéresse de son côté à la théorie du complot qui émerge à la mort de Walt Disney, le 15 décembre 1966.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/6df69dae-f7d7-4ab4-848a-c40c5765ad91/2026-12-14_09_25_00_lhistoireestencorejeune_0000_128.mp4" length="37873468" type="audio/mp4"/>
+      <itunes:duration>1865</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>14 décembre 1582 : l’adoption du calendrier grégorien</title>
       <link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1295574/14-decembre-1582-ladoption-du-calendrier-gregorien</link>
