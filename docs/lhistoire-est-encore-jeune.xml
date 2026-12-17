@@ -6,7 +6,7 @@
     <description>&lt;p&gt;&lt;em&gt;L’histoire (est encore jeune),&lt;/em&gt; des éphémérides sur l’acide! Jean-Philippe Wauthier insuffle l’énergie, l’esprit et le mordant de &lt;em&gt;La journée (est encore jeune) &lt;/em&gt;au récit historique. Entouré de complices et de spécialistes, il présente le passé avec un sens du rythme, une curiosité et un humour assumé : c’est de l’histoire autrement!&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 19:00:05 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:00:05 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg</url>
       <title>L’histoire (est encore jeune)</title>
@@ -21,6 +21,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>16 décembre 1773 : le Boston Tea Party</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1296063/16-decembre-1773-le-boston-tea-party</link>
+      <guid isPermaLink="false">ohdio-1296063</guid>
+      <pubDate>Wed, 16 Dec 2026 23:30:00 +0000</pubDate>
+      <description>&lt;p&gt;Une demi-chopine de crème fraîche, une cuillère à café de miel et une de sel, et de la fleur de farine&amp;nbsp;: voilà le remède pour guérir du cancer au 18e siècle en France, selon la &lt;em&gt;Gazette d’agriculture, commerce, arts et finances&lt;/em&gt;! Le professeur d’histoire Marc-André Larocque raconte l’un des mythes fondateurs des États-Unis, lorsqu’une soixantaine de rebelles américains ont jeté 45 tonnes de thé dans le port de Boston pour protester contre la hausse de la taxe sur le thé de l’Angleterre.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/0e406ea0-1b9e-4c1a-b6f3-cb2c3de3ba4a/2026-12-14_09_28_00_lhistoireestencorejeune_0000_128.mp4" length="41203226" type="audio/mp4"/>
+      <itunes:duration>2075</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>15 décembre 2000 : la fermeture de la centrale nucléaire de Tchernobyl</title>
       <link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1296061/15-decembre-2000-la-fermeture-de-la-centrale-nucleaire-de-tchernobyl</link>
