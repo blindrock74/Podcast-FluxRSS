@@ -6,7 +6,7 @@
     <description>&lt;p&gt;À moitié endormi, Olivier Niquet commente l&#x27;actualité un café à la main tous les matins de semaine. &lt;/p&gt;&lt;p&gt;Retrouvez les produits dérivés d&#x27;&lt;em&gt;Olivier Niquet 24/7 (en jaquette) &lt;/em&gt;&lt;a title=&quot;https://ifboutiqueweb.com/categorie-produit/olivier-niquet-24-7/&quot; href=&quot;https://ifboutiqueweb.com/categorie-produit/olivier-niquet-24-7/&quot;&gt;ici.&lt;/a&gt;&lt;em&gt;&lt;/em&gt;&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 09:00:28 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:00:30 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/olivier-niquet-247-en-jaquette-visuel-moteur.jpg</url>
       <title>Olivier Niquet 24/7 (en jaquette)</title>
@@ -21,6 +21,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>L’amende de 100$ de Mark Carney, et une série sur les Ostrogoths des airs</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/12095/olivier-niquet-24-7-en-jaquette/1297087/lamende-de-100-de-mark-carney-et-une-serie-sur-les-ostrogoths-des-airs</link>
+      <guid isPermaLink="false">ohdio-1297087</guid>
+      <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
+      <description></description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/56983449-7a39-441f-ac5f-35f1ba019bcf/2026-12-17_07_45_45_olivierniquet247enjaquetteohdio_0000_128.mp4" length="34002478" type="audio/mp4"/>
+      <itunes:duration>1621</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Les diplômes de la ministre Anne Nguyen, et l’IA dans les thèses de doctorat</title>
       <link>https://ici.radio-canada.ca/ohdio/balados/12095/olivier-niquet-24-7-en-jaquette/1296792/les-diplomes-de-la-ministre-anne-nguyen-et-lia-dans-les-theses-de-doctorat</link>
