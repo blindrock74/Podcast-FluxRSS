@@ -6,7 +6,7 @@
     <description>&lt;p&gt;Comprendre notre passé, c&#x27;est comprendre ce que nous avons été pour mieux comprendre qui nous sommes aujourd&#x27;hui. Maxime Coutié aborde un fait, un événement ou une idée qui a marqué l&#x27;histoire, la nôtre ou celle des autres, en compagnie d&#x27;un ou de plusieurs invités. Les sujets peuvent être sérieux ou légers.&lt;/p&gt;&lt;p&gt;Regards de jeunes, regards empreints d&#x27;expérience, regards de femmes, regards d&#x27;hommes, regards d&#x27;ici et d&#x27;ailleurs... l&#x27;émission aborde le passé dans toutes ses dimensions&amp;nbsp;: histoire politique, histoire sociale, histoire populaire. Naturellement, les événements liés à l&#x27;histoire contemporaine sont illustrés par des extraits d&#x27;archives sonores tirés de la collection de Radio-Canada.&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Wed, 16 Dec 2026 16:01:08 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:01:13 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/emission/1x1/aujourdhui-lhistoire-visuel-moteur-maxime-coutie.jpg</url>
       <title>Aujourd&#x27;hui l&#x27;histoire</title>
@@ -22,11 +22,21 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
-      <title>Mercredi 16 décembre 2026</title>
+      <title>Georg Friedrich Haendel et Le Messie, son œuvre la plus célèbre</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1243247/georg-friedrich-haendel-et-le-messie-son-oeuvre-la-plus-celebre</link>
+      <guid isPermaLink="false">ohdio-1243247</guid>
+      <pubDate>Thu, 17 Dec 2026 20:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Georg Friedrich Haendel est l’un des géants de la musique baroque. Pierre Vachon, musicologue et directeur d’Action sociale et éducation à l’Opéra de Montréal, nous parle de la vie de l&amp;#x27;artiste et nous dit en combien de jours il a composé &lt;em&gt;Le Messie&lt;/em&gt;, son chef-d’œuvre. &lt;q data-attributes=&quot;{&amp;quot;lang&amp;quot;:{&amp;quot;value&amp;quot;:&amp;quot;fr&amp;quot;,&amp;quot;label&amp;quot;:&amp;quot;Français&amp;quot;,&amp;quot;data&amp;quot;:{&amp;quot;id&amp;quot;:&amp;quot;fr&amp;quot;,&amp;quot;name&amp;quot;:&amp;quot;Français&amp;quot;}},&amp;quot;value&amp;quot;:{&amp;quot;html&amp;quot;:&amp;quot;C’est un géant&amp;quot;,&amp;quot;text&amp;quot;:&amp;quot;C’est un géant&amp;quot;}}&quot;&gt;&lt;span lang=&quot;fr&quot; title=&quot;Français&quot;&gt;C’est un géant&lt;/span&gt;&lt;/q&gt;, affirme-t-il.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/d22b414f-7215-44cb-863e-4ade37c25e25/2026-12-17_15_06_00_aujourdhuilhistoire_0000_128.mp4" length="30173526" type="audio/mp4"/>
+      <itunes:duration>1380</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Le catalogue, témoin de l’évolution de notre société de consommation</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/aujourd-hui-l-histoire/episodes/1243227/mercredi-16-decembre-2026</link>
       <guid isPermaLink="false">ohdio-1243227</guid>
       <pubDate>Wed, 16 Dec 2026 20:06:00 +0000</pubDate>
-      <description></description>
+      <description>&lt;p&gt;Le catalogue nous rappelle de beaux souvenirs. En le feuilletant, bien des gens ont passé des heures à rêver et à anticiper les cadeaux de Noël. L’historienne Joanne Burgess raconte comment il est lié à l’arrivée du transport moderne et au développement des régions au Canada.&lt;/p&gt;</description>
       <enclosure url="https://rcavmedias-download.akamaized.net/mp4/890580a3-3148-4cbd-866c-a46cd96e1469/2026-12-16_15_06_00_aujourdhuilhistoire_0000_128.mp4" length="30173554" type="audio/mp4"/>
       <itunes:duration>1380</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
