@@ -6,7 +6,7 @@
     <description>&lt;p&gt;Les décrypteurs discutent de ce qui a retenu leur attention dans l’actualité de la semaine : des phénomènes web, des tendances virales, de l’intelligence artificielle, de la science et des technologies. Des discussions sans montage (ou presque), spontanées et très décontractées pour mieux comprendre le monde numérique et distinguer le vrai du faux. &lt;/p&gt;&lt;p&gt;&lt;a title=&quot;https://ici.tou.tv/decrypteurs&quot; href=&quot;https://ici.tou.tv/decrypteurs&quot;&gt;Aussi sur Tou.tv&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Prix Signal 2025&lt;/strong&gt;&amp;nbsp;&lt;strong&gt;: &lt;/strong&gt;bronze et prix du public dans la catégorie technologie&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 13:00:14 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:00:13 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/visuel-moteur-les-decrypteurs-balado-2026.jpg</url>
       <title>Décrypteurs : le balado</title>
@@ -21,6 +21,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Alerte aux cybermenaces</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/11099/decrypteurs/1297447/alerte-aux-cybermenaces</link>
+      <guid isPermaLink="false">ohdio-1297447</guid>
+      <pubDate>Fri, 18 Dec 2026 16:35:00 +0000</pubDate>
+      <description>&lt;p&gt;Le portrait inquiétant des cybermenaces visant le Canada; la mise en garde de chefs d’État contre une catastrophe imminente causée par l’IA; la formation de littératie en IA offerte par Ottawa suivie par Nicholas; l’adoption du projet de loi&amp;nbsp;C-22; la majorité des mémoires et des thèses rédigées avec l’IA au Québec.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/a9384864-14c8-48a6-ab1b-7f23a112cf34/2026-12-18_10_49_27_decrypteurslebaladoohdio_0000_128.mp4" length="71562172" type="audio/mp4"/>
+      <itunes:duration>3989</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Tumbler Ridge : ChatGPT, complice de la tuerie?</title>
       <link>https://ici.radio-canada.ca/ohdio/balados/11099/decrypteurs/1295740/tumbler-ridge-chatgpt-complice-de-la-tuerie</link>
