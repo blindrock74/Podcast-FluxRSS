@@ -16,7 +16,7 @@ Un balado mordant, punché et rafraîchissant… où l’immobilier prend enfin 
 Disponible en balado audio et en podcast vidéo, sur la chaîne Youtube de QUB ou en direct à la radio numérique et la chaîne télé au https://www.qub.ca/.  </description>
     <language>fr-ca</language>
     <copyright>QUB radio</copyright>
-    <lastBuildDate>Fri, 11 Dec 2026 17:00:30 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:00:30 -0500</lastBuildDate>
     <image>
       <url>https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/6fc5bdce-c599-4c28-bcb2-b35200f02f9e/image.jpg?t=1757342075&amp;size=Large</url>
       <title>Sans vice caché</title>
@@ -30,6 +30,16 @@ Disponible en balado audio et en podcast vidéo, sur la chaîne Youtube de QUB o
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Charles &quot;Air&quot; Jourdain et son courtier Jonathan St Pierre: L&#x27;union naturelle de 2 guerriers!</title>
+      <link>https://www.qub.ca/balado/sans-vice-cache/sans-vice-cache-edition-18-dec-charles-jourdain-20261218-audio-963313493</link>
+      <guid isPermaLink="false">qub-37b29aca-4cc0-49bb-b386-b5230156ca6e</guid>
+      <pubDate>Fri, 18 Dec 2026 21:00:00 +0000</pubDate>
+      <description>EN EXCLUSIVITÉ: PREMIÈRE ENTREVUE DE CHARLES JOURDAIN AU QUÉBEC DEPUIS SON DERNIER COMBAT: Si vous avez un épisode à regarder cette semaine, c&#x27;est celui-là. Notre super héros Québécois du UFC nous parle de son dernier combat, de l&#x27;achat de sa première maison avec sa conjointe et de l&#x27;accompagnement de son courtier immobilier Jonathan St Pierre. On parle d&#x27;argent, de décos, de philosophie,  bref de tout ce qu&#x27;on avait le goût de discuter!  Deux personnes extraordinaires qui ont beaucoup plus en commun que l&#x27;on pourrait penser....Une rencontre marquante pour Mélanie et moi même. Bienvenue à SANS VICE CACHÉ. </description>
+      <enclosure url="https://traffic.omny.fm/d/clips/bf51a523-1f9d-4e51-9cdf-a8d501394d60/6fc5bdce-c599-4c28-bcb2-b35200f02f9e/37b29aca-4cc0-49bb-b386-b5230156ca6e/audio.mp3" length="44831505" type="audio/mpeg"/>
+      <itunes:duration>2782</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ils perdent 100000$ dans un terrain qu&#x27;ils ne pourront jamais construire ni mettre une roulotte. La ville menace de démolir! </title>
       <link>https://www.qub.ca/balado/sans-vice-cache/sans-vice-cache-edition-11-dec-zone-inondable-20261211-audio-1138911772</link>
