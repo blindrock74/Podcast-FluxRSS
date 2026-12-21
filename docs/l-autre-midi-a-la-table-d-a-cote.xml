@@ -6,7 +6,7 @@
     <description>&lt;p&gt;Deux personnalités partagent un repas et des idées sur des sujets qui les préoccupent. &lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Wed, 02 Dec 2026 11:55:17 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:00:12 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/emission/1x1/autremidi-emission-premiere-visuel-moteur.jpg</url>
       <title>L&#x27;autre midi à la table d&#x27;à côté</title>
@@ -21,6 +21,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Lundi 21 déc. 2026 : Guy Nadon et Éric Dupond-Moretti</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/1293266/lundi-21-dec-2026-guy-nadon-et-eric-dupond-moretti</link>
+      <guid isPermaLink="false">ohdio-1293266</guid>
+      <pubDate>Mon, 21 Dec 2026 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Guy Nadon détaille à Éric Dupond-Moretti le moment précis où il a décidé de devenir comédien, en tentant d’impressionner ses camarades d’école. L’avocat criminaliste se souvient de la mort tragique de son grand-père, principale raison l’ayant poussé à étudier le droit. Les deux hommes discutent de l’influence du trac dans leur vie, de l’importance de discourir devant un auditoire et de l’intransigeance de la société d’aujourd’hui.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/a77da2b1-5982-45eb-8d5d-d83d5b2bc059/2026-12-21_13_06_00_lautremidialatabledacote_0000_128.mp4" length="58973675" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Vendredi 2 janv. 2026&amp;nbsp;:&amp;nbsp;Elena Faita et Sophie Fouron</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/1130856/vendredi-2-janv-2026-elena-faita-et-sophie-fouron</link>
@@ -338,16 +348,6 @@
       <pubDate>Sat, 24 Dec 2022 17:06:00 +0000</pubDate>
       <description>&lt;p&gt;Ces deux femmes qui ont plusieurs liens en commun parlent de leur processus créatif respectif et des superstitions qui y sont rattachées. Au cours de cet échange fascinant, on apprend notamment que Marie Laberge dépose ses manuscrits à la banque pour les protéger! Elles discutent aussi de la puissance des mots, de la présence des hommes dans leur vie et de maladie.&lt;/p&gt;</description>
       <enclosure url="https://rcavmedias-static.akamaized.net/mp4/68968c92-6600-4146-962c-df3273bcec40/2022-12-24_12_06_00_lautremidialatabledacote_0000_128.mp4" length="58967893" type="audio/mp4"/>
-      <itunes:duration>3196</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Rattrapage du 20 déc. 2021 : un tête-à-tête très dynamique entre Julie Snyder et Anne Dorval</title>
-      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/591358/rattrapage-du-lundi-20-decembre-2021</link>
-      <guid isPermaLink="false">ohdio-591358</guid>
-      <pubDate>Mon, 20 Dec 2021 18:06:00 +0000</pubDate>
-      <description>&lt;p&gt;On a rarement vu une discussion démarrer de manière aussi vigoureuse! Julie Snyder déballe son pouvoir de persuasion pour convaincre Anne Dorval de participer à son émission &lt;em&gt;La semaine des 4 Julie&lt;/em&gt;.&lt;/p&gt;</description>
-      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/9cf48e2c-6ed3-43df-931e-6e8604749abf/2021-12-20_13_06_00_lautremidialatabledacote_0000_128.mp4" length="58971810" type="audio/mp4"/>
       <itunes:duration>3196</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
