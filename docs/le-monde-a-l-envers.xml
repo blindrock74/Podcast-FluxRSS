@@ -22,7 +22,7 @@ Sceptique? Parfait. Croyant? Encore mieux. Une chose est sûre : après l’éco
 Troublant. Parce que certaines vérités ne veulent pas être trouvées.</description>
     <language>fr-ca</language>
     <copyright>QUB radio</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 11:00:20 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:00:21 -0500</lastBuildDate>
     <image>
       <url>https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/a563e634-c95e-45ed-b79a-aefb00da0cda/image.jpg?t=1792113168&amp;size=Large</url>
       <title>Troublant - Christian Page</title>
@@ -36,6 +36,25 @@ Troublant. Parce que certaines vérités ne veulent pas être trouvées.</descri
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Fantômes ou mémoire des lieux ? Une étude teste la théorie des «hantises résiduelles»</title>
+      <link>https://www.qub.ca/balado/troublant-christian-page/fantomes-ou-memoire-des-lieux-une-etude-teste-la-theorie-des-hantises-residuel-1002309140</link>
+      <guid isPermaLink="false">qub-a10b2a1f-505c-4fc0-9f55-b527010744b8</guid>
+      <pubDate>Mon, 21 Dec 2026 15:59:38 +0000</pubDate>
+      <description>Selon les «chasseurs de fantômes», il y aurait deux types de hantises : résiduelles et actives. Dans le cas des «hantises résiduelles», les manifestations ne seraient pas provoquées par des revenants, mais par la charge «émotive» des lieux, une charge liée au passé dramatique des lieux. Dans une nouvelle étude publiée dans les pages du journal «Therory &amp;amp; Society», un chercheur du Département de criminologie de l&#x27;Université de la Caroline du Sud a mis à l&#x27;épreuve cette hypothèse.
+
+ 
+
+Phénomènes de l’étrange avec Christian Page, spécialiste du paranormal.
+
+ 
+
+Regardez aussi cette discussion en vidéo via https://www.qub.ca/videos ou en vous abonnant à QUB télé : https://www.tvaplus.ca/qub ou sur la chaîne YouTube QUB https://www.youtube.com/@qub_radio </description>
+      <enclosure url="https://traffic.omny.fm/d/clips/bf51a523-1f9d-4e51-9cdf-a8d501394d60/a563e634-c95e-45ed-b79a-aefb00da0cda/a10b2a1f-505c-4fc0-9f55-b527010744b8/audio.mp3" length="13150957" type="audio/mpeg"/>
+      <itunes:duration>804</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Existe-t-il une preuve ADN de l&#x27;existence des extraterrestres ?</title>
       <link>https://www.qub.ca/balado/troublant-christian-page/saison2/existe-t-il-une-preuve-adn-de-l-existence-des-extraterrestres-1534195156</link>
