@@ -6,7 +6,7 @@
     <description>&lt;p&gt;Deux personnalités partagent un repas et des idées sur des sujets qui les préoccupent. &lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Mon, 21 Dec 2026 15:00:12 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:00:17 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/emission/1x1/autremidi-emission-premiere-visuel-moteur.jpg</url>
       <title>L&#x27;autre midi à la table d&#x27;à côté</title>
@@ -21,6 +21,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Mardi 22 décembre 2026</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/1293268/mardi-22-decembre-2026</link>
+      <guid isPermaLink="false">ohdio-1293268</guid>
+      <pubDate>Tue, 22 Dec 2026 18:06:00 +0000</pubDate>
+      <description></description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/a337b587-a099-4f85-b392-14c451619951/2026-12-22_13_06_00_lautremidialatabledacote_0000_128.mp4" length="58972946" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Lundi 21 déc. 2026 : Guy Nadon et Éric Dupond-Moretti</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/1293266/lundi-21-dec-2026-guy-nadon-et-eric-dupond-moretti</link>
