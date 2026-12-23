@@ -6,7 +6,7 @@
     <description>&lt;p&gt;Deux personnalités partagent un repas et des idées sur des sujets qui les préoccupent. &lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Tue, 22 Dec 2026 15:00:17 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:00:16 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/emission/1x1/autremidi-emission-premiere-visuel-moteur.jpg</url>
       <title>L&#x27;autre midi à la table d&#x27;à côté</title>
@@ -22,11 +22,21 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
-      <title>Mardi 22 décembre 2026</title>
+      <title>Mercredi 23 déc. 2026 : Alexandra Diaz et Julie Drolet</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/1293269/mercredi-23-dec-2026-alexandra-diaz-et-julie-drolet</link>
+      <guid isPermaLink="false">ohdio-1293269</guid>
+      <pubDate>Wed, 23 Dec 2026 18:06:00 +0000</pubDate>
+      <description>&lt;p&gt;Trouver la force de surmonter les épreuves. L’animatrice Alexandra Diaz se remémore le choc de son diagnostic de cancer du système immunitaire. La cheffe d’antenne Julie Drolet lui avait alors téléphoné pour prendre de ses nouvelles. &lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/b3f9c677-9ad8-4930-a230-f77d46945743/2026-12-23_13_06_00_lautremidialatabledacote_0000_128.mp4" length="58969580" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Mardi 22 déc. 2026 : Chantal Lamarre et Luc Senay</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/1293268/mardi-22-decembre-2026</link>
       <guid isPermaLink="false">ohdio-1293268</guid>
       <pubDate>Tue, 22 Dec 2026 18:06:00 +0000</pubDate>
-      <description></description>
+      <description>&lt;p&gt;Chantal Lamarre et Luc Senay mènent leur vie à leur façon, en se fichant bien des opinions des gens. C’est ce qui ressort de leur discussion, en plus de la grande émotivité exprimée par ce duo attachant de clowns excentriques.&lt;/p&gt;</description>
       <enclosure url="https://rcavmedias-download.akamaized.net/mp4/a337b587-a099-4f85-b392-14c451619951/2026-12-22_13_06_00_lautremidialatabledacote_0000_128.mp4" length="58972946" type="audio/mp4"/>
       <itunes:duration>3195</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
