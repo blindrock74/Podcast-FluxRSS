@@ -6,7 +6,7 @@
     <description>&lt;p&gt;&lt;em&gt;L’histoire (est encore jeune),&lt;/em&gt; des éphémérides sur l’acide! Jean-Philippe Wauthier insuffle l’énergie, l’esprit et le mordant de &lt;em&gt;La journée (est encore jeune) &lt;/em&gt;au récit historique. Entouré de complices et de spécialistes, il présente le passé avec un sens du rythme, une curiosité et un humour assumé : c’est de l’histoire autrement!&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 22:00:04 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:00:04 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/lheej-visuel-moteur-balado-ohdio.jpg</url>
       <title>L’histoire (est encore jeune)</title>
@@ -21,6 +21,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>24 décembre 1781 : le premier sapin décoré en Amérique du Nord</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1297580/24-decembre-1781-le-premier-sapin-decore-en-amerique-du-nord</link>
+      <guid isPermaLink="false">ohdio-1297580</guid>
+      <pubDate>Thu, 24 Dec 2026 20:30:00 +0000</pubDate>
+      <description>&lt;p&gt;À Vienne, le 24 décembre 1781, Mozart et Clementi s’affrontent lors d’un duel de piano organisé par l’empereur Joseph II. C’est aussi ce jour-là qu’un sapin aurait été décoré pour la première fois en Amérique du Nord, à… Sorel! L’historienne Marie-Eve Ouellet explique d’où vient cette tradition, et David Thibodeau rend hommage à Tarzan &lt;q data-attributes=&quot;{&amp;quot;lang&amp;quot;:{&amp;quot;value&amp;quot;:&amp;quot;fr&amp;quot;,&amp;quot;label&amp;quot;:&amp;quot;Français&amp;quot;},&amp;quot;value&amp;quot;:{&amp;quot;html&amp;quot;:&amp;quot;La Bottine&amp;quot;,&amp;quot;text&amp;quot;:&amp;quot;La Bottine&amp;quot;}}&quot;&gt;&lt;span lang=&quot;fr&quot; title=&quot;Français&quot;&gt;La Bottine&lt;/span&gt;&lt;/q&gt; Tyler et à Pierre &lt;q data-attributes=&quot;{&amp;quot;lang&amp;quot;:{&amp;quot;value&amp;quot;:&amp;quot;fr&amp;quot;,&amp;quot;label&amp;quot;:&amp;quot;Français&amp;quot;},&amp;quot;value&amp;quot;:{&amp;quot;html&amp;quot;:&amp;quot;Mad Dog&amp;quot;,&amp;quot;text&amp;quot;:&amp;quot;Mad Dog&amp;quot;}}&quot;&gt;&lt;span lang=&quot;fr&quot; title=&quot;Français&quot;&gt;Mad Dog&lt;/span&gt;&lt;/q&gt; Lefebvre, deux lutteurs décédés dans un accident de voiture le 24 décembre 1985.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/8d4323e2-50ed-4283-bbee-7d137a8307f0/2026-12-18_16_09_00_lhistoireestencorejeune_0000_128.mp4" length="36123658" type="audio/mp4"/>
+      <itunes:duration>1755</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Le meilleur de la semaine du 14 décembre 2026</title>
       <link>https://ici.radio-canada.ca/ohdio/balados/14021/lhistoire-est-encore-jeune/1297416/le-meilleur-de-la-semaine-du-14-decembre-2026</link>
