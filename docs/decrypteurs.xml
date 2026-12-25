@@ -6,7 +6,7 @@
     <description>&lt;p&gt;Les décrypteurs discutent de ce qui a retenu leur attention dans l’actualité de la semaine : des phénomènes web, des tendances virales, de l’intelligence artificielle, de la science et des technologies. Des discussions sans montage (ou presque), spontanées et très décontractées pour mieux comprendre le monde numérique et distinguer le vrai du faux. &lt;/p&gt;&lt;p&gt;&lt;a title=&quot;https://ici.tou.tv/decrypteurs&quot; href=&quot;https://ici.tou.tv/decrypteurs&quot;&gt;Aussi sur Tou.tv&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Prix Signal 2025&lt;/strong&gt;&amp;nbsp;&lt;strong&gt;: &lt;/strong&gt;bronze et prix du public dans la catégorie technologie&lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 12:00:13 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:00:12 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/balado/1x1/visuel-moteur-les-decrypteurs-balado-2026.jpg</url>
       <title>Décrypteurs : le balado</title>
@@ -21,6 +21,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Place aux Bots d’Or!</title>
+      <link>https://ici.radio-canada.ca/ohdio/balados/11099/decrypteurs/1297267/place-aux-bots-dor</link>
+      <guid isPermaLink="false">ohdio-1297267</guid>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 +0000</pubDate>
+      <description>&lt;p&gt;En guise de premier épisode spécial des Fêtes, &lt;em&gt;Les décrypteurs&lt;/em&gt; vous présentent le Gala des Bots d’Or, au cours duquel des prix seront remis aux événements et personnages marquants de l’année dans le monde du web et de la technologie.&lt;/p&gt;</description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/74b5d6ef-74c2-4f4a-bad0-2f1c67b4a0cf/2026-12-17_14_09_40_decrypteurslebaladoohdio_0000_128.mp4" length="72993968" type="audio/mp4"/>
+      <itunes:duration>4079</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Alerte aux cybermenaces</title>
       <link>https://ici.radio-canada.ca/ohdio/balados/11099/decrypteurs/1297447/alerte-aux-cybermenaces</link>
