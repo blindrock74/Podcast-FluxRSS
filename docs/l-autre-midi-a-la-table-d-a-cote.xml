@@ -6,7 +6,7 @@
     <description>&lt;p&gt;Deux personnalités partagent un repas et des idées sur des sujets qui les préoccupent. &lt;/p&gt;</description>
     <language>fr-ca</language>
     <copyright>Radio-Canada</copyright>
-    <lastBuildDate>Thu, 24 Dec 2026 15:00:14 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:00:13 -0500</lastBuildDate>
     <image>
       <url>https://images.radio-canada.ca/q_auto,w_1400/v1/audio/emission/1x1/autremidi-emission-premiere-visuel-moteur.jpg</url>
       <title>L&#x27;autre midi à la table d&#x27;à côté</title>
@@ -21,6 +21,16 @@
     <itunes:category text="Comedy"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Vendredi 25 décembre 2026</title>
+      <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/1293276/vendredi-25-decembre-2026</link>
+      <guid isPermaLink="false">ohdio-1293276</guid>
+      <pubDate>Fri, 25 Dec 2026 18:06:00 +0000</pubDate>
+      <description></description>
+      <enclosure url="https://rcavmedias-download.akamaized.net/mp4/9291c072-3f44-4f0f-98ad-bcd9e5d634e2/2026-12-25_13_06_00_lautremidialatabledacote_0000_128.mp4" length="58976236" type="audio/mp4"/>
+      <itunes:duration>3195</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Jeudi 24 déc. 2026 : Mélissa Bédard et Sonia Vachon</title>
       <link>https://ici.radio-canada.ca/ohdio/premiere/emissions/l-autre-midi-a-la-table-d-a-cote/episodes/1293274/jeudi-24-decembre-2026</link>
