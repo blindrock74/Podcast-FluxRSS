@@ -22,7 +22,7 @@ Sceptique? Parfait. Croyant? Encore mieux. Une chose est sûre : après l’éco
 Troublant. Parce que certaines vérités ne veulent pas être trouvées.</description>
     <language>fr-ca</language>
     <copyright>QUB radio</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 12:00:27 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 08:00:25 -0500</lastBuildDate>
     <image>
       <url>https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/a563e634-c95e-45ed-b79a-aefb00da0cda/image.jpg?t=1792113168&amp;size=Large</url>
       <title>Troublant - Christian Page</title>
@@ -36,6 +36,19 @@ Troublant. Parce que certaines vérités ne veulent pas être trouvées.</descri
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>«Les découvertes archéologiques ont confirmé certains récits bibliques», dit Christian Page</title>
+      <link>https://www.qub.ca/balado/troublant-christian-page/les-decouvertes-archeologiques-ont-confirme-certains-recits-bibliques-dit-chr-345369544</link>
+      <guid isPermaLink="false">qub-50096e25-efd4-449d-9729-b52f00ccafa1</guid>
+      <pubDate>Tue, 29 Dec 2026 12:26:42 +0000</pubDate>
+      <description>Phénomènes de l’étrange avec Christian Page, spécialiste du paranormal
+
+Abonnez-vous à QUB télé via https://www.tvaplus.ca/qub ou écoutez ce segment en balado via https://www.qub.ca/radio/balado/benoit-dutrizac</description>
+      <enclosure url="https://traffic.omny.fm/d/clips/bf51a523-1f9d-4e51-9cdf-a8d501394d60/a563e634-c95e-45ed-b79a-aefb00da0cda/50096e25-efd4-449d-9729-b52f00ccafa1/audio.mp3" length="11091677" type="audio/mpeg"/>
+      <itunes:duration>675</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Jésus: «Que sait-on concrètement de lui », lance Christian Page</title>
       <link>https://www.qub.ca/balado/troublant-christian-page/jesus-que-sait-on-concretement-de-lui-lance-christian-page-581752692</link>
