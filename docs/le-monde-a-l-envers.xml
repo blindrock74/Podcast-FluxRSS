@@ -22,7 +22,7 @@ Sceptique? Parfait. Croyant? Encore mieux. Une chose est sûre : après l’éco
 Troublant. Parce que certaines vérités ne veulent pas être trouvées.</description>
     <language>fr-ca</language>
     <copyright>QUB radio</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 08:00:25 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:00:26 -0500</lastBuildDate>
     <image>
       <url>https://static-radio.qub.ca/d/programs/bf51a523-1f9d-4e51-9cdf-a8d501394d60/a563e634-c95e-45ed-b79a-aefb00da0cda/image.jpg?t=1792113168&amp;size=Large</url>
       <title>Troublant - Christian Page</title>
@@ -36,6 +36,19 @@ Troublant. Parce que certaines vérités ne veulent pas être trouvées.</descri
     <itunes:category text="Society &amp; Culture"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>«Dire que le linceul de Turin est la preuve que Jésus a existé est FAUX!», nuance Christian Page</title>
+      <link>https://www.qub.ca/balado/troublant-christian-page/dire-que-le-linceul-de-turin-est-la-preuve-que-jesus-a-existe-est-faux-nuanc-1938642703</link>
+      <guid isPermaLink="false">qub-2f328a4f-c569-4519-9078-b52f0106ce42</guid>
+      <pubDate>Tue, 29 Dec 2026 15:57:51 +0000</pubDate>
+      <description>Phénomènes de l’étrange avec Christian Page, spécialiste du paranormal.
+
+Regardez aussi cette discussion en vidéo via https://www.qub.ca/videos ou en vous abonnant à QUB télé : https://www.tvaplus.ca/qub ou sur la chaîne YouTube QUB https://www.youtube.com/@qub_radio</description>
+      <enclosure url="https://traffic.omny.fm/d/clips/bf51a523-1f9d-4e51-9cdf-a8d501394d60/a563e634-c95e-45ed-b79a-aefb00da0cda/2f328a4f-c569-4519-9078-b52f0106ce42/audio.mp3" length="11177362" type="audio/mpeg"/>
+      <itunes:duration>681</itunes:duration>
+      <itunes:season>2</itunes:season>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>«Les découvertes archéologiques ont confirmé certains récits bibliques», dit Christian Page</title>
       <link>https://www.qub.ca/balado/troublant-christian-page/les-decouvertes-archeologiques-ont-confirme-certains-recits-bibliques-dit-chr-345369544</link>
